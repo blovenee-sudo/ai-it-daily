@@ -157,3 +157,9 @@
 - 2026-11-28 · https://www.youtube.com/@leehyunyi · 워킹맘·육아
 - 2026-11-28 · https://www.youtube.com/@leeminjoo_6 · 육아 · 집밥
 - 2026-11-28 · https://www.youtube.com/@gomhee · 가계·재테크
+- 2026-11-29 · https://www.youtube.com/@hey_james_ai · AI 활용
+- 2026-11-29 · https://www.youtube.com/@only_dailylife · 육아 일상
+- 2026-11-29 · https://www.youtube.com/@addungvlog · 워킹맘·육아
+- 2026-11-29 · https://www.youtube.com/@빠삭한살림 · 살림·정리
+- 2026-11-29 · https://www.youtube.com/@smartdonasss · 내 집 마련
+- 2026-11-29 · https://www.youtube.com/@아름다운내집갖기 · 내 집 마련
