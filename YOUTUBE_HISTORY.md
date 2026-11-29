@@ -163,3 +163,7 @@
 - 2026-11-29 · https://www.youtube.com/@빠삭한살림 · 살림·정리
 - 2026-11-29 · https://www.youtube.com/@smartdonasss · 내 집 마련
 - 2026-11-29 · https://www.youtube.com/@아름다운내집갖기 · 내 집 마련
+- 2026-11-30 · https://www.youtube.com/@돈디AI · AI 활용
+- 2026-11-30 · https://www.youtube.com/@kglobaltechgirl · 영어·직장인
+- 2026-11-30 · https://www.youtube.com/@beauty40good · 40대 패션·뷰티
+- 2026-11-30 · https://www.youtube.com/@이안집꾸미기레시피 · 집 꾸미기·정리
