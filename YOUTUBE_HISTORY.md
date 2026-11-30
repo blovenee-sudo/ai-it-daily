@@ -167,3 +167,12 @@
 - 2026-11-30 · https://www.youtube.com/@kglobaltechgirl · 영어·직장인
 - 2026-11-30 · https://www.youtube.com/@beauty40good · 40대 패션·뷰티
 - 2026-11-30 · https://www.youtube.com/@이안집꾸미기레시피 · 집 꾸미기·정리
+- 2026-12-01 · https://www.youtube.com/@mikukjubu · AI 활용
+- 2026-12-01 · https://www.youtube.com/@real_easy_ai · AI 활용
+- 2026-12-01 · https://www.youtube.com/@AI놀이터 · AI 활용 · AI 콘텐츠 제작
+- 2026-12-01 · https://www.youtube.com/@헤이디 · 직장인 업무 스킬
+- 2026-12-01 · https://www.youtube.com/@만다블_English · 영어
+- 2026-12-01 · https://www.youtube.com/@mindful_clara · 워킹맘·집밥
+- 2026-12-01 · https://www.youtube.com/@soheejoy · 육아·일상
+- 2026-12-01 · https://www.youtube.com/@lael.dailylog · 집 꾸미기·살림
+- 2026-12-01 · https://www.youtube.com/@margot0111 · 기록·1인 생활
