@@ -176,3 +176,12 @@
 - 2026-12-01 · https://www.youtube.com/@soheejoy · 육아·일상
 - 2026-12-01 · https://www.youtube.com/@lael.dailylog · 집 꾸미기·살림
 - 2026-12-01 · https://www.youtube.com/@margot0111 · 기록·1인 생활
+- 2026-12-02 · https://www.youtube.com/@kyleschool · AI 활용
+- 2026-12-02 · https://www.youtube.com/@AISyncClub · AI 활용
+- 2026-12-02 · https://www.youtube.com/@직트키 · 직장인 업무 스킬
+- 2026-12-02 · https://www.youtube.com/@drgardener · 직장인 생산성
+- 2026-12-02 · https://www.youtube.com/@silbooTV · 내 집 마련
+- 2026-12-02 · https://www.youtube.com/@운이맘14 · 정리·미니멀 · 육아
+- 2026-12-02 · https://www.youtube.com/@yebaksa · 기록·일상
+- 2026-12-02 · https://www.youtube.com/@koreanmom271 · 집밥
+- 2026-12-02 · https://www.youtube.com/@phill_ssam · 가계·재테크
