@@ -185,3 +185,13 @@
 - 2026-12-02 · https://www.youtube.com/@yebaksa · 기록·일상
 - 2026-12-02 · https://www.youtube.com/@koreanmom271 · 집밥
 - 2026-12-02 · https://www.youtube.com/@phill_ssam · 가계·재테크
+- 2026-12-03 · https://www.youtube.com/@callmejin · 워킹맘 일상 · 기록
+- 2026-12-03 · https://www.youtube.com/@이연LEEYEON · 육아·창작
+- 2026-12-03 · https://www.youtube.com/@dearlizzy1030 · 기록
+- 2026-12-03 · https://www.youtube.com/@오너스OWNOS · 직장인
+- 2026-12-03 · https://www.youtube.com/@jys-jinyongsung · AI 활용
+- 2026-12-03 · https://www.youtube.com/@daisyhur · 독서
+- 2026-12-03 · https://www.youtube.com/@heukak · 집 꾸미기
+- 2026-12-03 · https://www.youtube.com/@zzanboo · 가계·재테크
+- 2026-12-03 · https://www.youtube.com/@risettu · 운동·건강
+- 2026-12-03 · https://www.youtube.com/@style_talk · 패션
