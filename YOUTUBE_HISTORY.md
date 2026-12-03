@@ -195,3 +195,12 @@
 - 2026-12-03 · https://www.youtube.com/@zzanboo · 가계·재테크
 - 2026-12-03 · https://www.youtube.com/@risettu · 운동·건강
 - 2026-12-03 · https://www.youtube.com/@style_talk · 패션
+- 2026-12-04 · https://www.youtube.com/@aiadjunct · AI 활용
+- 2026-12-04 · https://www.youtube.com/@sihyun_adventure · AI 활용
+- 2026-12-04 · https://www.youtube.com/@_woofamilylife2460 · 육아 일상
+- 2026-12-04 · https://www.youtube.com/@twodongja · 가계·재테크
+- 2026-12-04 · https://www.youtube.com/@togeworld · 내 집 마련
+- 2026-12-04 · https://www.youtube.com/@심리학고양이 · 심리·교양
+- 2026-12-04 · https://www.youtube.com/@cyoolater · 디자이너 일상
+- 2026-12-04 · https://www.youtube.com/@pjh_elegantlife · 패션
+- 2026-12-04 · https://www.youtube.com/@마이찬 · 뷰티
