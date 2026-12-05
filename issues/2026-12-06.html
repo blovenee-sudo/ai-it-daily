@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI DAILY — 2026.12.06</title>
+<style>body{margin:0;font:15px/1.65 Arial,sans-serif;color:#111}.bar,.black{background:#000;color:#fff}.bar{padding:8px;text-align:center;font-size:11px;font-weight:bold;letter-spacing:.1em}.wrap{max-width:1040px;margin:auto;padding:0 22px}header{border-bottom:1px solid #ddd;padding:22px 0}.logo{font-size:27px;font-weight:900}.date{float:right;color:#777;font-size:12px}.hero{background:#111;color:#fff;padding:54px 0}.hero h1{margin:8px 0;font:48px/1.05 Georgia,serif}.archive{padding:18px 0;border-bottom:1px solid #ddd}.archive a{display:inline-block;margin:0 8px 8px 0;padding:7px 12px;border:1px solid #111;color:#111;text-decoration:none;font-weight:bold}.stats,.picks{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #ddd}.stat,.pick{padding:12px;border-right:1px solid #ddd}.stat b{display:block;font-size:40px}.pick{font-size:13px}.pick:first-child{background:#000;color:#fff}.head{margin-top:28px;padding:9px 12px;border:1px solid #111;font-size:25px;font-weight:bold}.note,.tags{color:#666}.item{display:grid;grid-template-columns:1fr 105px;gap:14px;padding:14px 0;border-bottom:1px solid #ddd}.item h3{margin:0;font-size:19px}.item p{margin:4px 0}.item a{align-self:start;background:#000;color:#fff;text-decoration:none;padding:10px;text-align:center;font-weight:bold;font-size:12px}.tags,.limits a{font-size:12px}.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.action{padding:12px;background:#f4f4f4}.limits a{display:inline-block;margin:3px;padding:5px 7px;border:1px solid #ddd;color:#111;text-decoration:none}@media(max-width:650px){.stats,.picks,.actions{grid-template-columns:1fr}.item{grid-template-columns:1fr}.hero h1{font-size:37px}}</style>
+<style>.tabs{display:flex;gap:6px;margin-top:14px}.tab{display:inline-block;border:1px solid #111;background:#fff;padding:6px 10px;color:#111;text-decoration:none;font-weight:bold}.tab:hover,.tab:focus{outline:2px solid #1668d9;outline-offset:-2px}.tab-panel{display:none}#ai{display:block}body:has(.tab-panel:target) #ai{display:none}body:has(#ai:target) #ai{display:block}#ai:target,#local:target,#youtube:target{display:block}body:has(#ai:target) .tab[href="#ai"],body:has(#local:target) .tab[href="#local"],body:has(#youtube:target) .tab[href="#youtube"]{background:#111;color:#fff}.local-table{width:100%;border-collapse:collapse;font-size:13px}.local-table th,.local-table td{padding:10px;border:1px solid #ddd;text-align:left;vertical-align:top}.local-table th{background:#111;color:#fff;white-space:nowrap}.local-table a{color:#111;font-weight:bold}@media(max-width:650px){.local-table{display:block;overflow-x:auto;white-space:normal}}</style>
+<style id="favorites-style">.saved-link{float:right;margin-left:10px;border:1px solid #111;background:#fff;padding:4px 8px;color:#111;font-weight:bold;cursor:pointer}.item{grid-template-columns:1fr 36px 105px}.saved-link span{display:inline-block;min-width:16px;margin-left:3px;background:#111;color:#fff;text-align:center}.fav-toggle{align-self:start;border:1px solid #111;background:#fff;padding:7px 8px;color:#111;font-size:18px;line-height:1;cursor:pointer}.fav-toggle[aria-pressed=true]{background:#111;color:#fff}.table-star{float:right;margin-left:6px;border:0;background:transparent;padding:0;color:#111;font-size:18px;line-height:1;cursor:pointer}.table-star[aria-pressed=true]{color:#d37b00}.favorites-dialog{width:min(620px,calc(100% - 32px));border:1px solid #111;padding:0}.favorites-dialog::backdrop{background:rgba(0,0,0,.45)}.favorites-head{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid #ddd}.favorites-head h2{margin:0;font-size:20px}.favorites-actions{display:flex;gap:6px}.favorites-close,.favorite-remove,.favorites-export{border:1px solid #111;background:#fff;padding:5px 8px;cursor:pointer}.favorites-export{background:#111;color:#fff}.favorites-list{list-style:none;margin:0;padding:0}.favorites-list li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 16px;border-bottom:1px solid #ddd}.favorites-list a{color:#111;font-weight:bold}.favorites-meta{display:block;color:#666;font-size:12px}.favorites-empty{padding:24px 16px;color:#666}@media(max-width:650px){.date{display:none}.saved-link{margin-left:0}.item{grid-template-columns:1fr 36px 90px}.fav-toggle{padding:7px}.favorites-list li{grid-template-columns:1fr}}</style>
+<body>
+<div class="bar">DAILY AI·IT BRIEF · PRACTICAL SIGNALS ONLY</div>
+<header>
+<div class="wrap">
+<span class="logo">AI DAILY</span>
+<span class="date">2026.12.06 · SEOUL</span>
+<button class="saved-link" type="button" id="favorites-open">모아보기 <span id="favorites-count">0</span>
+</button>
+<nav class="tabs" aria-label="리포트 메뉴">
+<a class="tab" href="#ai">AI DAILY</a>
+<a class="tab" href="#local">용산, 서울 소식</a>
+<a class="tab" href="#youtube">유튜브추천</a>
+</nav>
+</div>
+</header>
+
+<main class="wrap">
+<div class="tab-panel active" id="ai">
+<section class="hero">
+<div class="wrap">
+<small>DECEMBER 6, 2026</small>
+<h1>AI로 게임도 만들고,<br>디자인도 먼저 구상한다.</h1>
+<p>일요일 호입니다. 총 25건을 정리했습니다. 이번 호는 WebFetch 없이 직접 페이지를 읽었고 대부분 제목·요약 기준입니다. 최근 14개 호와 겹치는 기사는 뺐습니다.</p>
+</div>
+</section>
+<div class="wrap archive">
+<b>ARCHIVE — 지난 호 보기</b>
+<p>
+<a href="issues/2026-12-06.html">NO.48 · 12/06</a>
+<a href="issues/2026-12-05.html">NO.47 · 12/05</a>
+<a href="issues/2026-12-04.html">NO.46 · 12/04</a>
+<a href="issues/2026-12-03.html">NO.45 · 12/03</a>
+<a href="issues/2026-12-02.html">NO.44 · 12/02</a>
+<a href="issues/2026-12-01.html">NO.43 · 12/01</a>
+<a href="issues/2026-11-30.html">NO.42 · 11/30</a>
+<a href="issues/2026-11-29.html">NO.41 · 11/29</a>
+<a href="issues/2026-11-28.html">NO.40 · 11/28</a>
+<a href="issues/2026-11-27.html">NO.39 · 11/27</a>
+<a href="issues/2026-11-26.html">NO.38 · 11/26</a>
+<a href="issues/2026-11-25.html">NO.37 · 11/25</a>
+<a href="issues/2026-11-24.html">NO.36 · 11/24</a>
+<a href="issues/2026-11-23.html">NO.35 · 11/23</a>
+<a href="issues/2026-11-22.html">NO.34 · 11/22</a>
+<a href="issues/2026-11-21.html">NO.33 · 11/21</a>
+<a href="issues/2026-11-20.html">NO.32 · 11/20</a>
+<a href="issues/2026-11-19.html">NO.31 · 11/19</a>
+<a href="issues/2026-11-18.html">NO.30 · 11/18</a>
+<a href="issues/2026-11-17.html">NO.29 · 11/17</a>
+<a href="issues/2026-11-16.html">NO.28 · 11/16</a>
+<a href="issues/2026-11-15.html">NO.27 · 11/15</a>
+<a href="issues/2026-11-10.html">NO.26 · 11/10</a>
+<a href="issues/2026-11-09.html">NO.25 · 11/09</a>
+<a href="issues/2026-11-08.html">NO.24 · 11/08</a>
+<a href="issues/2026-11-07.html">NO.23 · 11/07</a>
+<a href="issues/2026-11-06.html">NO.22 · 11/06</a>
+<a href="issues/2026-11-05.html">NO.21 · 11/05</a>
+<a href="issues/2026-11-03.html">NO.20 · 11/03</a>
+<a href="issues/2026-11-02.html">NO.19 · 11/02</a>
+<a href="issues/2026-11-01.html">NO.18 · 11/01</a>
+<a href="issues/2026-10-31.html">NO.17 · 10/31</a>
+<a href="issues/2026-10-30.html">NO.16 · 10/30</a>
+<a href="issues/2026-10-29.html">NO.15 · 10/29</a>
+<a href="issues/2026-10-28.html">NO.14 · 10/28</a>
+<a href="issues/2026-10-27.html">NO.13 · 10/27</a>
+<a href="issues/2026-10-26.html">NO.12 · 10/26</a>
+<a href="issues/2026-10-25.html">NO.11 · 10/25</a>
+<a href="issues/2026-10-24.html">NO.10 · 10/24</a>
+<a href="issues/2026-10-23.html">NO.9 · 10/23</a>
+<a href="issues/2026-10-22.html">NO.8 · 10/22</a>
+<a href="issues/2026-10-21.html">NO.7 · 10/21</a>
+<a href="issues/2026-10-20.html">NO.6 · 10/20</a>
+<a href="issues/2026-10-18.html">NO.5 · 10/18</a>
+<a href="issues/2026-10-17.html">NO.4 · 10/17</a>
+<a href="issues/2026-10-16.html">NO.3 · 10/16</a>
+<a href="issues/2026-10-15.html">NO.2 · 10/15</a>
+<a href="issues/2026-10-14.html">NO.1 · 10/14</a>
+</p>
+</div>
+<section class="stats">
+<div class="stat">
+<b>25건</b>오늘의 전체 소식</div>
+<div class="stat">
+<b>3건</b>발견 신호</div>
+<div class="stat">
+<b>6건</b>실무 검증</div>
+<div class="stat">
+<b>3건</b>주목 항목</div>
+</section>
+<section>
+<h2>핵심 요약</h2>
+<ol>
+<li>구글 랩스가 말이나 스케치로 게임을 만드는 ‘필로우포트’를 내놓았고, 디자인을 먼저 구상하는 AI ‘게슈탈트’도 공개됐다.</li>
+<li>중기부가 액셀러레이터가 직접 창업하는 ‘벤처스튜디오’ 활성화 방안을 제시했다.</li>
+<li>오픈AI·앤트로픽은 암호 기술 발전에 대한 공동 성명을 냈고, 깃허브·윈도우는 코파일럿 개발 도구를 업데이트했다.</li>
+</ol>
+</section>
+<section class="picks">
+<div class="pick">
+<b>TOP 1 · 구글 ‘필로우포트’ 게임 만들기</b>
+<p>말이나 스케치만으로 게임을 만들어 보는 구글 랩스 실험입니다.</p>
+</div>
+<div class="pick">
+<b>TOP 2 · 앤트로픽이 인터뷰한 58개 회사</b>
+<p>AI로 성과를 낸 회사들의 차이를 다룬 글입니다.</p>
+</div>
+<div class="pick">
+<b>TOP 3 · 중기부 ‘벤처스튜디오’ 방안</b>
+<p>액셀러레이터가 직접 창업하는 모델을 키우겠다는 정책입니다.</p>
+</div>
+</section>
+<section>
+<div class="head black">쉬운 AI 소식 <small>EASY AI · 4건</small>
+</div>
+<p class="note">요즘IT는 제목 기준이며 게재일은 목록에서 확인하지 못했습니다.</p>
+<article class="item">
+<div>
+<h3>[바로 쓰는 AI] AI로 만든 결과물, 계속 쓰게 만드는 방법 4가지</h3>
+<p>만들어 놓고 안 쓰게 되는 AI 결과물을 꾸준히 쓰게 하는 요령을 정리한 글이에요(제목 기준). 세부 내용은 원문에서 확인하세요.</p>
+<span class="tags">요즘IT · 12/05 확인</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/4054/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[바로 쓰는 AI] 클로드로 PPT 만들기: 템플릿 스킬 제작 4단계</h3>
+<p>회사 양식에 맞춘 발표 자료를 클로드로 만드는 과정을 4단계로 설명한 글이에요(제목 기준).</p>
+<span class="tags">요즘IT · 12/05 확인</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/3967/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[바이브코딩] 구글 랩스 ‘필로우포트’, 아이디어나 스케치로 2D·3D 게임 만들기 (Google Labs launches Pillowfort AI game creation canvas)</h3>
+<p>말이나 그림으로 설명하면 바로 해 볼 수 있는 게임이 만들어지고, 규칙·그림·느낌은 직접 고칠 수 있어요. 7개국 18세 이상부터 쓸 수 있고 다른 곳은 대기 신청이에요.</p>
+<span class="tags">GPT AI Academy · 12/04</span>
+</div>
+<a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[재밌는 활용] 앤트로픽이 인터뷰한 58개 회사, AI로 성과를 낸 곳은 무엇이 달랐나</h3>
+<p>AI를 도입해 성과를 낸 회사들의 공통점을 다룬 글이에요(제목 기준). 우리 일에 적용할 점을 찾아볼 만해요.</p>
+<span class="tags">요즘IT · 12/05 확인</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/4065/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">IT/AI/스타트업 <small>KOREA · 5건</small>
+</div>
+<p class="note">국내 매체 피드의 제목과 요약 기준입니다.</p>
+<article class="item">
+<div>
+<h3>[벤처스퀘어] 투자하는 AC에서 창업하는 AC로…중기부가 여는 ‘벤처스튜디오’ 시대</h3>
+<p>중소벤처기업부가 액셀러레이터가 직접 창업에 나서는 ‘벤처스튜디오’ 활성화 방안을 내놓았다.</p>
+<span class="tags">정책 · 12/05</span>
+</div>
+<a href="https://www.venturesquare.net/1134324/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[스타트업레시피] [이번주생태계] 중기부 예산 18.2조 확정‧벤처스튜디오 활성화 방안 제시</h3>
+<p>한 주간 스타트업 생태계 소식 모음. 중기부 내년 예산 확정과 벤처스튜디오 방안이 핵심이다.</p>
+<span class="tags">생태계 · 12/05</span>
+</div>
+<a href="https://startuprecipe.co.kr/archives/5843815">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[벤처스퀘어] 홈페이지 원본 코드 건드리지 않고 검색 최적화…소요유 ‘theXEO’</h3>
+<p>개발 인력이 부족한 기업도 홈페이지 검색 정보를 직접 고칠 수 있게 하는 AI 검색 최적화 도구 소개.</p>
+<span class="tags">AI 검색 · 12/04</span>
+</div>
+<a href="https://www.venturesquare.net/1124020/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[beSUCCESS] 서울투자진흥재단·스노우플레이크, ‘2026 AI Startup Launchpad’ 졸업식 개최</h3>
+<p>AI 스타트업 육성 프로그램이 마무리됐다(제목 기준).</p>
+<span class="tags">육성 · 12/05 확인</span>
+</div>
+<a href="https://www.besuccess.com/?p=188579">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[NAVER D2] 운영자의 시간을 아끼는 AI 에이전트 2부 — MCP부터 Agent 설계까지</h3>
+<p>네이버 사내 행사 발표를 공개한 글. 운영 문의 대응에 AI 에이전트를 설계하는 방법을 다룬다(1부는 운영 지식그래프).</p>
+<span class="tags">AI 에이전트 · 12월</span>
+</div>
+<a href="https://d2.naver.com/helloworld/5073599">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">해외 AI 소식 (발견 신호) <small>GLOBAL · 3건</small>
+</div>
+<p class="note">해외 매체 제목·요약을 번역했습니다.</p>
+<article class="item">
+<div>
+<h3>[GPT AI Academy] 디자인을 먼저 구상한 뒤 코딩 에이전트에 넘기는 AI ‘게슈탈트’ (Gestalt plans designs before coding agents build them)</h3>
+<p>더 크리에이티비티 컴퍼니가 공개한 모델. 디자인 아이디어를 먼저 탐색하고 만들기는 코딩 에이전트에 맡긴다. 디자이너 블라인드 평가 벤치마크에서 1위였다고 한다.</p>
+<span class="tags">디자인 AI · 12/04</span>
+</div>
+<a href="https://kiwoche.com/1611/gestalt-design-modell-variant-the-creativity-company-enthuellt/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[GPT AI Academy] 미니맥스, 100만 토큰 문맥의 ‘M4’ 공개 (MiniMax unveils M4 with a 1 million-token context window)</h3>
+<p>멀티모달 모델로 전체 2.74조 파라미터 중 토큰당 660억을 쓴다. API를 먼저 열고 모델 가중치는 이후 공개하겠다고 밝혔다.</p>
+<span class="tags">모델 · 12/04</span>
+</div>
+<a href="https://github.com/MiniMax-AI/MiniMax-M4">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[The Verge] 윈도우 인사이더에 ‘코파일럿 코드’ 미리보기 (Copilot Code (Preview) now available to Windows Insiders)</h3>
+<p>원하던 도구를 직접 만들어 쓰는 기능을 윈도우 인사이더 참가자부터 써 볼 수 있다(제목 기준).</p>
+<span class="tags">윈도우 · 12/04</span>
+</div>
+<a href="https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">공식 발표·릴리스 (실무 검증) <small>OFFICIAL · 6건</small>
+</div>
+<p class="note">공식 사이트 목록에서 확인한 제목·요약 기준입니다.</p>
+<article class="item">
+<div>
+<h3>[GitHub Changelog] VS Code용 깃허브 코파일럿, 2026년 11월 릴리스 (GitHub Copilot in VS Code, November 2026 releases)</h3>
+<p>11월 한 달간의 코파일럿 업데이트 모음.</p>
+<span class="tags">GitHub · 12/04</span>
+</div>
+<a href="https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[GitHub Changelog] 코파일럿 사용 지표 API에 사용자별 풀리퀘스트 활동 추가 (Copilot usage metrics API adds user pull request activity)</h3>
+<p>관리자가 사용자 단위로 코파일럿과 풀리퀘스트 활동을 볼 수 있다.</p>
+<span class="tags">GitHub · 12/04</span>
+</div>
+<a href="https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[OpenAI] AI가 규칙을 따르는지 어떻게 재는가 (How we measure alignment)</h3>
+<p>반복 시험, 학습·실사용 중 관찰, AI 감사관을 함께 써서 서로 다른 문제를 잡아낸다는 설명.</p>
+<span class="tags">OpenAI · 12/03</span>
+</div>
+<a href="https://openai.com/index/how-we-measure-alignment/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[OpenAI·Anthropic] 암호 기술 최근 발전에 대한 공동 성명 (Joint statement on recent advances in cryptography)</h3>
+<p>양사가 AI가 찾아낸 암호 약점을 공동으로 밝혔다. 최근 며칠간 다룬 암호 소식의 공식 문서다.</p>
+<span class="tags">OpenAI · 12/05</span>
+</div>
+<a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[Mistral] 생성형 AI 투명성을 위한 콘텐츠 진위·탐지 도구 (Content authenticity and detection tools)</h3>
+<p>AI 콘텐츠 표시와 탐지 도구를 설명한 엔지니어링 글.</p>
+<span class="tags">Mistral · 12/02</span>
+</div>
+<a href="https://mistral.ai/news/content-authenticity/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[Meta] 왓츠앱, 유럽에서 타사 메신저와 그룹 대화 지원 (WhatsApp brings group messaging to third-party chats in Europe)</h3>
+<p>유럽 규정에 따른 메시징 상호운용성 확대 소식(제목 기준).</p>
+<span class="tags">Meta · 12월</span>
+</div>
+<a href="https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">커뮤니티 레이더 <small>COMMUNITY · 0건</small>
+</div>
+<p class="note">이번 호는 Reddit·note.com을 확인하지 못해 싣지 않았습니다.</p>
+</section>
+<section>
+<div class="head black">UX·디자인·트렌드 <small>UX · 3건</small>
+</div>
+<p class="note">목록 페이지 제목 기준입니다.</p>
+<article class="item">
+<div>
+<h3>[요즘IT] AI 코딩 세션 10개를 동시에 관리하는 개발 워크플로우</h3>
+<p>여러 AI 코딩 작업을 병렬로 돌리며 관리하는 방식을 소개한다(제목 기준).</p>
+<span class="tags">요즘IT · 12/05 확인</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/4043/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[요즘IT] 실제 웹페이지 위에서 디자인을 수정하는 ‘Design Mode’</h3>
+<p>화면 시안이 아니라 실제 웹페이지 위에서 바로 디자인을 고치는 기능 소개(제목 기준).</p>
+<span class="tags">요즘IT · 12/05 확인</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/4049/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[요즘IT] [AX일지] 마케터 2명이 제 ERP 화면을 다 바꿨습니다</h3>
+<p>비개발 직군이 AI로 업무 시스템 화면을 고친 경험담(제목 기준).</p>
+<span class="tags">요즘IT · 12/05 확인</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/4052/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">경제·비즈니스 <small>ECONOMY · 2건</small>
+</div>
+<p class="note">어피티는 홈페이지에 노출된 최신 영상입니다.</p>
+<article class="item">
+<div>
+<h3>[어피티] 연금저축·IRP, 계좌는 만들었는데 무엇을 담아야 할까요?</h3>
+<p>연말정산 세액공제를 받으려는 초보를 위한 계좌 선택·투자 안내 영상.</p>
+<span class="tags">어피티 최신 영상</span>
+</div>
+<a href="https://www.youtube.com/watch?v=J1TP0on0m_c">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[어피티] 환율이 떨어졌는데, 지금 달러를 사도 될까요?</h3>
+<p>달러를 어느 계좌에서 어떻게 살지 고민하는 사람을 위한 설명 영상.</p>
+<span class="tags">어피티 최신 영상</span>
+</div>
+<a href="https://www.youtube.com/watch?v=fJSV0EqFuqc">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">수집 제한 사이트</div>
+<div class="limits">
+<a href="https://platum.kr/trends">Platum·TechCrunch·Zoom(접속 거부)</a>
+<a href="https://venturebeat.com/category/ai/">VentureBeat(요청 제한 429)</a>
+<a href="https://blog.sknetworks.co.kr/?cat=1323">SKN AI트렌드·용산구청 게시판(연결 실패)</a>
+<a href="https://news.appstory.co.kr/news/">앱스토리·디지털인사이트·생각노트·서핏·뉴닉·오픈애즈(목록 내용을 읽지 못함)</a>
+<a href="https://hn.algolia.com/?dateRange=last24h&type=story&query=AI">Reddit·note.com·Hacker News·한빛미디어·브런치·ChatGPT 릴리스 노트·Adobe·Figma·Google 블로그(이번에 확인하지 않았거나 새 글을 특정하지 못함)</a>
+<a href="https://www.canda.blog/">canda.blog·이오플래닛·뉴스젤리·트렌드라이트(최근 14개 호와 겹치거나 오래된 글)</a>
+</div>
+</section>
+</div>
+<div class="tab-panel" id="local">
+<section class="hero">
+<div class="wrap">
+<small>YONGSAN · SEOUL</small>
+<h1>용산 연말 나들이 소식,<br>구청 게시판은 읽지 못했습니다.</h1>
+<p>12월 6일 일요일 호입니다. 용산구청 게시판 접속이 되지 않아 검색에서 찾은 2건만 싣습니다. 날짜는 확인하지 못했습니다.</p>
+</div>
+</section>
+<section>
+<div class="head">용산 프로그램 <small>YONGSAN PROGRAMS · 2건</small>
+</div>
+<p class="note"><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/list.do?menuNo=200228">용산구청 새소식</a> · <a href="https://www.yongsan.go.kr/portal/bbs/B0000042/list.do?menuNo=200229">행사/교육</a></p>
+<table class="local-table">
+<thead>
+<tr>
+<th>제목</th><th>한 줄 요약</th><th>날짜</th><th>링크</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>용산공원 ‘크리스마스 빌리지’</td><td>서울시 미디어허브가 소개한 연말 용산공원 행사. 기간·운영 방식은 원문에서 확인하세요.</td><td>검색 결과 · 날짜 미확인</td><td><a href="https://mediahub.seoul.go.kr/archives/2016378">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>용산어린이정원 ‘어린이 VIP 도슨트 투어’</td><td>사전 예약 필수로 소개된 어린이 대상 투어. 올해 일정은 원문에서 확인하세요.</td><td>검색 결과 · 날짜 미확인</td><td><a href="https://mediahub.seoul.go.kr/archives/2012853">원문 보기 →</a></td>
+</tr>
+</tbody>
+</table>
+</section>
+</div>
+<div class="tab-panel" id="youtube">
+<section class="hero">
+<div class="wrap">
+<small>YOUTUBE PICKS</small>
+<h1>오늘은 추천을 쉽니다.</h1>
+<p>이번 실행에서는 구독 목록을 읽는 Chrome 도구가 없어 구독 중인 채널과 구독자 수를 확인하지 못했습니다. 확인되지 않은 채널은 추천하지 않는다는 기준에 따라 오늘은 싣지 않았습니다.</p>
+</div>
+</section>
+<section>
+<div class="head black">이번 추천 <small>0 CHANNEL</small>
+</div>
+<table class="local-table">
+<thead>
+<tr>
+<th>채널명</th><th>어떤 채널인지</th><th>닮은 구독 채널 또는 범주</th><th>링크</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</section>
+</div>
+</main>
+<dialog class="favorites-dialog" id="favorites-dialog">
+<div class="favorites-head">
+<h2>모아보기</h2>
+<div class="favorites-actions">
+<button class="favorites-export" type="button" id="favorites-export">MD로 내보내기</button>
+<button class="favorites-close" type="button" id="favorites-close">닫기</button>
+</div>
+</div>
+<ul class="favorites-list" id="favorites-list">
+</ul>
+<p class="favorites-empty" id="favorites-empty">별표를 누른 항목이 여기에 모입니다.</p>
+</dialog>
+<script>(()=>{const key='ai-daily-favorites-v1',dialog=document.querySelector('#favorites-dialog'),list=document.querySelector('#favorites-list'),empty=document.querySelector('#favorites-empty'),count=document.querySelector('#favorites-count'),exportButton=document.querySelector('#favorites-export');const read=()=>{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return[]}},write=items=>localStorage.setItem(key,JSON.stringify(items));const reportDate=()=>document.title.match(/\d{4}\.\d{2}\.\d{2}/)?.[0].replaceAll('.','-')||new Date().toISOString().slice(0,10);const exportMarkdown=()=>{const date=reportDate(),items=read(),md=['# 모아보기 — '+date,''];if(items.length)items.forEach(item=>md.push('- ['+item.title.replaceAll('[','\\[').replaceAll(']','\\]')+']('+item.href+')\\n  - '+item.section));else md.push('_저장한 항목이 없습니다._');const url=URL.createObjectURL(new Blob([md.join('\\n')],{type:'text/markdown;charset=utf-8'})),link=document.createElement('a');link.href=url;link.download=date+'.md';link.click();URL.revokeObjectURL(url)};const render=()=>{const items=read();count.textContent=items.length;list.replaceChildren();empty.hidden=items.length>0;items.forEach(item=>{const row=document.createElement('li'),copy=document.createElement('div'),link=document.createElement('a'),meta=document.createElement('span'),remove=document.createElement('button');link.href=item.href;link.textContent=item.title;link.target='_blank';meta.className='favorites-meta';meta.textContent=item.section;remove.className='favorite-remove';remove.type='button';remove.textContent='삭제';remove.addEventListener('click',()=>{write(read().filter(saved=>saved.id!==item.id));render();sync()});copy.append(link,meta);row.append(copy,remove);list.append(row)})};const sync=()=>{const ids=new Set(read().map(item=>item.id));document.querySelectorAll('[data-favorite-id]').forEach(button=>{const saved=ids.has(button.dataset.favoriteId);button.setAttribute('aria-pressed',saved);button.textContent=saved?'★':'☆';button.setAttribute('aria-label',saved?'즐겨찾기 삭제':'즐겨찾기 추가')})};const add=(node,title,href,section,klass)=>{const id=section+'|'+title,button=document.createElement('button');button.type='button';button.className=klass;button.dataset.favoriteId=id;button.addEventListener('click',()=>{const items=read(),saved=items.some(item=>item.id===id);write(saved?items.filter(item=>item.id!==id):[...items,{id,title,href,section}]);render();sync()});if(klass==='table-star')node.querySelector('td').prepend(button);else node.insertBefore(button,node.querySelector('a'));};document.querySelectorAll('#ai .item').forEach(node=>add(node,node.querySelector('h3').textContent,node.querySelector('a').href,'AI DAILY','fav-toggle'));document.querySelectorAll('#local tbody tr').forEach(node=>add(node,node.querySelector('td').textContent,node.querySelector('a').href,'용산, 서울 소식','table-star'));document.querySelectorAll('#youtube tbody tr').forEach(node=>add(node,node.querySelector('td').textContent,node.querySelector('a').href,'유튜브추천','table-star'));document.querySelector('#favorites-open').addEventListener('click',()=>dialog.showModal());exportButton.addEventListener('click',exportMarkdown);document.querySelector('#favorites-close').addEventListener('click',()=>dialog.close());render();sync()})();</script>
+</body>
+</html><p>
+<a href="issues/2026-12-06.html">NO.48 · 12/06</a>
+
+</div>
+<section class="stats">
+<div class="stat">
+<b>25건</b>오늘의 전체 소식</div>
+<div class="stat">
+<b>3건</b>발견 신호</div>
+<div class="stat">
+<b>6건</b>실무 검증</div>
+<div class="stat">
+<b>3건</b>주목 항목</div>
+</section>
+<section>
+<h2>핵심 요약</h2>
+<ol>
+<li>구글 랩스가 말이나 스케치로 게임을 만드는 ‘필로우포트’를 내놓았고, 디자인을 먼저 구상하는 AI ‘게슈탈트’도 공개됐다.</li>
+<li>중기부가 액셀러레이터가 직접 창업하는 ‘벤처스튜디오’ 활성화 방안을 제시했다.</li>
+<li>오픈AI·앤트로픽은 암호 기술 발전에 대한 공동 성명을 냈고, 깃허브·윈도우는 코파일럿 개발 도구를 업데이트했다.</li>
+</ol>
+</section>
+<section class="picks">
+<div class="pick">
+<b>TOP 1 · 구글 ‘필로우포트’ 게임 만들기</b>
+<p>말이나 스케치만으로 게임을 만들어 보는 구글 랩스 실험입니다.</p>
+</div>
+<div class="pick">
+<b>TOP 2 · 앤트로픽이 인터뷰한 58개 회사</b>
+<p>AI로 성과를 낸 회사들의 차이를 다룬 글입니다.</p>
+</div>
+<div class="pick">
+<b>TOP 3 · 중기부 ‘벤처스튜디오’ 방안</b>
+<p>액셀러레이터가 직접 창업하는 모델을 키우겠다는 정책입니다.</p>
+</div>
+</section>
+<section>
+<div class="head black">쉬운 AI 소식 <small>EASY AI · 4건</small>
+</div>
+<p class="note">요즘IT는 제목 기준이며 게재일은 목록에서 확인하지 못했습니다.</p>
+<article class="item">
+<div>
+<h3>[바로 쓰는 AI] AI로 만든 결과물, 계속 쓰게 만드는 방법 4가지</h3>
+<p>만들어 놓고 안 쓰게 되는 AI 결과물을 꾸준히 쓰게 하는 요령을 정리한 글이에요(제목 기준). 세부 내용은 원문에서 확인하세요.</p>
+<span class="tags">요즘IT · 12/05 확인</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/4054/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[바로 쓰는 AI] 클로드로 PPT 만들기: 템플릿 스킬 제작 4단계</h3>
+<p>회사 양식에 맞춘 발표 자료를 클로드로 만드는 과정을 4단계로 설명한 글이에요(제목 기준).</p>
+<span class="tags">요즘IT · 12/05 확인</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/3967/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[바이브코딩] 구글 랩스 ‘필로우포트’, 아이디어나 스케치로 2D·3D 게임 만들기 (Google Labs launches Pillowfort AI game creation canvas)</h3>
+<p>말이나 그림으로 설명하면 바로 해 볼 수 있는 게임이 만들어지고, 규칙·그림·느낌은 직접 고칠 수 있어요. 7개국 18세 이상부터 쓸 수 있고 다른 곳은 대기 신청이에요.</p>
+<span class="tags">GPT AI Academy · 12/04</span>
+</div>
+<a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[재밌는 활용] 앤트로픽이 인터뷰한 58개 회사, AI로 성과를 낸 곳은 무엇이 달랐나</h3>
+<p>AI를 도입해 성과를 낸 회사들의 공통점을 다룬 글이에요(제목 기준). 우리 일에 적용할 점을 찾아볼 만해요.</p>
+<span class="tags">요즘IT · 12/05 확인</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/4065/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">IT/AI/스타트업 <small>KOREA · 5건</small>
+</div>
+<p class="note">국내 매체 피드의 제목과 요약 기준입니다.</p>
+<article class="item">
+<div>
+<h3>[벤처스퀘어] 투자하는 AC에서 창업하는 AC로…중기부가 여는 ‘벤처스튜디오’ 시대</h3>
+<p>중소벤처기업부가 액셀러레이터가 직접 창업에 나서는 ‘벤처스튜디오’ 활성화 방안을 내놓았다.</p>
+<span class="tags">정책 · 12/05</span>
+</div>
+<a href="https://www.venturesquare.net/1134324/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[스타트업레시피] [이번주생태계] 중기부 예산 18.2조 확정‧벤처스튜디오 활성화 방안 제시</h3>
+<p>한 주간 스타트업 생태계 소식 모음. 중기부 내년 예산 확정과 벤처스튜디오 방안이 핵심이다.</p>
+<span class="tags">생태계 · 12/05</span>
+</div>
+<a href="https://startuprecipe.co.kr/archives/5843815">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[벤처스퀘어] 홈페이지 원본 코드 건드리지 않고 검색 최적화…소요유 ‘theXEO’</h3>
+<p>개발 인력이 부족한 기업도 홈페이지 검색 정보를 직접 고칠 수 있게 하는 AI 검색 최적화 도구 소개.</p>
+<span class="tags">AI 검색 · 12/04</span>
+</div>
+<a href="https://www.venturesquare.net/1124020/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[beSUCCESS] 서울투자진흥재단·스노우플레이크, ‘2026 AI Startup Launchpad’ 졸업식 개최</h3>
+<p>AI 스타트업 육성 프로그램이 마무리됐다(제목 기준).</p>
+<span class="tags">육성 · 12/05 확인</span>
+</div>
+<a href="https://www.besuccess.com/?p=188579">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[NAVER D2] 운영자의 시간을 아끼는 AI 에이전트 2부 — MCP부터 Agent 설계까지</h3>
+<p>네이버 사내 행사 발표를 공개한 글. 운영 문의 대응에 AI 에이전트를 설계하는 방법을 다룬다(1부는 운영 지식그래프).</p>
+<span class="tags">AI 에이전트 · 12월</span>
+</div>
+<a href="https://d2.naver.com/helloworld/5073599">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">해외 AI 소식 (발견 신호) <small>GLOBAL · 3건</small>
+</div>
+<p class="note">해외 매체 제목·요약을 번역했습니다.</p>
+<article class="item">
+<div>
+<h3>[GPT AI Academy] 디자인을 먼저 구상한 뒤 코딩 에이전트에 넘기는 AI ‘게슈탈트’ (Gestalt plans designs before coding agents build them)</h3>
+<p>더 크리에이티비티 컴퍼니가 공개한 모델. 디자인 아이디어를 먼저 탐색하고 만들기는 코딩 에이전트에 맡긴다. 디자이너 블라인드 평가 벤치마크에서 1위였다고 한다.</p>
+<span class="tags">디자인 AI · 12/04</span>
+</div>
+<a href="https://kiwoche.com/1611/gestalt-design-modell-variant-the-creativity-company-enthuellt/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[GPT AI Academy] 미니맥스, 100만 토큰 문맥의 ‘M4’ 공개 (MiniMax unveils M4 with a 1 million-token context window)</h3>
+<p>멀티모달 모델로 전체 2.74조 파라미터 중 토큰당 660억을 쓴다. API를 먼저 열고 모델 가중치는 이후 공개하겠다고 밝혔다.</p>
+<span class="tags">모델 · 12/04</span>
+</div>
+<a href="https://github.com/MiniMax-AI/MiniMax-M4">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[The Verge] 윈도우 인사이더에 ‘코파일럿 코드’ 미리보기 (Copilot Code (Preview) now available to Windows Insiders)</h3>
+<p>원하던 도구를 직접 만들어 쓰는 기능을 윈도우 인사이더 참가자부터 써 볼 수 있다(제목 기준).</p>
+<span class="tags">윈도우 · 12/04</span>
+</div>
+<a href="https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">공식 발표·릴리스 (실무 검증) <small>OFFICIAL · 6건</small>
+</div>
+<p class="note">공식 사이트 목록에서 확인한 제목·요약 기준입니다.</p>
+<article class="item">
+<div>
+<h3>[GitHub Changelog] VS Code용 깃허브 코파일럿, 2026년 11월 릴리스 (GitHub Copilot in VS Code, November 2026 releases)</h3>
+<p>11월 한 달간의 코파일럿 업데이트 모음.</p>
+<span class="tags">GitHub · 12/04</span>
+</div>
+<a href="https://github.blog/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[GitHub Changelog] 코파일럿 사용 지표 API에 사용자별 풀리퀘스트 활동 추가 (Copilot usage metrics API adds user pull request activity)</h3>
+<p>관리자가 사용자 단위로 코파일럿과 풀리퀘스트 활동을 볼 수 있다.</p>
+<span class="tags">GitHub · 12/04</span>
+</div>
+<a href="https://github.blog/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[OpenAI] AI가 규칙을 따르는지 어떻게 재는가 (How we measure alignment)</h3>
+<p>반복 시험, 학습·실사용 중 관찰, AI 감사관을 함께 써서 서로 다른 문제를 잡아낸다는 설명.</p>
+<span class="tags">OpenAI · 12/03</span>
+</div>
+<a href="https://openai.com/index/how-we-measure-alignment/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[OpenAI·Anthropic] 암호 기술 최근 발전에 대한 공동 성명 (Joint statement on recent advances in cryptography)</h3>
+<p>양사가 AI가 찾아낸 암호 약점을 공동으로 밝혔다. 최근 며칠간 다룬 암호 소식의 공식 문서다.</p>
+<span class="tags">OpenAI · 12/05</span>
+</div>
+<a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[Mistral] 생성형 AI 투명성을 위한 콘텐츠 진위·탐지 도구 (Content authenticity and detection tools)</h3>
+<p>AI 콘텐츠 표시와 탐지 도구를 설명한 엔지니어링 글.</p>
+<span class="tags">Mistral · 12/02</span>
+</div>
+<a href="https://mistral.ai/news/content-authenticity/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[Meta] 왓츠앱, 유럽에서 타사 메신저와 그룹 대화 지원 (WhatsApp brings group messaging to third-party chats in Europe)</h3>
+<p>유럽 규정에 따른 메시징 상호운용성 확대 소식(제목 기준).</p>
+<span class="tags">Meta · 12월</span>
+</div>
+<a href="https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">커뮤니티 레이더 <small>COMMUNITY · 0건</small>
+</div>
+<p class="note">이번 호는 Reddit·note.com을 확인하지 못해 싣지 않았습니다.</p>
+</section>
+<section>
+<div class="head black">UX·디자인·트렌드 <small>UX · 3건</small>
+</div>
+<p class="note">목록 페이지 제목 기준입니다.</p>
+<article class="item">
+<div>
+<h3>[요즘IT] AI 코딩 세션 10개를 동시에 관리하는 개발 워크플로우</h3>
+<p>여러 AI 코딩 작업을 병렬로 돌리며 관리하는 방식을 소개한다(제목 기준).</p>
+<span class="tags">요즘IT · 12/05 확인</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/4043/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[요즘IT] 실제 웹페이지 위에서 디자인을 수정하는 ‘Design Mode’</h3>
+<p>화면 시안이 아니라 실제 웹페이지 위에서 바로 디자인을 고치는 기능 소개(제목 기준).</p>
+<span class="tags">요즘IT · 12/05 확인</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/4049/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[요즘IT] [AX일지] 마케터 2명이 제 ERP 화면을 다 바꿨습니다</h3>
+<p>비개발 직군이 AI로 업무 시스템 화면을 고친 경험담(제목 기준).</p>
+<span class="tags">요즘IT · 12/05 확인</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/4052/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">경제·비즈니스 <small>ECONOMY · 2건</small>
+</div>
+<p class="note">어피티는 홈페이지에 노출된 최신 영상입니다.</p>
+<article class="item">
+<div>
+<h3>[어피티] 연금저축·IRP, 계좌는 만들었는데 무엇을 담아야 할까요?</h3>
+<p>연말정산 세액공제를 받으려는 초보를 위한 계좌 선택·투자 안내 영상.</p>
+<span class="tags">어피티 최신 영상</span>
+</div>
+<a href="https://www.youtube.com/watch?v=J1TP0on0m_c">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[어피티] 환율이 떨어졌는데, 지금 달러를 사도 될까요?</h3>
+<p>달러를 어느 계좌에서 어떻게 살지 고민하는 사람을 위한 설명 영상.</p>
+<span class="tags">어피티 최신 영상</span>
+</div>
+<a href="https://www.youtube.com/watch?v=fJSV0EqFuqc">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">수집 제한 사이트</div>
+<div class="limits">
+<a href="https://platum.kr/trends">Platum·TechCrunch·Zoom(접속 거부)</a>
+<a href="https://venturebeat.com/category/ai/">VentureBeat(요청 제한 429)</a>
+<a href="https://blog.sknetworks.co.kr/?cat=1323">SKN AI트렌드·용산구청 게시판(연결 실패)</a>
+<a href="https://news.appstory.co.kr/news/">앱스토리·디지털인사이트·생각노트·서핏·뉴닉·오픈애즈(목록 내용을 읽지 못함)</a>
+<a href="https://hn.algolia.com/?dateRange=last24h&type=story&query=AI">Reddit·note.com·Hacker News·한빛미디어·브런치·ChatGPT 릴리스 노트·Adobe·Figma·Google 블로그(이번에 확인하지 않았거나 새 글을 특정하지 못함)</a>
+<a href="https://www.canda.blog/">canda.blog·이오플래닛·뉴스젤리·트렌드라이트(최근 14개 호와 겹치거나 오래된 글)</a>
+</div>
+</section>
+</div>
+<div class="tab-panel" id="local">
+<section class="hero">
+<div class="wrap">
+<small>YONGSAN · SEOUL</small>
+<h1>용산 연말 나들이 소식,<br>구청 게시판은 읽지 못했습니다.</h1>
+<p>12월 6일 일요일 호입니다. 용산구청 게시판 접속이 되지 않아 검색에서 찾은 2건만 싣습니다. 날짜는 확인하지 못했습니다.</p>
+</div>
+</section>
+<section>
+<div class="head">용산 프로그램 <small>YONGSAN PROGRAMS · 2건</small>
+</div>
+<p class="note"><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/list.do?menuNo=200228">용산구청 새소식</a> · <a href="https://www.yongsan.go.kr/portal/bbs/B0000042/list.do?menuNo=200229">행사/교육</a></p>
+<table class="local-table">
+<thead>
+<tr>
+<th>제목</th><th>한 줄 요약</th><th>날짜</th><th>링크</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>용산공원 ‘크리스마스 빌리지’</td><td>서울시 미디어허브가 소개한 연말 용산공원 행사. 기간·운영 방식은 원문에서 확인하세요.</td><td>검색 결과 · 날짜 미확인</td><td><a href="https://mediahub.seoul.go.kr/archives/2016378">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>용산어린이정원 ‘어린이 VIP 도슨트 투어’</td><td>사전 예약 필수로 소개된 어린이 대상 투어. 올해 일정은 원문에서 확인하세요.</td><td>검색 결과 · 날짜 미확인</td><td><a href="https://mediahub.seoul.go.kr/archives/2012853">원문 보기 →</a></td>
+</tr>
+</tbody>
+</table>
+</section>
+</div>
+<div class="tab-panel" id="youtube">
+<section class="hero">
+<div class="wrap">
+<small>YOUTUBE PICKS</small>
+<h1>오늘은 추천을 쉽니다.</h1>
+<p>이번 실행에서는 구독 목록을 읽는 Chrome 도구가 없어 구독 중인 채널과 구독자 수를 확인하지 못했습니다. 확인되지 않은 채널은 추천하지 않는다는 기준에 따라 오늘은 싣지 않았습니다.</p>
+</div>
+</section>
+<section>
+<div class="head black">이번 추천 <small>0 CHANNEL</small>
+</div>
+<table class="local-table">
+<thead>
+<tr>
+<th>채널명</th><th>어떤 채널인지</th><th>닮은 구독 채널 또는 범주</th><th>링크</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</section>
+</div>
+</main>
+<dialog class="favorites-dialog" id="favorites-dialog">
+<div class="favorites-head">
+<h2>모아보기</h2>
+<div class="favorites-actions">
+<button class="favorites-export" type="button" id="favorites-export">MD로 내보내기</button>
+<button class="favorites-close" type="button" id="favorites-close">닫기</button>
+</div>
+</div>
+<ul class="favorites-list" id="favorites-list">
+</ul>
+<p class="favorites-empty" id="favorites-empty">별표를 누른 항목이 여기에 모입니다.</p>
+</dialog>
+<script>(()=>{const key='ai-daily-favorites-v1',dialog=document.querySelector('#favorites-dialog'),list=document.querySelector('#favorites-list'),empty=document.querySelector('#favorites-empty'),count=document.querySelector('#favorites-count'),exportButton=document.querySelector('#favorites-export');const read=()=>{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return[]}},write=items=>localStorage.setItem(key,JSON.stringify(items));const reportDate=()=>document.title.match(/\d{4}\.\d{2}\.\d{2}/)?.[0].replaceAll('.','-')||new Date().toISOString().slice(0,10);const exportMarkdown=()=>{const date=reportDate(),items=read(),md=['# 모아보기 — '+date,''];if(items.length)items.forEach(item=>md.push('- ['+item.title.replaceAll('[','\\[').replaceAll(']','\\]')+']('+item.href+')\\n  - '+item.section));else md.push('_저장한 항목이 없습니다._');const url=URL.createObjectURL(new Blob([md.join('\\n')],{type:'text/markdown;charset=utf-8'})),link=document.createElement('a');link.href=url;link.download=date+'.md';link.click();URL.revokeObjectURL(url)};const render=()=>{const items=read();count.textContent=items.length;list.replaceChildren();empty.hidden=items.length>0;items.forEach(item=>{const row=document.createElement('li'),copy=document.createElement('div'),link=document.createElement('a'),meta=document.createElement('span'),remove=document.createElement('button');link.href=item.href;link.textContent=item.title;link.target='_blank';meta.className='favorites-meta';meta.textContent=item.section;remove.className='favorite-remove';remove.type='button';remove.textContent='삭제';remove.addEventListener('click',()=>{write(read().filter(saved=>saved.id!==item.id));render();sync()});copy.append(link,meta);row.append(copy,remove);list.append(row)})};const sync=()=>{const ids=new Set(read().map(item=>item.id));document.querySelectorAll('[data-favorite-id]').forEach(button=>{const saved=ids.has(button.dataset.favoriteId);button.setAttribute('aria-pressed',saved);button.textContent=saved?'★':'☆';button.setAttribute('aria-label',saved?'즐겨찾기 삭제':'즐겨찾기 추가')})};const add=(node,title,href,section,klass)=>{const id=section+'|'+title,button=document.createElement('button');button.type='button';button.className=klass;button.dataset.favoriteId=id;button.addEventListener('click',()=>{const items=read(),saved=items.some(item=>item.id===id);write(saved?items.filter(item=>item.id!==id):[...items,{id,title,href,section}]);render();sync()});if(klass==='table-star')node.querySelector('td').prepend(button);else node.insertBefore(button,node.querySelector('a'));};document.querySelectorAll('#ai .item').forEach(node=>add(node,node.querySelector('h3').textContent,node.querySelector('a').href,'AI DAILY','fav-toggle'));document.querySelectorAll('#local tbody tr').forEach(node=>add(node,node.querySelector('td').textContent,node.querySelector('a').href,'용산, 서울 소식','table-star'));document.querySelectorAll('#youtube tbody tr').forEach(node=>add(node,node.querySelector('td').textContent,node.querySelector('a').href,'유튜브추천','table-star'));document.querySelector('#favorites-open').addEventListener('click',()=>dialog.showModal());exportButton.addEventListener('click',exportMarkdown);document.querySelector('#favorites-close').addEventListener('click',()=>dialog.close());render();sync()})();</script>
+</body>
+</html>
