@@ -204,3 +204,13 @@
 - 2026-12-04 · https://www.youtube.com/@cyoolater · 디자이너 일상
 - 2026-12-04 · https://www.youtube.com/@pjh_elegantlife · 패션
 - 2026-12-04 · https://www.youtube.com/@마이찬 · 뷰티
+- 2026-12-05 · https://www.youtube.com/@reporterYJ · AI 활용
+- 2026-12-05 · https://www.youtube.com/@avon_home · 정리·집 꾸미기
+- 2026-12-05 · https://www.youtube.com/@iam_jiminique · 정리·집 꾸미기
+- 2026-12-05 · https://www.youtube.com/@minimallifejin · 살림·미니멀
+- 2026-12-05 · https://www.youtube.com/@중년뷰티_결Gyul · 뷰티
+- 2026-12-05 · https://www.youtube.com/@GOSOOsDailySnap · 육아 일상
+- 2026-12-05 · https://www.youtube.com/@책읽는신쌤 · 독서
+- 2026-12-05 · https://www.youtube.com/@dormi0927 · 기록
+- 2026-12-05 · https://www.youtube.com/@youbuddy_day · 직장인·영어
+- 2026-12-05 · https://www.youtube.com/@hellojennie_english · 직장인·영어
