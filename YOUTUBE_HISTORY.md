@@ -214,3 +214,12 @@
 - 2026-12-05 · https://www.youtube.com/@dormi0927 · 기록
 - 2026-12-05 · https://www.youtube.com/@youbuddy_day · 직장인·영어
 - 2026-12-05 · https://www.youtube.com/@hellojennie_english · 직장인·영어
+- 2026-12-06 · https://www.youtube.com/@sirealco · AI 활용
+- 2026-12-06 · https://www.youtube.com/@dalbeehq · AI 활용
+- 2026-12-06 · https://www.youtube.com/@sevity · 내 집 마련
+- 2026-12-06 · https://www.youtube.com/@pigcouple · 워킹맘·육아
+- 2026-12-06 · https://www.youtube.com/@sow_style · 40대 이상 패션
+- 2026-12-06 · https://www.youtube.com/@daoom_yeoon · 운동·루틴
+- 2026-12-06 · https://www.youtube.com/@dana_reading · 독서·교양
+- 2026-12-06 · https://www.youtube.com/@큐리kyuri · 기록
+- 2026-12-06 · https://www.youtube.com/@kimberly · 영어
