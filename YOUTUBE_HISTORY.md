@@ -223,3 +223,11 @@
 - 2026-12-06 · https://www.youtube.com/@dana_reading · 독서·교양
 - 2026-12-06 · https://www.youtube.com/@큐리kyuri · 기록
 - 2026-12-06 · https://www.youtube.com/@kimberly · 영어
+- 2026-12-07 · https://www.youtube.com/@claudical · AI 활용
+- 2026-12-07 · https://www.youtube.com/@블룸_ai · AI 활용
+- 2026-12-07 · https://www.youtube.com/@misonugoolmina · 일상·뷰티
+- 2026-12-07 · https://www.youtube.com/@yeofree92 · 직장인·가계
+- 2026-12-07 · https://www.youtube.com/@열정피엠 · 내 집 마련
+- 2026-12-07 · https://www.youtube.com/@pomnaenglish · 직장인·영어
+- 2026-12-07 · https://www.youtube.com/@진성은디자인 · 집·인테리어
+- 2026-12-07 · https://www.youtube.com/@mingsom_bubu · 육아
