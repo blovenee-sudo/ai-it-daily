@@ -231,3 +231,13 @@
 - 2026-12-07 · https://www.youtube.com/@pomnaenglish · 직장인·영어
 - 2026-12-07 · https://www.youtube.com/@진성은디자인 · 집·인테리어
 - 2026-12-07 · https://www.youtube.com/@mingsom_bubu · 육아
+- 2026-12-08 · https://www.youtube.com/@greenkokki · AI 활용
+- 2026-12-08 · https://www.youtube.com/@김이솝의AI가이드 · AI 활용
+- 2026-12-08 · https://www.youtube.com/@집밥연진이 · 살림·집밥
+- 2026-12-08 · https://www.youtube.com/@stellawooooo · 영어
+- 2026-12-08 · https://www.youtube.com/@JanaenglishT · 영어
+- 2026-12-08 · https://www.youtube.com/@Wooharu · 육아·살림
+- 2026-12-08 · https://www.youtube.com/@dmom · 디자인
+- 2026-12-08 · https://www.youtube.com/@kim_alpaca · 직장인
+- 2026-12-08 · https://www.youtube.com/@roommate_diary · 일상·집
+- 2026-12-08 · https://www.youtube.com/@beauty_juicyssam · 뷰티
