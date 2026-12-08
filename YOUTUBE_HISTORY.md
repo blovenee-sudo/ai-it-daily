@@ -241,3 +241,12 @@
 - 2026-12-08 · https://www.youtube.com/@kim_alpaca · 직장인
 - 2026-12-08 · https://www.youtube.com/@roommate_diary · 일상·집
 - 2026-12-08 · https://www.youtube.com/@beauty_juicyssam · 뷰티
+- 2026-12-09 · https://www.youtube.com/@workai_lab · AI 활용
+- 2026-12-09 · https://www.youtube.com/@코딩알려주는누나 · AI 활용
+- 2026-12-09 · https://www.youtube.com/@sujinnam2018 · 영어
+- 2026-12-09 · https://www.youtube.com/@lovechoiahin · 육아
+- 2026-12-09 · https://www.youtube.com/@alicehuh · 내 집 마련
+- 2026-12-09 · https://www.youtube.com/@새니 · 내 집 마련
+- 2026-12-09 · https://www.youtube.com/@thera-테라 · 가계·재테크
+- 2026-12-09 · https://www.youtube.com/@just_sonjoohee · 뷰티
+- 2026-12-09 · https://www.youtube.com/@guszls · 일상
