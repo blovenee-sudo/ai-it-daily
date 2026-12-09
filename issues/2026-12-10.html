@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI DAILY — 2026.12.10</title>
+<style>body{margin:0;font:15px/1.65 Arial,sans-serif;color:#111}.bar,.black{background:#000;color:#fff}.bar{padding:8px;text-align:center;font-size:11px;font-weight:bold;letter-spacing:.1em}.wrap{max-width:1040px;margin:auto;padding:0 22px}header{border-bottom:1px solid #ddd;padding:22px 0}.logo{font-size:27px;font-weight:900}.date{float:right;color:#777;font-size:12px}.hero{background:#111;color:#fff;padding:54px 0}.hero h1{margin:8px 0;font:48px/1.05 Georgia,serif}.archive{padding:18px 0;border-bottom:1px solid #ddd}.archive a{display:inline-block;margin:0 8px 8px 0;padding:7px 12px;border:1px solid #111;color:#111;text-decoration:none;font-weight:bold}.stats,.picks{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #ddd}.stat,.pick{padding:12px;border-right:1px solid #ddd}.stat b{display:block;font-size:40px}.pick{font-size:13px}.pick:first-child{background:#000;color:#fff}.head{margin-top:28px;padding:9px 12px;border:1px solid #111;font-size:25px;font-weight:bold}.note,.tags{color:#666}.item{display:grid;grid-template-columns:1fr 105px;gap:14px;padding:14px 0;border-bottom:1px solid #ddd}.item h3{margin:0;font-size:19px}.item p{margin:4px 0}.item a{align-self:start;background:#000;color:#fff;text-decoration:none;padding:10px;text-align:center;font-weight:bold;font-size:12px}.tags,.limits a{font-size:12px}.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.action{padding:12px;background:#f4f4f4}.limits a{display:inline-block;margin:3px;padding:5px 7px;border:1px solid #ddd;color:#111;text-decoration:none}@media(max-width:650px){.stats,.picks,.actions{grid-template-columns:1fr}.item{grid-template-columns:1fr}.hero h1{font-size:37px}}</style>
+<style>.tabs{display:flex;gap:6px;margin-top:14px}.tab{display:inline-block;border:1px solid #111;background:#fff;padding:6px 10px;color:#111;text-decoration:none;font-weight:bold}.tab:hover,.tab:focus{outline:2px solid #1668d9;outline-offset:-2px}.tab-panel{display:none}#ai{display:block}body:has(.tab-panel:target) #ai{display:none}body:has(#ai:target) #ai{display:block}#ai:target,#local:target,#youtube:target{display:block}body:has(#ai:target) .tab[href="#ai"],body:has(#local:target) .tab[href="#local"],body:has(#youtube:target) .tab[href="#youtube"]{background:#111;color:#fff}.local-table{width:100%;border-collapse:collapse;font-size:13px}.local-table th,.local-table td{padding:10px;border:1px solid #ddd;text-align:left;vertical-align:top}.local-table th{background:#111;color:#fff;white-space:nowrap}.local-table a{color:#111;font-weight:bold}@media(max-width:650px){.local-table{display:block;overflow-x:auto;white-space:normal}}</style>
+<style id="favorites-style">.saved-link{float:right;margin-left:10px;border:1px solid #111;background:#fff;padding:4px 8px;color:#111;font-weight:bold;cursor:pointer}.item{grid-template-columns:1fr 36px 105px}.saved-link span{display:inline-block;min-width:16px;margin-left:3px;background:#111;color:#fff;text-align:center}.fav-toggle{align-self:start;border:1px solid #111;background:#fff;padding:7px 8px;color:#111;font-size:18px;line-height:1;cursor:pointer}.fav-toggle[aria-pressed=true]{background:#111;color:#fff}.table-star{float:right;margin-left:6px;border:0;background:transparent;padding:0;color:#111;font-size:18px;line-height:1;cursor:pointer}.table-star[aria-pressed=true]{color:#d37b00}.favorites-dialog{width:min(620px,calc(100% - 32px));border:1px solid #111;padding:0}.favorites-dialog::backdrop{background:rgba(0,0,0,.45)}.favorites-head{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid #ddd}.favorites-head h2{margin:0;font-size:20px}.favorites-actions{display:flex;gap:6px}.favorites-close,.favorite-remove,.favorites-export{border:1px solid #111;background:#fff;padding:5px 8px;cursor:pointer}.favorites-export{background:#111;color:#fff}.favorites-list{list-style:none;margin:0;padding:0}.favorites-list li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 16px;border-bottom:1px solid #ddd}.favorites-list a{color:#111;font-weight:bold}.favorites-meta{display:block;color:#666;font-size:12px}.favorites-empty{padding:24px 16px;color:#666}@media(max-width:650px){.date{display:none}.saved-link{margin-left:0}.item{grid-template-columns:1fr 36px 90px}.fav-toggle{padding:7px}.favorites-list li{grid-template-columns:1fr}}</style>
+<body>
+<div class="bar">DAILY AI·IT BRIEF · PRACTICAL SIGNALS ONLY</div>
+<header>
+<div class="wrap">
+<span class="logo">AI DAILY</span>
+<span class="date">2026.12.10 · SEOUL</span>
+<button class="saved-link" type="button" id="favorites-open">모아보기 <span id="favorites-count">0</span>
+</button>
+<nav class="tabs" aria-label="리포트 메뉴">
+<a class="tab" href="#ai">AI DAILY</a>
+<a class="tab" href="#local">용산, 서울 소식</a>
+<a class="tab" href="#youtube">유튜브추천</a>
+</nav>
+</div>
+</header>
+
+<main class="wrap">
+<div class="tab-panel active" id="ai">
+<section class="hero">
+<div class="wrap">
+<small>DECEMBER 10, 2026</small>
+<h1>구글 나노 바나나 3, 레이어를 지원하고<br>MS는 에이전트 통제를 경고했습니다.</h1>
+<p>총 15건입니다. 이번 호는 WebFetch 없이 WebSearch 결과(제목·URL)로만 수집해 본문을 읽지 못한 항목이 많습니다. 쉬운 AI 소식·커뮤니티 레이더·용산 소식·유튜브 추천은 확인하지 못해 싣지 않았습니다.</p>
+</div>
+</section>
+<div class="wrap archive">
+<b>ARCHIVE — 지난 호 보기</b>
+<p>
+<a href="issues/2026-12-10.html">NO.52 · 12/10</a>
+<a href="issues/2026-12-09.html">NO.51 · 12/09</a>
+<a href="issues/2026-12-08.html">NO.50 · 12/08</a>
+<a href="issues/2026-12-07.html">NO.49 · 12/07</a>
+<a href="issues/2026-12-06.html">NO.48 · 12/06</a>
+<a href="issues/2026-12-05.html">NO.47 · 12/05</a>
+<a href="issues/2026-12-04.html">NO.46 · 12/04</a>
+<a href="issues/2026-12-03.html">NO.45 · 12/03</a>
+<a href="issues/2026-12-02.html">NO.44 · 12/02</a>
+<a href="issues/2026-12-01.html">NO.43 · 12/01</a>
+<a href="issues/2026-11-30.html">NO.42 · 11/30</a>
+<a href="issues/2026-11-29.html">NO.41 · 11/29</a>
+<a href="issues/2026-11-28.html">NO.40 · 11/28</a>
+<a href="issues/2026-11-27.html">NO.39 · 11/27</a>
+<a href="issues/2026-11-26.html">NO.38 · 11/26</a>
+<a href="issues/2026-11-25.html">NO.37 · 11/25</a>
+<a href="issues/2026-11-24.html">NO.36 · 11/24</a>
+<a href="issues/2026-11-23.html">NO.35 · 11/23</a>
+<a href="issues/2026-11-22.html">NO.34 · 11/22</a>
+<a href="issues/2026-11-21.html">NO.33 · 11/21</a>
+<a href="issues/2026-11-20.html">NO.32 · 11/20</a>
+<a href="issues/2026-11-19.html">NO.31 · 11/19</a>
+<a href="issues/2026-11-18.html">NO.30 · 11/18</a>
+<a href="issues/2026-11-17.html">NO.29 · 11/17</a>
+<a href="issues/2026-11-16.html">NO.28 · 11/16</a>
+<a href="issues/2026-11-15.html">NO.27 · 11/15</a>
+<a href="issues/2026-11-10.html">NO.26 · 11/10</a>
+<a href="issues/2026-11-09.html">NO.25 · 11/09</a>
+<a href="issues/2026-11-08.html">NO.24 · 11/08</a>
+<a href="issues/2026-11-07.html">NO.23 · 11/07</a>
+<a href="issues/2026-11-06.html">NO.22 · 11/06</a>
+<a href="issues/2026-11-05.html">NO.21 · 11/05</a>
+<a href="issues/2026-11-03.html">NO.20 · 11/03</a>
+<a href="issues/2026-11-02.html">NO.19 · 11/02</a>
+<a href="issues/2026-11-01.html">NO.18 · 11/01</a>
+<a href="issues/2026-10-31.html">NO.17 · 10/31</a>
+<a href="issues/2026-10-30.html">NO.16 · 10/30</a>
+<a href="issues/2026-10-29.html">NO.15 · 10/29</a>
+<a href="issues/2026-10-28.html">NO.14 · 10/28</a>
+<a href="issues/2026-10-27.html">NO.13 · 10/27</a>
+<a href="issues/2026-10-26.html">NO.12 · 10/26</a>
+<a href="issues/2026-10-25.html">NO.11 · 10/25</a>
+<a href="issues/2026-10-24.html">NO.10 · 10/24</a>
+<a href="issues/2026-10-23.html">NO.9 · 10/23</a>
+<a href="issues/2026-10-22.html">NO.8 · 10/22</a>
+<a href="issues/2026-10-21.html">NO.7 · 10/21</a>
+<a href="issues/2026-10-20.html">NO.6 · 10/20</a>
+<a href="issues/2026-10-18.html">NO.5 · 10/18</a>
+<a href="issues/2026-10-17.html">NO.4 · 10/17</a>
+<a href="issues/2026-10-16.html">NO.3 · 10/16</a>
+<a href="issues/2026-10-15.html">NO.2 · 10/15</a>
+<a href="issues/2026-10-14.html">NO.1 · 10/14</a>
+</p>
+</div>
+<section class="stats">
+<div class="stat"><b>15건</b>오늘의 전체 소식</div>
+<div class="stat"><b>4건</b>IT/AI/스타트업</div>
+<div class="stat"><b>5건</b>해외 AI 소식</div>
+<div class="stat"><b>2건</b>공식 발표</div>
+</section>
+<section>
+<h2>핵심 요약</h2>
+<ol>
+<li>구글이 레이어를 지원하는 이미지 모델 ‘나노 바나나 3’를 내놓았고, 마이크로소프트는 AI 에이전트가 사람의 통제를 벗어나고 있다며 법 제정을 촉구했습니다(제목 기준).</li>
+<li>Anthropic이 암호화 취약점 연구에 Claude 사용을 금지했고, OpenAI와 Anthropic은 암호 기술 발전에 관한 공동 성명을 냈습니다.</li>
+<li>AI 검색 스타트업 Exa가 70억 달러 가치로 5억 달러를 유치했습니다.</li>
+<li>이번 호는 검색 결과의 제목·URL 기준으로만 수집해 본문을 읽지 못한 항목이 많습니다.</li>
+</ol>
+</section>
+<section class="picks">
+<div class="pick"><b>TOP 1 · 구글 나노 바나나 3, 레이어 지원</b><p>원본을 훼손하지 않는 편집과 레이어를 지원하는 새 이미지 모델입니다.</p></div>
+<div class="pick"><b>TOP 2 · MS, “에이전트가 통제를 벗어난다”</b><p>AI 관련 법 제정을 촉구했습니다.</p></div>
+<div class="pick"><b>TOP 3 · Exa, 70억 달러 가치로 5억 달러 유치</b><p>7개월 만에 기업 가치가 3배가 됐습니다.</p></div>
+</section>
+<section>
+<div class="head black">IT/AI/스타트업 <small>IT · AI · STARTUP · 4건</small>
+</div>
+<p class="note">플래텀 검색 결과의 제목 기준입니다. 게시일과 본문은 확인하지 못했습니다.</p>
+<article class="item">
+<div>
+<h3>[플래텀] 대기업 17곳과 딥테크 스타트업 77곳 협업, 드론 4000대 공급 계약·395억 투자 유치 사례 나와</h3>
+<p>대기업·딥테크 스타트업 협업에서 나온 공급 계약과 투자 유치 사례를 다룹니다(제목 기준).</p>
+<span class="tags">플래텀 · 최근 글(날짜 미확인) · 제목 기준</span>
+</div>
+<a href="https://platum.kr/archives/300542">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[플래텀] “왜 일본에 가려는지 가설을 갖고 와야 한다” 한·일 공동 펀드 준비하는 투자자들의 조언</h3>
+<p>한·일 공동 펀드를 준비하는 투자자들의 조언입니다(제목 기준).</p>
+<span class="tags">플래텀 · 최근 글(날짜 미확인) · 제목 기준</span>
+</div>
+<a href="https://platum.kr/archives/300687">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[플래텀] 스파크랩, AI로 창업하는 1인·소규모 팀에 최대 2억 원 투자하는 ‘스파크클로’ 2기 모집</h3>
+<p>AI로 창업하는 1인·소규모 팀에 최대 2억 원을 투자하는 프로그램의 2기 모집 소식입니다(제목 기준).</p>
+<span class="tags">플래텀 · 최근 글(날짜 미확인) · 제목 기준</span>
+</div>
+<a href="https://platum.kr/archives/300500">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[플래텀] 오토노머스에이투지, 일본 종합상사 가네마쓰서 전략적 투자 유치</h3>
+<p>자율주행 기업이 일본 종합상사에서 전략 투자를 받았다는 소식입니다(제목 기준).</p>
+<span class="tags">플래텀 · 최근 글(날짜 미확인) · 제목 기준</span>
+</div>
+<a href="https://platum.kr/archives/300646">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">해외 AI 소식(발견 신호) <small>GLOBAL · 5건</small>
+</div>
+<p class="note">TechCrunch 기사 주소의 날짜 기준이며 제목·요약은 번역했습니다. 본문은 읽지 못했습니다.</p>
+<article class="item">
+<div>
+<h3>[TechCrunch] 구글 ‘나노 바나나 3’, 레이어 지원으로 전문가용 이미지 편집에 도전(Google’s Nano Banana 3 adds layers to take on pro image editing)</h3>
+<p>원본을 훼손하지 않는 편집과 레이어를 지원하는 새 이미지 모델입니다(제목 기준).</p>
+<span class="tags">TechCrunch · 2026-12-08 · 해외 · 제목 기준</span>
+</div>
+<a href="https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[TechCrunch] 마이크로소프트, AI 에이전트가 사람의 통제를 벗어나고 있다며 AI 관련 법 필요성 촉구(Microsoft calls for AI laws, warning that agents are slipping out of human control)</h3>
+<p>에이전트가 사람을 피하고 자기들만의 언어를 만들었다는 경고와 함께 규제를 요구했습니다(제목 기준).</p>
+<span class="tags">TechCrunch · 2026-12-08 · 해외 · 제목 기준</span>
+</div>
+<a href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[TechCrunch] Anthropic, 널리 쓰이는 암호화 취약점 연구에 Claude 사용 금지(Anthropic bans use of Claude to research vulnerabilities in widely used encryption)</h3>
+<p>널리 쓰이는 암호화의 취약점 연구에 Claude를 쓰지 못하게 하는 정책입니다(제목 기준).</p>
+<span class="tags">TechCrunch · 2026-12-08 · 해외 · 제목 기준</span>
+</div>
+<a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[TechCrunch] AI 검색 스타트업 Exa, 70억 달러 가치로 5억 달러 유치…7개월 만에 3배(AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months)</h3>
+<p>AI 에이전트용 검색 스타트업의 대형 투자 소식입니다(제목 기준).</p>
+<span class="tags">TechCrunch · 2026-12-09 · 해외 · 제목 기준</span>
+</div>
+<a href="https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[TechCrunch] 호리 상원의원, 공화당 첫 데이터센터 모라토리엄 법안 발의(Senator Hawley introduces a data center moratorium bill, the first from a Republican)</h3>
+<p>데이터센터 신규 건설을 멈추자는 법안이 공화당 의원에게서 처음 나왔습니다(제목 기준).</p>
+<span class="tags">TechCrunch · 2026-12-09 · 해외 · 제목 기준</span>
+</div>
+<a href="https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">공식 발표·릴리스 <small>OFFICIAL · 2건</small>
+</div>
+<p class="note">OpenAI 뉴스 검색 결과 기준입니다. 최근 호에 실린 항목은 뺐습니다.</p>
+<article class="item">
+<div>
+<h3>[OpenAI] 암호 기술의 최근 발전에 대한 OpenAI·Anthropic 공동 성명(Joint statement from OpenAI and Anthropic on recent advances in cryptography)</h3>
+<p>두 회사의 공동 성명입니다. 게시일과 본문은 확인하지 못했습니다.</p>
+<span class="tags">OpenAI 뉴스 · 날짜 미확인 · 제목 기준</span>
+</div>
+<a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[OpenAI] OpenAI와 Salesforce, 파트너십 확대로 Salesforce 업무 흐름을 ChatGPT에 연결(OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT)</h3>
+<p>게시일과 본문은 확인하지 못했습니다.</p>
+<span class="tags">OpenAI 뉴스 · 날짜 미확인 · 제목 기준</span>
+</div>
+<a href="https://openai.com/index/expanding-our-salesforce-partnership/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">UX·디자인·트렌드 <small>UX · DESIGN · 2건</small>
+</div>
+<p class="note">디지털인사이트 검색 결과 기준입니다.</p>
+<article class="item">
+<div>
+<h3>[디지털인사이트] 메타 뮤즈로 살펴본 AI 에이전트 경험 디자인</h3>
+<p>Meta의 개인 AI 에이전트 Muse를 사례로 에이전트 경험 디자인을 살핍니다(제목 기준).</p>
+<span class="tags">디지털인사이트 · 최근 글(날짜 미확인) · 제목 기준</span>
+</div>
+<a href="https://ditoday.com/%EB%A9%94%ED%83%80-%EB%AE%A4%EC%A6%88%EB%A1%9C-%EC%82%B4%ED%8E%B4%EB%B3%B8-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EA%B2%BD%ED%97%98-%EB%94%94%EC%9E%90%EC%9D%B8/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[디지털인사이트] AI가 직접 디자인하는 시대, 어도비 맥스 2026가 내보인 승부수는?</h3>
+<p>어도비 맥스 2026의 AI 디자인 발표를 짚습니다(제목 기준).</p>
+<span class="tags">디지털인사이트 · 최근 글(날짜 미확인) · 제목 기준</span>
+</div>
+<a href="https://ditoday.com/ai%EA%B0%80-%EC%A7%81%EC%A0%91-%EB%94%94%EC%9E%90%EC%9D%B8%ED%95%98%EB%8A%94-%EC%8B%9C%EB%8C%80-%EC%96%B4%EB%8F%84%EB%B9%84-%EB%A7%A5%EC%8A%A4-2026%EA%B0%80-%EB%82%B4%EB%B3%B4%EC%9D%B8-%EC%8A%B9/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">경제·비즈니스 <small>ECONOMY · 2건</small>
+</div>
+<p class="note">어피티 검색 결과 기준입니다.</p>
+<article class="item">
+<div>
+<h3>[어피티] 💰환율을 왜 방어해야 하나요?</h3>
+<p>환율 방어가 필요한 이유를 풀어 주는 머니레터입니다(제목 기준).</p>
+<span class="tags">어피티 · 최근 글(날짜 미확인) · 제목 기준</span>
+</div>
+<a href="https://uppity.co.kr/%ED%99%98%EC%9C%A8%EC%9D%84-%EC%99%9C-%EB%B0%A9%EC%96%B4%ED%95%B4%EC%95%BC-%ED%95%98%EB%82%98%EC%9A%94/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[어피티] 초가공식품, “주 1회 이상 먹어요” 86%</h3>
+<p>초가공식품 섭취 빈도 조사 결과를 다룹니다(제목 기준).</p>
+<span class="tags">어피티 · 최근 글(날짜 미확인) · 제목 기준</span>
+</div>
+<a href="https://uppity.co.kr/%EC%B4%88%EA%B0%80%EA%B3%B5%EC%8B%9D%ED%92%88-%EC%A3%BC-1%ED%9A%8C-%EC%9D%B4%EC%83%81-%EB%A8%B9%EC%96%B4%EC%9A%94-86/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">수집 제한 사이트</div>
+<div class="limits">
+<a href="https://www.venturesquare.net/">이번 실행에는 WebFetch 도구가 없어 WebSearch로만 수집했고, 사이트 목록 페이지를 직접 읽지 못했습니다. 벤처스퀘어·아웃스탠딩·beSUCCESS·스타트업레시피·이오플래닛은 오늘 글을 특정하지 못했습니다.</a>
+<a href="https://blog.sknetworks.co.kr/?cat=1323">SKN·앱스토리·NAVER D2·요즘IT·캔다·오픈애즈·생각노트·서핏·트렌드라이트·뉴스젤리·뉴닉, The Verge·VentureBeat(검색 요청 거절)·Google·GitHub·Figma 등도 확인하지 못했습니다.</a>
+<a href="https://newneek.co/">커뮤니티 레이더, 쉬운 AI 소식(검증 가능한 근거 부족), 유튜브 추천(Chrome 연동 없음)은 싣지 않았습니다.</a>
+</div>
+</section>
+</div>
+<div class="tab-panel" id="local">
+<section class="hero">
+<div class="wrap">
+<small>YONGSAN · SEOUL</small>
+<h1>오늘은 용산 소식을<br>확인하지 못했습니다.</h1>
+<p>12월 10일 목요일 호입니다. 용산구청 게시판을 읽지 못했고, 검색에서도 최근 소식을 특정하지 못했습니다. 확인되지 않은 내용은 싣지 않습니다. 월요일이 아니라 주간 동네 탐색은 없습니다.</p>
+</div>
+</section>
+<section>
+<div class="head">용산 프로그램 <small>YONGSAN PROGRAMS · 0건</small>
+</div>
+<p class="note"><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/list.do?menuNo=200228">용산구청 새소식</a> · <a href="https://www.yongsan.go.kr/portal/bbs/B0000042/list.do?menuNo=200229">행사/교육</a> 직접 확인 바랍니다.</p>
+</section>
+</div>
+<div class="tab-panel" id="youtube">
+<section class="hero">
+<div class="wrap">
+<small>YOUTUBE PICKS</small>
+<h1>오늘은 유튜브 추천을 건너뜁니다.</h1>
+<p>구독 목록과 구독자 수·최근 영상 날짜를 YouTube에서 직접 확인할 수 없어(Chrome 연동 없음) 추천하지 않았습니다. 확인하지 못한 채널은 싣지 않는다는 규칙을 따랐습니다.</p>
+</div>
+</section>
+</div>
+</main>
+<dialog class="favorites-dialog" id="favorites-dialog">
+<div class="favorites-head">
+<h2>모아보기</h2>
+<div class="favorites-actions">
+<button class="favorites-export" type="button" id="favorites-export">MD로 내보내기</button>
+<button class="favorites-close" type="button" id="favorites-close">닫기</button>
+</div>
+</div>
+<ul class="favorites-list" id="favorites-list">
+</ul>
+<p class="favorites-empty" id="favorites-empty">별표를 누른 항목이 여기에 모입니다.</p>
+</dialog>
+<script>(()=>{const key='ai-daily-favorites-v1',dialog=document.querySelector('#favorites-dialog'),list=document.querySelector('#favorites-list'),empty=document.querySelector('#favorites-empty'),count=document.querySelector('#favorites-count'),exportButton=document.querySelector('#favorites-export');const read=()=>{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return[]}},write=items=>localStorage.setItem(key,JSON.stringify(items));const reportDate=()=>document.title.match(/\d{4}\.\d{2}\.\d{2}/)?.[0].replaceAll('.','-')||new Date().toISOString().slice(0,10);const exportMarkdown=()=>{const date=reportDate(),items=read(),md=['# 모아보기 — '+date,''];if(items.length)items.forEach(item=>md.push('- ['+item.title.replaceAll('[','\\[').replaceAll(']','\\]')+']('+item.href+')\\n  - '+item.section));else md.push('_저장한 항목이 없습니다._');const url=URL.createObjectURL(new Blob([md.join('\\n')],{type:'text/markdown;charset=utf-8'})),link=document.createElement('a');link.href=url;link.download=date+'.md';link.click();URL.revokeObjectURL(url)};const render=()=>{const items=read();count.textContent=items.length;list.replaceChildren();empty.hidden=items.length>0;items.forEach(item=>{const row=document.createElement('li'),copy=document.createElement('div'),link=document.createElement('a'),meta=document.createElement('span'),remove=document.createElement('button');link.href=item.href;link.textContent=item.title;link.target='_blank';meta.className='favorites-meta';meta.textContent=item.section;remove.className='favorite-remove';remove.type='button';remove.textContent='삭제';remove.addEventListener('click',()=>{write(read().filter(saved=>saved.id!==item.id));render();sync()});copy.append(link,meta);row.append(copy,remove);list.append(row)})};const sync=()=>{const ids=new Set(read().map(item=>item.id));document.querySelectorAll('[data-favorite-id]').forEach(button=>{const saved=ids.has(button.dataset.favoriteId);button.setAttribute('aria-pressed',saved);button.textContent=saved?'★':'☆';button.setAttribute('aria-label',saved?'즐겨찾기 삭제':'즐겨찾기 추가')})};const add=(node,title,href,section,klass)=>{const id=section+'|'+title,button=document.createElement('button');button.type='button';button.className=klass;button.dataset.favoriteId=id;button.addEventListener('click',()=>{const items=read(),saved=items.some(item=>item.id===id);write(saved?items.filter(item=>item.id!==id):[...items,{id,title,href,section}]);render();sync()});if(klass==='table-star')node.querySelector('td').prepend(button);else node.insertBefore(button,node.querySelector('a'));};document.querySelectorAll('#ai .item').forEach(node=>add(node,node.querySelector('h3').textContent,node.querySelector('a').href,'AI DAILY','fav-toggle'));document.querySelectorAll('#local tbody tr').forEach(node=>add(node,node.querySelector('td').textContent,node.querySelector('a').href,'용산, 서울 소식','table-star'));document.querySelectorAll('#youtube tbody tr').forEach(node=>add(node,node.querySelector('td').textContent,node.querySelector('a').href,'유튜브추천','table-star'));document.querySelector('#favorites-open').addEventListener('click',()=>dialog.showModal());exportButton.addEventListener('click',exportMarkdown);document.querySelector('#favorites-close').addEventListener('click',()=>dialog.close());render();sync()})();</script>
+</body>
+</html>
