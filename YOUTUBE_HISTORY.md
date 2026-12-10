@@ -250,3 +250,12 @@
 - 2026-12-09 · https://www.youtube.com/@thera-테라 · 가계·재테크
 - 2026-12-09 · https://www.youtube.com/@just_sonjoohee · 뷰티
 - 2026-12-09 · https://www.youtube.com/@guszls · 일상
+- 2026-12-11 · https://www.youtube.com/@꿘샘 · AI 활용
+- 2026-12-11 · https://www.youtube.com/@감자나라ai · AI 활용·디자인
+- 2026-12-11 · https://www.youtube.com/@rini_archive · 기록
+- 2026-12-11 · https://www.youtube.com/@hagojaebi100 · 직장인 일상
+- 2026-12-11 · https://www.youtube.com/@leedainn · 육아·집
+- 2026-12-11 · https://www.youtube.com/@mrszzung_diary · 집밥·가계
+- 2026-12-11 · https://www.youtube.com/@kwonsay · 뷰티
+- 2026-12-11 · https://www.youtube.com/@hongsmakeup · 뷰티
+- 2026-12-11 · https://www.youtube.com/@April_ten · 독서·교양
