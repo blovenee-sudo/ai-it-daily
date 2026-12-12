@@ -277,3 +277,9 @@
 - 2026-12-12 · https://www.youtube.com/@김선호의초등사이다 · 육아·교육
 - 2026-12-12 · https://www.youtube.com/@효뎡Dyeong · 집밥·일상
 - 2026-12-12 · https://www.youtube.com/@영종맘-안여사네 · 가족 일상
+- 2026-12-13 · https://www.youtube.com/@CONNECT-AI-LAB · AI 활용
+- 2026-12-13 · https://www.youtube.com/@dream_mom · 육아·교육
+- 2026-12-13 · https://www.youtube.com/@nachimbanmom · 육아·교육
+- 2026-12-13 · https://www.youtube.com/@cardsu493 · 살림·일상
+- 2026-12-13 · https://www.youtube.com/@건강코치다요톡 · 운동·건강
+- 2026-12-13 · https://www.youtube.com/@이상대중년홈트 · 운동·건강
