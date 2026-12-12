@@ -267,3 +267,13 @@
 - 2026-12-12 · https://www.youtube.com/@yumgom · 직장인 루틴
 - 2026-12-12 · https://www.youtube.com/@jenstory21 · 영어·직장인
 - 2026-12-12 · https://www.youtube.com/@돈시육아 · 육아·살림
+- 2026-12-12 · https://www.youtube.com/@SmartDaddyAI · AI 활용
+- 2026-12-12 · https://www.youtube.com/@눈덩이부부 · 가계·재테크
+- 2026-12-12 · https://www.youtube.com/@goodrichproject · 내 집 마련·독서
+- 2026-12-12 · https://www.youtube.com/@100세_다이어리 · 기록
+- 2026-12-12 · https://www.youtube.com/@jeolyak · 살림·절약
+- 2026-12-12 · https://www.youtube.com/@동안뷰티4060 · 뷰티
+- 2026-12-12 · https://www.youtube.com/@총알영어회화 · 영어
+- 2026-12-12 · https://www.youtube.com/@김선호의초등사이다 · 육아·교육
+- 2026-12-12 · https://www.youtube.com/@효뎡Dyeong · 집밥·일상
+- 2026-12-12 · https://www.youtube.com/@영종맘-안여사네 · 가족 일상
