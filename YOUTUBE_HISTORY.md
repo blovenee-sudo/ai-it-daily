@@ -259,3 +259,11 @@
 - 2026-12-11 · https://www.youtube.com/@kwonsay · 뷰티
 - 2026-12-11 · https://www.youtube.com/@hongsmakeup · 뷰티
 - 2026-12-11 · https://www.youtube.com/@April_ten · 독서·교양
+- 2026-12-12 · https://www.youtube.com/@notionactually · AI 활용
+- 2026-12-12 · https://www.youtube.com/@필로소피 · AI 활용
+- 2026-12-12 · https://www.youtube.com/@sketchPP · 인테리어·AI
+- 2026-12-12 · https://www.youtube.com/@easy_home12 · 정리·미니멀
+- 2026-12-12 · https://www.youtube.com/@cosyvlog · 일상 브이로그
+- 2026-12-12 · https://www.youtube.com/@yumgom · 직장인 루틴
+- 2026-12-12 · https://www.youtube.com/@jenstory21 · 영어·직장인
+- 2026-12-12 · https://www.youtube.com/@돈시육아 · 육아·살림
