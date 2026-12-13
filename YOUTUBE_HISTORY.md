@@ -283,3 +283,12 @@
 - 2026-12-13 · https://www.youtube.com/@cardsu493 · 살림·일상
 - 2026-12-13 · https://www.youtube.com/@건강코치다요톡 · 운동·건강
 - 2026-12-13 · https://www.youtube.com/@이상대중년홈트 · 운동·건강
+- 2026-12-14 · https://www.youtube.com/@명랑한쭈 · 운동·살림
+- 2026-12-14 · https://www.youtube.com/@책읽어주는클라우디아 · 독서
+- 2026-12-14 · https://www.youtube.com/@jack-auto-o6h · AI 활용
+- 2026-12-14 · https://www.youtube.com/@챗GPT강사 · AI 활용
+- 2026-12-14 · https://www.youtube.com/@bbyonggeul · 가계·재테크
+- 2026-12-14 · https://www.youtube.com/@jeungeun1071 · 살림
+- 2026-12-14 · https://www.youtube.com/@jindaylove · 정리·집밥
+- 2026-12-14 · https://www.youtube.com/@mothertv · 운동·건강
+- 2026-12-14 · https://www.youtube.com/@buiknam_tv · 내 집 마련
