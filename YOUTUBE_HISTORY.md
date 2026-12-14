@@ -292,3 +292,11 @@
 - 2026-12-14 · https://www.youtube.com/@jindaylove · 정리·집밥
 - 2026-12-14 · https://www.youtube.com/@mothertv · 운동·건강
 - 2026-12-14 · https://www.youtube.com/@buiknam_tv · 내 집 마련
+- 2026-12-15 · https://www.youtube.com/@moonjihae_ · 뷰티
+- 2026-12-15 · https://www.youtube.com/@lovearoha · 살림
+- 2026-12-15 · https://www.youtube.com/@seulchotv · 육아·교육
+- 2026-12-15 · https://www.youtube.com/@howbook · 육아·독서
+- 2026-12-15 · https://www.youtube.com/@rlatjddyd · 운동·건강
+- 2026-12-15 · https://www.youtube.com/@책읽는문학관 · 독서
+- 2026-12-15 · https://www.youtube.com/@codi_sense · 패션
+- 2026-12-15 · https://www.youtube.com/@온네스마스터 · AI 활용
