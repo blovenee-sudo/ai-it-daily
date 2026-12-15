@@ -300,3 +300,10 @@
 - 2026-12-15 · https://www.youtube.com/@책읽는문학관 · 독서
 - 2026-12-15 · https://www.youtube.com/@codi_sense · 패션
 - 2026-12-15 · https://www.youtube.com/@온네스마스터 · AI 활용
+- 2026-12-16 · https://www.youtube.com/@jero_archive · 1인 생활·기록
+- 2026-12-16 · https://www.youtube.com/@raso_rok · 기록
+- 2026-12-16 · https://www.youtube.com/@seeguumcee · 직장인·커리어
+- 2026-12-16 · https://www.youtube.com/@careerhackeralex · AI 시대 일하는 법
+- 2026-12-16 · https://www.youtube.com/@Days · 내 집·공간
+- 2026-12-16 · https://www.youtube.com/@studioggumi · 내 집·공간
+- 2026-12-16 · https://www.youtube.com/@smalldream · 살림·기록

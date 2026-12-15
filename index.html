@@ -2,7 +2,7 @@
 <html lang="ko">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AI DAILY — 2026.12.15</title>
+<title>AI DAILY — 2026.12.16</title>
 <style>body{margin:0;font:15px/1.65 Arial,sans-serif;color:#111}.bar,.black{background:#000;color:#fff}.bar{padding:8px;text-align:center;font-size:11px;font-weight:bold;letter-spacing:.1em}.wrap{max-width:1040px;margin:auto;padding:0 22px}header{border-bottom:1px solid #ddd;padding:22px 0}.logo{font-size:27px;font-weight:900}.date{float:right;color:#777;font-size:12px}.hero{background:#111;color:#fff;padding:54px 0}.hero h1{margin:8px 0;font:48px/1.05 Georgia,serif}.archive{padding:18px 0;border-bottom:1px solid #ddd}.archive a{display:inline-block;margin:0 8px 8px 0;padding:7px 12px;border:1px solid #111;color:#111;text-decoration:none;font-weight:bold}.stats,.picks{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #ddd}.stat,.pick{padding:12px;border-right:1px solid #ddd}.stat b{display:block;font-size:40px}.pick{font-size:13px}.pick:first-child{background:#000;color:#fff}.head{margin-top:28px;padding:9px 12px;border:1px solid #111;font-size:25px;font-weight:bold}.note,.tags{color:#666}.item{display:grid;grid-template-columns:1fr 105px;gap:14px;padding:14px 0;border-bottom:1px solid #ddd}.item h3{margin:0;font-size:19px}.item p{margin:4px 0}.item a{align-self:start;background:#000;color:#fff;text-decoration:none;padding:10px;text-align:center;font-weight:bold;font-size:12px}.tags,.limits a{font-size:12px}.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.action{padding:12px;background:#f4f4f4}.limits a{display:inline-block;margin:3px;padding:5px 7px;border:1px solid #ddd;color:#111;text-decoration:none}@media(max-width:650px){.stats,.picks,.actions{grid-template-columns:1fr}.item{grid-template-columns:1fr}.hero h1{font-size:37px}}</style>
 <style>.tabs{display:flex;gap:6px;margin-top:14px}.tab{display:inline-block;border:1px solid #111;background:#fff;padding:6px 10px;color:#111;text-decoration:none;font-weight:bold}.tab:hover,.tab:focus{outline:2px solid #1668d9;outline-offset:-2px}.tab-panel{display:none}#ai{display:block}body:has(.tab-panel:target) #ai{display:none}body:has(#ai:target) #ai{display:block}#ai:target,#local:target,#youtube:target{display:block}body:has(#ai:target) .tab[href="#ai"],body:has(#local:target) .tab[href="#local"],body:has(#youtube:target) .tab[href="#youtube"]{background:#111;color:#fff}.local-table{width:100%;border-collapse:collapse;font-size:13px}.local-table th,.local-table td{padding:10px;border:1px solid #ddd;text-align:left;vertical-align:top}.local-table th{background:#111;color:#fff;white-space:nowrap}.local-table a{color:#111;font-weight:bold}@media(max-width:650px){.local-table{display:block;overflow-x:auto;white-space:normal}}</style>
 <style id="favorites-style">.saved-link{float:right;margin-left:10px;border:1px solid #111;background:#fff;padding:4px 8px;color:#111;font-weight:bold;cursor:pointer}.item{grid-template-columns:1fr 36px 105px}.saved-link span{display:inline-block;min-width:16px;margin-left:3px;background:#111;color:#fff;text-align:center}.fav-toggle{align-self:start;border:1px solid #111;background:#fff;padding:7px 8px;color:#111;font-size:18px;line-height:1;cursor:pointer}.fav-toggle[aria-pressed=true]{background:#111;color:#fff}.table-star{float:right;margin-left:6px;border:0;background:transparent;padding:0;color:#111;font-size:18px;line-height:1;cursor:pointer}.table-star[aria-pressed=true]{color:#d37b00}.favorites-dialog{width:min(620px,calc(100% - 32px));border:1px solid #111;padding:0}.favorites-dialog::backdrop{background:rgba(0,0,0,.45)}.favorites-head{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid #ddd}.favorites-head h2{margin:0;font-size:20px}.favorites-actions{display:flex;gap:6px}.favorites-close,.favorite-remove,.favorites-export{border:1px solid #111;background:#fff;padding:5px 8px;cursor:pointer}.favorites-export{background:#111;color:#fff}.favorites-list{list-style:none;margin:0;padding:0}.favorites-list li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 16px;border-bottom:1px solid #ddd}.favorites-list a{color:#111;font-weight:bold}.favorites-meta{display:block;color:#666;font-size:12px}.favorites-empty{padding:24px 16px;color:#666}@media(max-width:650px){.date{display:none}.saved-link{margin-left:0}.item{grid-template-columns:1fr 36px 90px}.fav-toggle{padding:7px}.favorites-list li{grid-template-columns:1fr}}</style>
@@ -11,7 +11,7 @@
 <header>
 <div class="wrap">
 <span class="logo">AI DAILY</span>
-<span class="date">2026.12.15 · SEOUL</span>
+<span class="date">2026.12.16 · SEOUL</span>
 <button class="saved-link" type="button" id="favorites-open">모아보기 <span id="favorites-count">0</span>
 </button>
 <nav class="tabs" aria-label="리포트 메뉴">
@@ -26,14 +26,15 @@
 <div class="tab-panel active" id="ai">
 <section class="hero">
 <div class="wrap">
-<small>DECEMBER 15, 2026</small>
-<h1>Gemini Live가 통화 중에도 일하고, ChatGPT가 Mac 화면을 직접 다룹니다.</h1>
-<p>총 14건입니다. 벤처스퀘어·아웃스탠딩 RSS, GitHub·Google·OpenAI 공식 피드, Hacker News를 직접 읽었습니다. 12/13 호에 실린 Gemini 에이전트·GPT-6.3 Astra·스타트업 트렌드리포트는 제외했습니다.</p>
+<small>DECEMBER 16, 2026</small>
+<h1>Gemini가 Mac에서 무료로 일하고, ChatGPT는 Chat과 Work를 하나로 합칩니다.</h1>
+<p>총 25건입니다. 벤처스퀘어·아웃스탠딩·플래텀 RSS, Google·GitHub·OpenAI·Anthropic 공식 페이지, The Verge·TechCrunch, Hacker News, GPT AI Academy를 직접 읽었습니다. 12/15 호에 실린 Skydive·Gemini Live 에이전트, 12/13 호의 Claude Duet, DeepSeek V4.1, AI Hulud는 제외했습니다.</p>
 </div>
 </section>
 <div class="wrap archive">
 <b>ARCHIVE — 지난 호 보기</b>
 <p>
+<a href="issues/2026-12-16.html">NO.58 · 12/16</a>
 <a href="issues/2026-12-15.html">NO.57 · 12/15</a>
 <a href="issues/2026-12-14.html">NO.56 · 12/14</a>
 <a href="issues/2026-12-13.html">NO.55 · 12/13</a>
@@ -94,163 +95,261 @@
 </p>
 </div>
 <section class="stats">
-<div class="stat"><b>14건</b>오늘의 전체 소식</div>
+<div class="stat"><b>25건</b>오늘의 전체 소식</div>
 <div class="stat"><b>5건</b>IT/AI/스타트업</div>
-<div class="stat"><b>2건</b>해외 AI 소식</div>
-<div class="stat"><b>3건</b>공식 발표</div>
+<div class="stat"><b>5건</b>해외 AI 소식</div>
+<div class="stat"><b>6건</b>공식 발표</div>
 </section>
 <section>
 <h2>핵심 요약</h2>
 <ol>
-<li>Google이 Gemini Live를 통화 중에도 일하고 끊은 뒤에도 마무리하는 에이전트로 올렸습니다.</li>
-<li>OpenAI Skydive는 ChatGPT가 Mac 화면을 보며 직접 조작하는 기능입니다.</li>
-<li>npm이 2027년 2월 28일부터 2FA 우회 토큰 직접 배포를 끝내고, 패키지 방화벽은 Python까지 넓어졌습니다.</li>
-<li>국내에서는 챗GPT 안에서 AI 목소리를 만드는 타입캐스트 플러그인이 나왔습니다.</li>
+<li>Mac용 Gemini 앱의 ‘컴퓨터 사용’이 무료가 되어 반복 작업을 뒤에서 대신 처리합니다.</li>
+<li>ChatGPT는 Chat·Work 탭을 하나로 합치고 Codex와 사용량 한도를 함께 씁니다.</li>
+<li>정부 지원 무료 AI ‘모두의 AI’가 12월 15일 열렸습니다(에이닷올·톡톡박사·이음큐브).</li>
+<li>GitHub Copilot은 클라우드에서 앱을 직접 실행·테스트하고, PR에는 Artifacts 탭이 생겼습니다.</li>
 </ol>
 </section>
 <section class="picks">
-<div class="pick"><b>TOP 1 · Gemini Live, 일하는 에이전트로</b><p>대화하면서 일을 처리하고 통화를 끊은 뒤에도 작업을 이어갑니다.</p></div>
-<div class="pick"><b>TOP 2 · ChatGPT Skydive</b><p>글이나 음성으로 시키면 ChatGPT가 Mac 화면을 보며 작업합니다.</p></div>
-<div class="pick"><b>TOP 3 · npm 2FA 우회 토큰 종료 예고</b><p>패키지를 배포하는 사람이라면 2027년 2월 28일 전에 배포 방식을 점검해야 합니다.</p></div>
+<div class="pick"><b>TOP 1 · Gemini 컴퓨터 사용, Mac에서 무료</b><p>PDF 내용 옮기기·웹 양식 채우기 같은 일을 맡기고 진행 화면만 지켜보면 됩니다.</p></div>
+<div class="pick"><b>TOP 2 · ChatGPT Chat·Work 통합</b><p>질문하다가 바로 만들기로 넘어가고, Codex와 사용량을 나눠 씁니다.</p></div>
+<div class="pick"><b>TOP 3 · ‘모두의 AI’ 출시</b><p>전화·카톡·TV로 쓰는 무료 국산 AI 세 가지가 문을 열었습니다.</p></div>
 </section>
 <section>
-<div class="head black">쉬운 AI 소식 <small>EASY AI · 4건</small>
+<div class="head black">쉬운 AI <small>EASY AI · 4건</small>
 </div>
 <p class="note">일반인이 바로 써 볼 만한 도구·팁 2건, 바이브코딩 1건, 활용 사례 1건입니다.</p>
 <article class="item">
 <div>
-<h3>[쉬운 AI] Gemini Live가 통화 중에도 일하고 끊은 뒤에도 마무리합니다 (The biggest upgrade to Gemini Live yet)</h3>
-<p>Gemini Live가 대화하면서 일을 처리하고, 통화를 끊은 뒤에도 작업을 이어서 끝내는 에이전트로 바뀌었다고 Google이 밝혔습니다.</p>
-<span class="tags">Google 블로그 · 2026-12-14</span>
+<h3>[쉬운 AI] Mac용 Gemini 앱에서 ‘컴퓨터 사용’이 무료가 됐습니다 (Gemini’s computer use is now free on Mac)</h3>
+<p>PDF에서 내용을 뽑아 웹 양식을 채우는 식의 반복 작업을 Gemini가 뒤에서 대신하고, 채팅창에서 진행 화면을 볼 수 있습니다.</p>
+<span class="tags">The Verge · 2026-12-15</span>
 </div>
-<a href="https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/">원문 보기 →</a>
+<a href="https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free">원문 보기 →</a>
 </article>
 <article class="item">
 <div>
-<h3>[쉬운 AI] ChatGPT가 내 Mac 화면을 보고 직접 조작합니다: Skydive (Meet Skydive)</h3>
-<p>글이나 음성으로 시키면 ChatGPT가 Mac 화면을 실시간으로 보며 작업하고, 하는 중에 방향을 바로잡아 줄 수도 있습니다.</p>
-<span class="tags">OpenAI · 2026-12-14</span>
+<h3>[쉬운 AI] 말로 설명하면 Claude가 휴대폰 홈 화면 위젯을 만들어 줍니다 (Claude builds custom Home Screen widgets in beta)</h3>
+<p>회의 메모, 점수판처럼 원하는 위젯을 말로 설명하면 iOS·안드로이드 홈 화면용으로 만들어 줍니다. 유료 요금제 베타입니다.</p>
+<span class="tags">GPT AI Academy 번역 · 2026-12-15</span>
 </div>
-<a href="https://openai.com/index/meet-skydive">원문 보기 →</a>
+<a href="https://claude.com/resources/articles/make-widgets">원문 보기 →</a>
 </article>
 <article class="item">
 <div>
-<h3>[쉬운 AI] 디자이너가 Codex로 아이디어를 곧바로 소프트웨어로 (At CodeRabbit, a designer turns ideas into software with Codex)</h3>
-<p>코드를 직접 쓰지 않는 디자이너가 Codex로 아이디어를 실제 동작하는 소프트웨어로 만든 CodeRabbit 사례입니다.</p>
-<span class="tags">바이브코딩 · OpenAI 2026-12-14</span>
+<h3>[쉬운 AI] Google AI Studio에서 만든 앱을 10개까지 무료로 공개할 수 있습니다 (Google AI Studio: Publish more, see your data, track usage)</h3>
+<p>말로 만든 앱을 최대 10개까지 무료로 게시하고, 앱에 쌓인 데이터와 방문자 수도 바로 볼 수 있게 됐습니다.</p>
+<span class="tags">바이브코딩 · Google Developers</span>
 </div>
-<a href="https://openai.com/business/customer-stories/coderabbit-design-production-codex">원문 보기 →</a>
+<a href="https://developers.googleblog.com/publish-more-apps-google-ai-studio/">원문 보기 →</a>
 </article>
 <article class="item">
 <div>
-<h3>[쉬운 AI] OpenAI와 NORAD, 올해도 ‘산타 추적’에 AI를 더합니다 (OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”)</h3>
-<p>연말 대표 행사인 NORAD 산타 추적에 OpenAI가 참여한다는 소식입니다. 세부 기능은 원문에서 확인하세요.</p>
-<span class="tags">활용 사례 · OpenAI 2026-12-14</span>
+<h3>[쉬운 AI] 카카오톡에서 묻고 KTX 예매까지, ‘모두의 AI’ 톡톡박사</h3>
+<p>정부가 지원하는 무료 AI ‘모두의 AI’가 12월 15일 열렸습니다. 카카오 버전 톡톡박사는 카톡 대화로 기차표 예매·증명서 발급을 돕습니다.</p>
+<span class="tags">활용 사례 · 플래텀 2026-12-14</span>
 </div>
-<a href="https://openai.com/index/norad-tracks-santa-2026">원문 보기 →</a>
+<a href="https://platum.kr/archives/301101">원문 보기 →</a>
 </article>
 </section>
 <section>
 <div class="head black">IT/AI/스타트업 <small>IT · AI · STARTUP · 5건</small>
 </div>
-<p class="note">RSS 피드에서 12/14 새 글만 골랐습니다.</p>
+<p class="note">RSS 피드에서 12/14~12/15 새 글만 골랐습니다.</p>
 <article class="item">
 <div>
-<h3>[벤처스퀘어] 네오사피엔스, 챗GPT 대화창에서 AI 목소리 만든다…‘타입캐스트’ 플러그인 출시</h3>
-<p>챗GPT 대화창 안에서 AI 음성을 만들 수 있는 ‘타입캐스트’ 플러그인이 나왔습니다.</p>
-<span class="tags">벤처스퀘어 · 2026-12-14</span>
+<h3>[아웃스탠딩] AI 에이전트 춘추전국시대.. 피클·뮤즈·닷츠·듀엣을 비교해봤습니다</h3>
+<p>식당 예약·전화까지 대신하는 개인용 AI 에이전트 네 가지를 나란히 비교한 글입니다.</p>
+<span class="tags">아웃스탠딩 · 2026-12-15</span>
 </div>
-<a href="https://www.venturesquare.net/1137147/">원문 보기 →</a>
-</article>
-<article class="item">
-<div>
-<h3>[벤처스퀘어] 액션파워, 키보드 없이 말로 쓰는 AI…대국민 AI 서비스 ‘이음큐브’에 음성인식 기술 공급</h3>
-<p>말로 글을 쓰는 AI 서비스 ‘이음큐브’에 액션파워의 음성인식 기술이 들어갑니다.</p>
-<span class="tags">벤처스퀘어 · 2026-12-14</span>
-</div>
-<a href="https://www.venturesquare.net/1137162/">원문 보기 →</a>
-</article>
-<article class="item">
-<div>
-<h3>[벤처스퀘어] 인핸스, AI 기술과 산업 현장 잇는 FDE 인재 확보…1차 면접 참여자에 50만원 지급</h3>
-<p>AI 기술을 산업 현장에 붙이는 FDE 인재를 뽑는다는 채용 소식입니다.</p>
-<span class="tags">벤처스퀘어 · 2026-12-14</span>
-</div>
-<a href="https://www.venturesquare.net/1137177/">원문 보기 →</a>
+<a href="https://outstanding.kr/aiagent20261215/">원문 보기 →</a>
 </article>
 <article class="item">
 <div>
 <h3>[아웃스탠딩] 내가 하던 일의 70%를 AI가 대신해 준다면.. 그 시간에 무엇을 할까</h3>
-<p>일의 상당 부분을 AI가 맡게 될 때 남는 시간을 어떻게 쓸지 묻는 글입니다.</p>
+<p>자율주행을 처음 써 본 경험에서 시작해 AI가 일을 덜어 준 뒤의 시간을 어떻게 쓸지 묻는 기고입니다.</p>
 <span class="tags">아웃스탠딩 · 2026-12-14</span>
 </div>
 <a href="https://outstanding.kr/aibus20261214/">원문 보기 →</a>
 </article>
 <article class="item">
 <div>
-<h3>[아웃스탠딩] 피클은 앞으로 어떻게 투자를 받고 돈을 벌까</h3>
-<p>피클의 앞으로의 투자 유치와 수익 모델을 짚은 글입니다.</p>
-<span class="tags">아웃스탠딩 · 2026-12-14</span>
+<h3>[플래텀] 운전석 빈 자율주행 택시, 15일부터 서울 상암서 시민 태운다</h3>
+<p>라이드플럭스가 상암동 시범지구(약 1.2㎢)에서 운전석을 비운 자율주행 택시를 시민에게 공개 운행합니다. 조수석엔 안전관리자가 탑니다.</p>
+<span class="tags">플래텀 · 2026-12-14</span>
 </div>
-<a href="https://outstanding.kr/pickle20261214/">원문 보기 →</a>
+<a href="https://platum.kr/archives/301080">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[벤처스퀘어] 에임인텔리전스, 스테이션F ‘F/ai’ 한국 스타트업 유일 선정</h3>
+<p>AI 보안 기업 에임인텔리전스가 파리 스테이션F의 AI 프로그램에 뽑혀 레드티밍·가드레일 솔루션을 소개했습니다.</p>
+<span class="tags">벤처스퀘어 · 2026-12-15</span>
+</div>
+<a href="https://www.venturesquare.net/1137568/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[NAVER D2] 실사 느낌 광고 영상 제작을 위한 harness MCP 기반 프롬프팅</h3>
+<p>NAVER Engineering Day 10th 발표 세션으로, 실사풍 광고 영상을 만드는 프롬프트 구성법을 공개했습니다.</p>
+<span class="tags">NAVER D2 · 2026-12-14</span>
+</div>
+<a href="https://d2.naver.com/helloworld/3951194">원문 보기 →</a>
 </article>
 </section>
 <section>
-<div class="head black">해외 AI 소식 (발견 신호) <small>GLOBAL AI · 2건</small>
+<div class="head black">해외 AI 소식 <small>GLOBAL SIGNALS · 5건</small>
 </div>
-<p class="note">Hacker News(100점 이상) 12/13~12/14 글에서 번역했습니다.</p>
+<p class="note">해외 기사는 제목·요약을 번역하고 원문 제목을 괄호로 붙였습니다. GPT AI Academy는 12/15 호에서 골랐습니다.</p>
 <article class="item">
 <div>
-<h3>[Hacker News] DeepSeek v4.1 Flash 1214, 한 시간 써 본 후기 (DeepSeek v4.1 Flash 1214 after an hour of use)</h3>
-<p>OpenRouter에 올라온 DeepSeek v4.1 Flash 1214를 한 시간 써 본 글로 161점을 받았습니다.</p>
-<span class="tags">Hacker News 161점 · 2026-12-14</span>
+<h3>[GPT AI Academy] ChatGPT의 Chat·Work 탭이 하나로 합쳐집니다 (ChatGPT merges Chat and Work into one experience)</h3>
+<p>질문하다가 바로 사이트·슬라이드 만들기로 넘어갈 수 있고, ChatGPT와 Codex가 사용량 한도를 함께 씁니다.</p>
+<span class="tags">GPT AI Academy 번역 · 2026-12-15</span>
 </div>
-<a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214">원문 보기 →</a>
+<a href="https://nerds.xyz/2026/12/openai-chatgpt-work-codex-shared-usage-limits/">원문 보기 →</a>
 </article>
 <article class="item">
 <div>
-<h3>[Hacker News] AI 에이전트를 노리는 악성 캠페인 ‘AI Hulud’ 확산 중 (AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading)</h3>
-<p>AI 에이전트를 겨냥한 악성 캠페인이 퍼지고 있다는 보안 업체 글로 105점을 받았습니다. 업체 주장이며 직접 검증하지는 않았습니다.</p>
-<span class="tags">Hacker News 105점 · 2026-12-13</span>
+<h3>[The Verge] 뉴욕타임스, Google과 AI 콘텐츠 라이선스 계약 (The New York Times reaches AI licensing deal with Google)</h3>
+<p>여러 해 계약으로 Google은 NYT 기사를 AI 학습에 쓰고 AI 제품에 요약·발췌를 넣을 수 있습니다.</p>
+<span class="tags">The Verge · 2026-12-15</span>
 </div>
-<a href="https://www.air.security/blog-posts/ai-hulud">원문 보기 →</a>
+<a href="https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[The Verge] 위키미디어 “하드웨어 비용 세 배, AI 봇 트래픽도 부담” (Wikimedia says its hardware costs have ‘tripled’)</h3>
+<p>메모리 부족으로 장비 구매비가 연 1,300만 달러로 늘었고 AI 봇 트래픽도 부담이라고 밝혔습니다.</p>
+<span class="tags">The Verge · 2026-12-15</span>
+</div>
+<a href="https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[TechCrunch] OpenAI 안전 감사 업체 Goodfire, 2억 달러 투자 유치 (Goodfire raises $200M at $2.1B valuation)</h3>
+<p>모델 내부를 들여다보는 해석 가능성 연구 회사로, 기업가치 21억 달러를 인정받았습니다.</p>
+<span class="tags">TechCrunch · 2026-12-15</span>
+</div>
+<a href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[Hacker News] 브라질 Nubank, AI 에이전트용 MCP 서버 제공 (Brazil's Nubank will provide an MCP server for AI agents)</h3>
+<p>은행이 AI 에이전트가 붙을 수 있는 공식 연결 통로를 내놓는다는 소식으로 HN에서 123점을 받았습니다.</p>
+<span class="tags">Hacker News · 2026-12-15</span>
+</div>
+<a href="https://nu-mcp.nubank.com.br/?lang=en">원문 보기 →</a>
 </article>
 </section>
 <section>
-<div class="head black">공식 발표·릴리스 (실무 검증) <small>OFFICIAL · 3건</small>
+<div class="head black">공식 발표·릴리스 <small>OFFICIAL · 6건</small>
 </div>
-<p class="note">GitHub·OpenAI 공식 피드 기준입니다.</p>
+<p class="note">공식 블로그·체인지로그에서 확인한 내용입니다.</p>
 <article class="item">
 <div>
-<h3>[GitHub] npm, 2FA 우회 토큰의 직접 배포 종료 예정 (npm to end direct publishing with bypass-2FA tokens)</h3>
-<p>2027년 2월 28일부터 2FA 우회 토큰으로 npm에 직접 배포하는 방식이 끝나는 계획이 공지됐습니다.</p>
-<span class="tags">GitHub Changelog · 2026-12-14</span>
+<h3>[Google] 곡 구조부터 짜고 만드는 음악 AI, Lyria 4 (Lyria 4: Evolving music generation into co-production)</h3>
+<p>도입·후렴·브리지 같은 구간과 BPM·악기를 먼저 정한 뒤 생성해서 특정 구간만 고칠 수 있습니다. Flow Music에서 씁니다.</p>
+<span class="tags">Google 블로그 · 2026-12-15</span>
 </div>
-<a href="https://blog.github.com/changelog/2026-12-14-npm-ending-bypass-2fa-direct-publishing-feb-28-2027-whats-next-ga/">원문 보기 →</a>
+<a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">원문 보기 →</a>
 </article>
 <article class="item">
 <div>
-<h3>[GitHub] 패키지 방화벽이 Python 패키지도 지원 (Package firewall now supports Python packages)</h3>
-<p>패키지 방화벽이 PyPI의 Python 패키지까지 지원합니다.</p>
-<span class="tags">GitHub Changelog · 2026-12-14</span>
+<h3>[Google] Google Flow에 영상 제작 에이전트 실험 공개 (A more helpful creative agent in Google Flow)</h3>
+<p>기획안을 주면 여러 장면짜리 완성 영상까지 한 작업 공간에서 만들어 줍니다. AI Ultra 실험 기능입니다.</p>
+<span class="tags">Google 블로그 · 2026-12-15</span>
 </div>
-<a href="https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/">원문 보기 →</a>
+<a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/">원문 보기 →</a>
 </article>
 <article class="item">
 <div>
-<h3>[OpenAI] 초지능 시대에도 사람의 이해를 지키겠다 (Preserving human understanding in the age of superintelligence)</h3>
-<p>OpenAI가 AI 연구를 사람의 지휘 아래 두고 완전한 재귀적 자기 개선은 추구하지 않겠다는 방침을 밝혔습니다.</p>
-<span class="tags">OpenAI · 2026-12-14</span>
+<h3>[GitHub] Copilot이 클라우드에서 앱을 직접 실행·테스트합니다 (GitHub Copilot now supports computer use in cloud sessions)</h3>
+<p>내 컴퓨터에 환경을 깔지 않아도 Copilot이 클라우드에서 앱을 돌려 보고 디버깅합니다.</p>
+<span class="tags">GitHub Changelog · 2026-12-15</span>
 </div>
-<a href="https://openai.com/index/preserving-human-understanding">원문 보기 →</a>
+<a href="https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[GitHub] PR에 ‘Artifacts’ 탭 공개 미리보기 (Pull request artifacts are now in public preview)</h3>
+<p>사람·앱·에이전트가 변경 사항에 대한 분석·데모를 PR에 붙여 둘 수 있는 전용 탭입니다.</p>
+<span class="tags">GitHub Changelog · 2026-12-15</span>
+</div>
+<a href="https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[Google Workspace] Workspace Studio 자동화에 단계별 승인 추가 (More control over Workspace Studio flows with per-step approvals)</h3>
+<p>자동화 흐름의 특정 단계를 실행하기 전에 내 승인을 받도록 설정할 수 있고, Gmail 라벨 트리거도 생겼습니다.</p>
+<span class="tags">Workspace 업데이트 · 2026-12-14</span>
+</div>
+<a href="http://workspaceupdates.googleblog.com/2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[Anthropic] 프런티어 AI 기업 안에 독립 평가자를 두는 법안 원칙 (Policy principles for embedding independent evaluators)</h3>
+<p>접근권·독립성·공개 보고·정부 조치에 관한 일곱 가지 원칙을 제안했습니다.</p>
+<span class="tags">Anthropic · 2026-12-15</span>
+</div>
+<a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">UX·디자인·트렌드 <small>UX · DESIGN · 2건</small>
+</div>
+<p class="note">요즘IT 최신 글입니다.</p>
+<article class="item">
+<div>
+<h3>[요즘IT] 인스타그램에 자꾸 보이는 뮤즈, 메타의 AI 비서는 뭘 해줄까</h3>
+<p>12월 10일 한국에 나온 메타 뮤즈가 대신해 주는 일과, AI로 만든 화면에서 자주 보이는 요소 8가지를 정리했습니다.</p>
+<span class="tags">요즘IT</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/4090">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[요즘IT] 코딩은 AI가, 그럼 개발자의 일은? 올리브영 CTO의 답</h3>
+<p>6개월 밀린 SDK 패치를 미팅 없이 6시간에 끝낸 사례와, 이제 문제 정의가 더 중요해졌다는 진단입니다.</p>
+<span class="tags">요즘IT</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/4086">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head black">경제·비즈니스 <small>ECONOMY · 3건</small>
+</div>
+<p class="note">어피티·생각노트 최신 글입니다.</p>
+<article class="item">
+<div>
+<h3>[어피티] 실적·금리·AI 투자로 읽는 내년 시장</h3>
+<p>주요 금융사의 2027년 증시 전망을 실적과 밸류에이션 기준으로 풀어 봤습니다.</p>
+<span class="tags">어피티 · 2026-12-15</span>
+</div>
+<a href="https://uppity.co.kr/%ec%8b%a4%ec%a0%81%c2%b7%ea%b8%88%eb%a6%ac%c2%b7ai-%ed%88%ac%ec%9e%90%eb%a1%9c-%ec%9d%bd%eb%8a%94-%eb%82%b4%eb%85%84-%ec%8b%9c%ec%9e%a5/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[어피티] AI 투자심리에 찬물 끼얹은 엔스케일 쇼크</h3>
+<p>영국 AI 기업 엔스케일의 데이터센터 공사 중단 소식과 금리 인상이 겹쳐 반도체 지수가 크게 내렸습니다.</p>
+<span class="tags">어피티 · 2026-12-14</span>
+</div>
+<a href="https://uppity.co.kr/ai-%ed%88%ac%ec%9e%90%ec%8b%ac%eb%a6%ac%ec%97%90-%ec%b0%ac%eb%ac%bc-%eb%81%bc%ec%96%b9%ec%9d%80-%ec%97%94%ec%8a%a4%ec%bc%80%ec%9d%bc-%ec%87%bc%ed%81%ac/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[생각노트] 5년간 600억 적자에도 은행들은 왜 ‘알뜰폰’을 놓지 않을까?</h3>
+<p>적금 우대금리에 요금제를 묶는 등 은행이 알뜰폰을 고객 묶어 두기에 쓰는 이유를 짚었습니다.</p>
+<span class="tags">생각노트 · 2026-12-14</span>
+</div>
+<a href="https://think-note.com/bank-mvno/">원문 보기 →</a>
 </article>
 </section>
 <section>
 <div class="head">수집 제한 사이트</div>
 <div class="limits">
-<a href="https://platum.kr/trends">플래텀·TechCrunch·The Verge·VentureBeat는 이번 호에서 읽지 못했습니다.</a>
-<a href="https://www.anthropic.com/news">Anthropic 뉴스는 새 글을 확인하지 못했습니다. 커뮤니티 레이더(Reddit·note.com)와 GPT AI Academy는 이번 호에서 읽지 못했습니다.</a>
-<a href="https://yozm.wishket.com/magazine/">요즘IT·디지털인사이트·어피티·뉴닉 등은 이번 호에서 확인하지 못했습니다.</a>
+<a href="https://www.reddit.com/r/LocalLLaMA/">커뮤니티 레이더(Reddit·note.com)는 이번 호에서 읽지 못했습니다.</a>
+<a href="https://venturebeat.com/category/ai/">VentureBeat·디지털인사이트 RSS는 비어 있었고, Zoom 뉴스는 읽지 못했습니다. Mistral은 12/3 이후 새 글이 없었습니다.</a>
+<a href="https://newneek.co/">뉴닉·서핏·트렌드라이트·뉴스젤리·브런치·한빛 채널H·이오플래닛·앱스토리·오픈애즈·canda는 이번 호에서 확인하지 못했습니다.</a>
 </div>
 </section>
 </div>
@@ -258,12 +357,12 @@
 <section class="hero">
 <div class="wrap">
 <small>YONGSAN · SEOUL</small>
-<h1>이번 주 용산은 크리스마스 아틀리에(12/20까지)와 효창동 자치회관 1분기 모집입니다.</h1>
-<p>12월 15일 화요일 호입니다. 용산구청 새소식·행사/교육 게시판의 12/14 새 글과 지난 호의 진행 중 행사를 함께 실었습니다. 이촌동 단독 새 소식은 검색에서 찾지 못했습니다. 어린이·체육·유치원 키워드가 제목에 든 새 글은 이번 호에 없었습니다.</p>
+<h1>용산구육아종합지원센터 1월 프로그램 안내가 올라왔습니다.</h1>
+<p>12월 16일 수요일 호입니다. 용산구청 새소식·행사/교육 게시판의 12/15 새 글을 실었습니다. 어린이 관련 새 글은 육아종합지원센터 1월 안내 1건입니다. 이촌동 단독 새 소식은 검색에서 찾지 못했습니다. 게시글 본문은 자동으로 읽히지 않아 세부 일정은 원문에서 확인해야 합니다.</p>
 </div>
 </section>
 <section>
-<div class="head">용산 프로그램 <small>YONGSAN PROGRAMS · 6건</small>
+<div class="head">용산 프로그램 <small>YONGSAN PROGRAMS · 5건</small>
 </div>
 <p class="note"><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/list.do?menuNo=200228">용산구청 새소식</a> · <a href="https://www.yongsan.go.kr/portal/bbs/B0000042/list.do?menuNo=200229">행사/교육</a> 기준입니다.</p>
 <table class="local-table">
@@ -274,22 +373,19 @@
 </thead>
 <tbody>
 <tr>
-<td>「의무관리대상 공동주택 종이팩 분리배출 의무화」 시행 안내</td><td>의무관리대상 공동주택의 종이팩 분리배출 의무화 시행을 알리는 새소식입니다. 시행일·대상은 게시글에서 확인하세요.</td><td>게시 2026-12-14</td><td><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/view.do?nttId=773260&amp;menuNo=200228&amp;pageUnit=10&amp;pageIndex=1">원문 보기 →</a></td>
+<td>용산구육아종합지원센터 행사 및 프로그램 안내(2027년 1월)</td><td>1월 육아종합지원센터 행사와 프로그램 안내입니다. 아이와 함께하는 프로그램·신청 방법은 게시글에서 확인하세요.</td><td>게시 2026-12-15</td><td><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/view.do?nttId=773323&amp;menuNo=200228&amp;pageUnit=10&amp;pageIndex=1">원문 보기 →</a></td>
 </tr>
 <tr>
-<td>2027년 1분기(1~3월) 효창동 자치회관 프로그램 수강생 모집</td><td>효창동 자치회관의 2027년 1분기 프로그램 수강생 모집 안내입니다. 일정·신청 방법은 게시글에서 확인하세요.</td><td>게시 2026-12-14</td><td><a href="https://www.yongsan.go.kr/portal/bbs/B0000042/view.do?nttId=773247&amp;menuNo=200229&amp;pageUnit=10&amp;pageIndex=1">원문 보기 →</a></td>
+<td>용산구 캐릭터 「용이랑·미르야」 조형물 설치 기념행사 개최 알림</td><td>구 캐릭터 조형물 설치를 기념하는 행사 안내입니다. 일시·장소는 게시글에서 확인하세요.</td><td>게시 2026-12-15</td><td><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/view.do?nttId=773304&amp;menuNo=200228&amp;pageUnit=10&amp;pageIndex=1">원문 보기 →</a></td>
 </tr>
 <tr>
-<td>2026년 정비사업 아카데미(기초·심화) 강의자료 게시</td><td>정비사업 아카데미 강의자료가 올라왔습니다.</td><td>게시 2026-12-14</td><td><a href="https://www.yongsan.go.kr/portal/bbs/B0000042/view.do?nttId=773241&amp;menuNo=200229&amp;pageUnit=10&amp;pageIndex=1">원문 보기 →</a></td>
+<td>용산동2가 44-3번지 일대 주택재개발사업 신속통합기획 개략계획(안) 주민설명회</td><td>해당 구역 신속통합기획 개략계획(안) 주민설명회 안내입니다.</td><td>게시 2026-12-15</td><td><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/view.do?nttId=773302&amp;menuNo=200228&amp;pageUnit=10&amp;pageIndex=1">원문 보기 →</a></td>
 </tr>
 <tr>
-<td>전지적 현직자 시점, 「청년 취업특강 및 토크콘서트」 개최 안내</td><td>청년 취업특강·토크콘서트 안내입니다. 일정은 게시글에서 확인하세요.</td><td>게시 2026-12-08</td><td><a href="https://www.yongsan.go.kr/portal/bbs/B0000042/view.do?nttId=773055&amp;menuNo=200229&amp;pageUnit=10&amp;pageIndex=1">원문 보기 →</a></td>
+<td>청파동1가 97-35번지 일대 주택정비형 재개발사업 주민설명회</td><td>정비계획 결정·정비구역 지정(안) 주민설명회 안내입니다.</td><td>게시 2026-12-15</td><td><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/view.do?nttId=773291&amp;menuNo=200228&amp;pageUnit=10&amp;pageIndex=1">원문 보기 →</a></td>
 </tr>
 <tr>
-<td>12월 용산구육아종합지원센터 행사·교육 안내</td><td>12월 육아종합지원센터 행사와 교육 일정입니다. 아이와 함께하는 프로그램은 게시글에서 확인하세요(지난 호에서 이어서 싣습니다).</td><td>게시 2026-11-18</td><td><a href="https://www.yongsan.go.kr/portal/bbs/B0000042/view.do?nttId=772012&amp;menuNo=200229&amp;pageUnit=10&amp;pageIndex=1">원문 보기 →</a></td>
-</tr>
-<tr>
-<td>2026 용산 크리스마스 아틀리에</td><td>12/11~12/20 열리는 지역 예술인 참여 축제입니다. 입장 무료, 미니 트리 만들기는 주말 회차당 10명이라 신청이 필요합니다(검색 결과 기준, 날짜 재확인 필요).</td><td>12/11~12/20</td><td><a href="https://maily.so/discover.yongsan/posts/1do1e3y0rx6">원문 보기 →</a></td>
+<td>2026 용산 크리스마스 아틀리에</td><td>12/20까지 열리는 지역 예술인 참여 축제입니다. 입장 무료, 미니 트리 만들기는 신청이 필요합니다(지난 호에서 이어서 싣습니다, 날짜 재확인 필요).</td><td>~12/20</td><td><a href="https://maily.so/discover.yongsan/posts/1do1e3y0rx6">원문 보기 →</a></td>
 </tr>
 </tbody>
 </table>
@@ -299,12 +395,12 @@
 <section class="hero">
 <div class="wrap">
 <small>YOUTUBE PICKS</small>
-<h1>육아·독서·뷰티·살림·운동·패션·AI까지, 8채널.</h1>
-<p>구독 466개를 오늘 다시 읽고(계정 일치) 구독·이전 추천 채널은 제외했습니다. 구독자 1만 명 이상 채널의 최근 영상 날짜를 YouTube에서 확인했습니다.</p>
+<h1>기록·내 집·직장인 결을 중심으로, 7채널.</h1>
+<p>구독 467개와 나중에 볼 동영상 90개를 오늘 다시 읽었습니다(계정 일치). 반응이 있었던 결(1인 생활·기록, 직장인, 내 집·공간, AI 시대 일하는 법)에서 6건, 그 밖의 결에서 1건을 골랐습니다. 구독·이전 추천 채널은 제외하고, 구독자 1만 명 이상 채널의 최근 영상 날짜를 YouTube에서 확인했습니다.</p>
 </div>
 </section>
 <section>
-<div class="head black">이번 추천 <small>8 CHANNEL</small>
+<div class="head black">이번 추천 <small>7 CHANNEL</small>
 </div>
 <table class="local-table">
 <thead>
@@ -314,32 +410,29 @@
 </thead>
 <tbody>
 <tr>
-<td>문지혜 (Moonjihae_)</td><td>뷰티·메이크업 검색에서 확인한 채널입니다(구독 약 6.9만). 최근 영상 22시간 전 확인.</td><td>뷰티 · 한국</td><td><a href="https://www.youtube.com/@moonjihae_">원문 보기 →</a></td>
+<td>제로일기 JERO ARCHIVE</td><td>좋아하는 것을 남기며 더 잘 살아보려고 쓰는 기록 채널입니다(구독 약 1.86만). 최근 영상 3일 전 확인(2026 문구·기록템 결산).</td><td>1인 생활·기록 · 단단_최소 기록의 법칙, 희나 HINA</td><td><a href="https://www.youtube.com/@jero_archive">원문 보기 →</a></td>
 </tr>
 <tr>
-<td>로하 Roha</td><td>살림 브이로그 검색에서 확인한 채널입니다(구독 약 60.3만). 최근 영상 8일 전 확인.</td><td>살림 · 일상</td><td><a href="https://www.youtube.com/@lovearoha">원문 보기 →</a></td>
+<td>라소기록</td><td>다이어리·문구로 하루를 기록하는 채널입니다(구독 약 2.17만). 최근 영상 3주 전 확인(2027 다이어리 소개).</td><td>기록 · 터틀이주미</td><td><a href="https://www.youtube.com/@raso_rok">원문 보기 →</a></td>
 </tr>
 <tr>
-<td>슬기로운 초등생활</td><td>초등 생활·육아 검색에서 확인한 채널입니다(구독 약 3.1만). 최근 영상 1일 전 확인.</td><td>육아·교육 · 한국</td><td><a href="https://www.youtube.com/@seulchotv">원문 보기 →</a></td>
+<td>시금치</td><td>압박감 속에서 일하는 직장인의 일상을 담는 채널입니다(구독 약 1.81만). 최근 영상 2일 전 확인.</td><td>직장인·커리어 · 이눅, 에이스ACE</td><td><a href="https://www.youtube.com/@seeguumcee">원문 보기 →</a></td>
 </tr>
 <tr>
-<td>달팽이책육아</td><td>책 육아 검색에서 확인한 채널입니다(구독 약 1.3만). 최근 영상 23시간 전 확인.</td><td>육아·독서 · 한국</td><td><a href="https://www.youtube.com/@howbook">원문 보기 →</a></td>
+<td>커리어해커 알렉스</td><td>실리콘밸리 개발자가 AI 시대의 일과 커리어를 이야기하는 채널입니다(구독 약 19.7만). 최근 영상 10일 전 확인.</td><td>AI 시대 일하는 법 · 커밍쏜, 윤석종</td><td><a href="https://www.youtube.com/@careerhackeralex">원문 보기 →</a></td>
 </tr>
 <tr>
-<td>김성용의 평생운동</td><td>중년 운동 루틴 검색에서 확인한 채널입니다(구독 약 1.2만). 최근 영상 3일 전 확인.</td><td>운동·건강 · 한국</td><td><a href="https://www.youtube.com/@rlatjddyd">원문 보기 →</a></td>
+<td>데이즈 Days</td><td>삶과 취향을 짧게 기록하며 방·공간 인테리어를 보여 주는 채널입니다(구독 약 5.93만). 최근 영상 2주 전 확인(침실 인테리어).</td><td>내 집·공간 · 소비요정의 도시탐구, 퐁글집</td><td><a href="https://www.youtube.com/@Days">원문 보기 →</a></td>
 </tr>
 <tr>
-<td>책읽는 문학관</td><td>독서 기록 검색에서 확인한 채널입니다(구독 약 15.5만). 최근 영상 3일 전 확인.</td><td>독서 · 교양</td><td><a href="https://www.youtube.com/@책읽는문학관">원문 보기 →</a></td>
+<td>스튜디오 꾸미</td><td>원룸부터 신혼집까지 취향이 담긴 집을 소개하는 룸투어 채널입니다(구독 약 1.63만). 최근 영상 1개월 전 확인.</td><td>내 집·공간 · 집탐사</td><td><a href="https://www.youtube.com/@studioggumi">원문 보기 →</a></td>
 </tr>
 <tr>
-<td>코디센스</td><td>패션 코디 검색에서 확인한 채널입니다(구독 약 28.6만). 최근 영상 1개월 전 확인.</td><td>패션 · 한국</td><td><a href="https://www.youtube.com/@codi_sense">원문 보기 →</a></td>
-</tr>
-<tr>
-<td>온네스 챗GPT 마스터</td><td>챗GPT 활용 검색에서 확인한 채널입니다(구독 약 2.1만). 최근 영상 1개월 전 확인.</td><td>AI 활용 · 한국</td><td><a href="https://www.youtube.com/@온네스마스터">원문 보기 →</a></td>
+<td>작은꿈들의기록</td><td>덜 귀찮고 낭비 없는 미니멀 살림·기록 습관을 나누는 채널입니다(구독 약 1.23만). 최근 영상 15시간 전 확인.</td><td>살림·기록 · 미니멀수, 홈리데이</td><td><a href="https://www.youtube.com/@smalldream">원문 보기 →</a></td>
 </tr>
 </tbody>
 </table>
-<p class="note">클러스터: 육아·교육 2, 뷰티 1, 살림 1, 운동·건강 1, 독서 1, 패션 1, AI 1. 목표 10건 중 2건은 조건에 맞는 채널이 모자라 비웠습니다. 구독자 1만 미만, 최근 석 달 넘게 새 영상이 없는 채널, 이전 추천·구독 채널, 기업·방송 채널은 제외했습니다.</p>
+<p class="note">클러스터: 1인 생활·기록 2, 내 집·공간 2, 직장인 1, AI 시대 일하는 법 1, 살림 1. 최대 10건이지만 확신이 드는 채널만 담아 7건입니다. 나중에 볼 동영상에 담긴 용산 부동산·작업실·바이브코딩 채널은 구독자 1만 명 미만이라 제외했습니다. 구독자 1만 미만, 석 달 넘게 새 영상이 없는 채널, 이전 추천·구독 채널, 기업·방송 채널은 제외했습니다.</p>
 </section>
 </div>
 </main>
