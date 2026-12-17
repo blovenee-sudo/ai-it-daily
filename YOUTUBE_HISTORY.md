@@ -313,3 +313,6 @@
 - 2026-12-17 · https://www.youtube.com/@jannmoong · 1인 생활·기록
 - 2026-12-17 · https://www.youtube.com/@wonxee · 직장인 일상
 - 2026-12-17 · https://www.youtube.com/@mutalklab · AI 시대 일하는 법
+- 2026-12-18 · https://www.youtube.com/@oingt.design · 직장인 커리어
+- 2026-12-18 · https://www.youtube.com/@Eunji.illustration · 직장인 커리어
+- 2026-12-18 · https://www.youtube.com/@매일집순이 · 1인 생활·기록
