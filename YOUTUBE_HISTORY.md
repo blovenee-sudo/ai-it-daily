@@ -316,3 +316,9 @@
 - 2026-12-18 · https://www.youtube.com/@oingt.design · 직장인 커리어
 - 2026-12-18 · https://www.youtube.com/@Eunji.illustration · 직장인 커리어
 - 2026-12-18 · https://www.youtube.com/@매일집순이 · 1인 생활·기록
+- 2026-12-19 · https://www.youtube.com/@myrules_myway · 1인 생활·기록
+- 2026-12-19 · https://www.youtube.com/@so_hyebbii · 내 집·공간
+- 2026-12-19 · https://www.youtube.com/@jyo_daily · 내 집·공간
+- 2026-12-19 · https://www.youtube.com/@julianajuliee · 직장인·커리어
+- 2026-12-19 · https://www.youtube.com/@Mojave · 직장인 일상
+- 2026-12-19 · https://www.youtube.com/@bad_lab · AI 시대 일하는 법
