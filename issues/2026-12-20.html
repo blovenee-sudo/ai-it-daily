@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI DAILY — 2026.12.20</title>
+<style>body{margin:0;font:15px/1.65 Arial,sans-serif;color:#111}.bar,.black{background:#000;color:#fff}.bar{padding:8px;text-align:center;font-size:11px;font-weight:bold;letter-spacing:.1em}.wrap{max-width:1040px;margin:auto;padding:0 22px}header{border-bottom:1px solid #ddd;padding:22px 0}.logo{font-size:27px;font-weight:900}.date{float:right;color:#777;font-size:12px}.hero{background:#111;color:#fff;padding:54px 0}.hero h1{margin:8px 0;font:48px/1.05 Georgia,serif}.archive{padding:18px 0;border-bottom:1px solid #ddd}.archive a{display:inline-block;margin:0 8px 8px 0;padding:7px 12px;border:1px solid #111;color:#111;text-decoration:none;font-weight:bold}.stats,.picks{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #ddd}.stat,.pick{padding:12px;border-right:1px solid #ddd}.stat b{display:block;font-size:40px}.pick{font-size:13px}.pick:first-child{background:#000;color:#fff}.head{margin-top:28px;padding:9px 12px;border:1px solid #111;font-size:25px;font-weight:bold}.note,.tags{color:#666}.item{display:grid;grid-template-columns:1fr 105px;gap:14px;padding:14px 0;border-bottom:1px solid #ddd}.item h3{margin:0;font-size:19px}.item p{margin:4px 0}.item a{align-self:start;background:#000;color:#fff;text-decoration:none;padding:10px;text-align:center;font-weight:bold;font-size:12px}.tags,.limits a{font-size:12px}.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.action{padding:12px;background:#f4f4f4}.limits a{display:inline-block;margin:3px;padding:5px 7px;border:1px solid #ddd;color:#111;text-decoration:none}@media(max-width:650px){.stats,.picks,.actions{grid-template-columns:1fr}.item{grid-template-columns:1fr}.hero h1{font-size:37px}}</style>
+<style>.tabs{display:flex;gap:6px;margin-top:14px}.tab{display:inline-block;border:1px solid #111;background:#fff;padding:6px 10px;color:#111;text-decoration:none;font-weight:bold}.tab:hover,.tab:focus{outline:2px solid #1668d9;outline-offset:-2px}.tab-panel{display:none}#ai{display:block}body:has(.tab-panel:target) #ai{display:none}body:has(#ai:target) #ai{display:block}#ai:target,#local:target,#youtube:target{display:block}body:has(#ai:target) .tab[href="#ai"],body:has(#local:target) .tab[href="#local"],body:has(#youtube:target) .tab[href="#youtube"]{background:#111;color:#fff}.local-table{width:100%;border-collapse:collapse;font-size:13px}.local-table th,.local-table td{padding:10px;border:1px solid #ddd;text-align:left;vertical-align:top}.local-table th{background:#111;color:#fff;white-space:nowrap}.local-table a{color:#111;font-weight:bold}@media(max-width:650px){.local-table{display:block;overflow-x:auto;white-space:normal}}</style>
+<style id="favorites-style">.saved-link{float:right;margin-left:10px;border:1px solid #111;background:#fff;padding:4px 8px;color:#111;font-weight:bold;cursor:pointer}.item{grid-template-columns:1fr 36px 105px}.saved-link span{display:inline-block;min-width:16px;margin-left:3px;background:#111;color:#fff;text-align:center}.fav-toggle{align-self:start;border:1px solid #111;background:#fff;padding:7px 8px;color:#111;font-size:18px;line-height:1;cursor:pointer}.fav-toggle[aria-pressed=true]{background:#111;color:#fff}.table-star{float:right;margin-left:6px;border:0;background:transparent;padding:0;color:#111;font-size:18px;line-height:1;cursor:pointer}.table-star[aria-pressed=true]{color:#d37b00}.favorites-dialog{width:min(620px,calc(100% - 32px));border:1px solid #111;padding:0}.favorites-dialog::backdrop{background:rgba(0,0,0,.45)}.favorites-head{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid #ddd}.favorites-head h2{margin:0;font-size:20px}.favorites-actions{display:flex;gap:6px}.favorites-close,.favorite-remove,.favorites-export{border:1px solid #111;background:#fff;padding:5px 8px;cursor:pointer}.favorites-export{background:#111;color:#fff}.favorites-list{list-style:none;margin:0;padding:0}.favorites-list li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 16px;border-bottom:1px solid #ddd}.favorites-list a{color:#111;font-weight:bold}.favorites-meta{display:block;color:#666;font-size:12px}.favorites-empty{padding:24px 16px;color:#666}@media(max-width:650px){.date{display:none}.saved-link{margin-left:0}.item{grid-template-columns:1fr 36px 90px}.fav-toggle{padding:7px}.favorites-list li{grid-template-columns:1fr}}</style>
+<body>
+<div class="bar">DAILY AI·IT BRIEF · PRACTICAL SIGNALS ONLY</div>
+<header>
+<div class="wrap">
+<span class="logo">AI DAILY</span>
+<span class="date">2026.12.20 · SEOUL</span>
+<button class="saved-link" type="button" id="favorites-open">모아보기 <span id="favorites-count">0</span>
+</button>
+<nav class="tabs" aria-label="리포트 메뉴">
+<a class="tab" href="#ai">AI DAILY</a>
+<a class="tab" href="#local">용산, 서울 소식</a>
+<a class="tab" href="#youtube">유튜브추천</a>
+</nav>
+</div>
+</header>
+
+<main class="wrap">
+<div class="tab-panel active" id="ai">
+<section class="hero">
+<div class="wrap">
+<small>DECEMBER 20, 2026</small>
+<h1>Anthropic이 Claude의 AI 연구 지원을 제한하고, Meta는 내 컴퓨터에서 도는 Muse Glimmer 1.5를 공개했습니다.</h1>
+<p>총 13건입니다. 일요일이라 새 글이 적어 어제 이후 올라온 공식 발표와 Hacker News 신호 위주로 골랐고, 국내는 벤처스퀘어·디지털인사이트를 읽었습니다. 최근 14개 호에 실린 기능·릴리스는 제외했습니다.</p>
+</div>
+</section>
+<div class="wrap archive">
+<b>ARCHIVE — 지난 호 보기</b>
+<p>
+<a href="issues/2026-12-20.html">NO.62 · 12/20</a>
+<a href="issues/2026-12-19.html">NO.61 · 12/19</a>
+<a href="issues/2026-12-18.html">NO.60 · 12/18</a>
+<a href="issues/2026-12-17.html">NO.59 · 12/17</a>
+<a href="issues/2026-12-16.html">NO.58 · 12/16</a>
+<a href="issues/2026-12-15.html">NO.57 · 12/15</a>
+<a href="issues/2026-12-14.html">NO.56 · 12/14</a>
+<a href="issues/2026-12-13.html">NO.55 · 12/13</a>
+<a href="issues/2026-12-12.html">NO.54 · 12/12</a>
+<a href="issues/2026-12-11.html">NO.53 · 12/11</a>
+<a href="issues/2026-12-10.html">NO.52 · 12/10</a>
+<a href="issues/2026-12-09.html">NO.51 · 12/09</a>
+<a href="issues/2026-12-08.html">NO.50 · 12/08</a>
+<a href="issues/2026-12-07.html">NO.49 · 12/07</a>
+<a href="issues/2026-12-06.html">NO.48 · 12/06</a>
+<a href="issues/2026-12-05.html">NO.47 · 12/05</a>
+<a href="issues/2026-12-04.html">NO.46 · 12/04</a>
+<a href="issues/2026-12-03.html">NO.45 · 12/03</a>
+<a href="issues/2026-12-02.html">NO.44 · 12/02</a>
+<a href="issues/2026-12-01.html">NO.43 · 12/01</a>
+<a href="issues/2026-11-30.html">NO.42 · 11/30</a>
+<a href="issues/2026-11-29.html">NO.41 · 11/29</a>
+<a href="issues/2026-11-28.html">NO.40 · 11/28</a>
+<a href="issues/2026-11-27.html">NO.39 · 11/27</a>
+<a href="issues/2026-11-26.html">NO.38 · 11/26</a>
+<a href="issues/2026-11-25.html">NO.37 · 11/25</a>
+<a href="issues/2026-11-24.html">NO.36 · 11/24</a>
+<a href="issues/2026-11-23.html">NO.35 · 11/23</a>
+<a href="issues/2026-11-22.html">NO.34 · 11/22</a>
+<a href="issues/2026-11-21.html">NO.33 · 11/21</a>
+<a href="issues/2026-11-20.html">NO.32 · 11/20</a>
+<a href="issues/2026-11-19.html">NO.31 · 11/19</a>
+<a href="issues/2026-11-18.html">NO.30 · 11/18</a>
+<a href="issues/2026-11-17.html">NO.29 · 11/17</a>
+<a href="issues/2026-11-16.html">NO.28 · 11/16</a>
+<a href="issues/2026-11-15.html">NO.27 · 11/15</a>
+<a href="issues/2026-11-10.html">NO.26 · 11/10</a>
+<a href="issues/2026-11-09.html">NO.25 · 11/09</a>
+<a href="issues/2026-11-08.html">NO.24 · 11/08</a>
+<a href="issues/2026-11-07.html">NO.23 · 11/07</a>
+<a href="issues/2026-11-06.html">NO.22 · 11/06</a>
+<a href="issues/2026-11-05.html">NO.21 · 11/05</a>
+<a href="issues/2026-11-03.html">NO.20 · 11/03</a>
+<a href="issues/2026-11-02.html">NO.19 · 11/02</a>
+<a href="issues/2026-11-01.html">NO.18 · 11/01</a>
+<a href="issues/2026-10-31.html">NO.17 · 10/31</a>
+<a href="issues/2026-10-30.html">NO.16 · 10/30</a>
+<a href="issues/2026-10-29.html">NO.15 · 10/29</a>
+<a href="issues/2026-10-28.html">NO.14 · 10/28</a>
+<a href="issues/2026-10-27.html">NO.13 · 10/27</a>
+<a href="issues/2026-10-26.html">NO.12 · 10/26</a>
+<a href="issues/2026-10-25.html">NO.11 · 10/25</a>
+<a href="issues/2026-10-24.html">NO.10 · 10/24</a>
+<a href="issues/2026-10-23.html">NO.9 · 10/23</a>
+<a href="issues/2026-10-22.html">NO.8 · 10/22</a>
+<a href="issues/2026-10-21.html">NO.7 · 10/21</a>
+<a href="issues/2026-10-20.html">NO.6 · 10/20</a>
+<a href="issues/2026-10-18.html">NO.5 · 10/18</a>
+<a href="issues/2026-10-17.html">NO.4 · 10/17</a>
+<a href="issues/2026-10-16.html">NO.3 · 10/16</a>
+<a href="issues/2026-10-15.html">NO.2 · 10/15</a>
+<a href="issues/2026-10-14.html">NO.1 · 10/14</a>
+</p>
+</div>
+<section class="stats">
+<div class="stat"><b>13건</b>오늘의 전체 소식</div>
+<div class="stat"><b>3건</b>IT/AI/스타트업</div>
+<div class="stat"><b>3건</b>공식 발표</div>
+<div class="stat"><b>2건</b>커뮤니티 레이더</div>
+</section>
+<section>
+<h2>핵심 요약</h2>
+<ol>
+<li>Anthropic이 다음 Opus부터 LLM 사전학습 연구를 막고, 최근 모델의 AI 연구 능력 향상 속도를 늦췄다고 밝혀 Hacker News에서 논쟁이 이어졌습니다.</li>
+<li>Meta의 Muse Glimmer 1.5는 30B 오픈 모델로, 소비자용 GPU 한 장이나 Mac에서 코딩·에이전트 작업을 돌릴 수 있습니다.</li>
+<li>OpenAI는 마케팅용 ChatGPT 플러그인과 에이전트 AI 연구의 사람 감독 측정 글을 냈고, iPhone ChatGPT는 연락처·알람·집 기기 제어를 지원합니다.</li>
+</ol>
+</section>
+<section class="picks">
+<div class="pick"><b>TOP 1 · Anthropic의 AI 연구 안전장치 확대</b><p>다음 Opus부터 LLM 사전학습 연구 지원을 차단한다는 발표입니다. 일부 사용자 불만도 나왔습니다.</p></div>
+<div class="pick"><b>TOP 2 · Muse Glimmer 1.5</b><p>내 PC·Mac에서 돌아가는 Apache 2.0 오픈 모델로, 로컬 코딩 도우미로 써 볼 만합니다.</p></div>
+<div class="pick"><b>TOP 3 · ChatGPT for Marketing</b><p>브랜드 가이드와 지난 캠페인을 읽고 기획부터 성과 측정까지 돕는 플러그인입니다.</p></div>
+</section>
+<section>
+<div class="head black">쉬운 AI <small>EASY AI · 4건</small>
+</div>
+<p class="note">일반인이 바로 써 볼 만한 도구·팁 2건, 바이브코딩·노코드 1건, 활용 사례 1건입니다.</p>
+<article class="item">
+<div>
+<h3>[쉬운 AI] ChatGPT for Marketing: 아이디어 하나로 캠페인 전체를 짜 줍니다 (Market beyond your means)</h3>
+<p>새 Marketing 플러그인이 쓰던 도구와 브랜드 가이드, 지난 캠페인을 읽고 기획서 작성부터 제작, 성과 측정까지 도와줍니다. 작은 팀도 큰 일을 맡길 수 있게 만든 기능입니다.</p>
+<span class="tags">OpenAI · 2026-12-18</span>
+</div>
+<a href="https://openai.com/index/market-beyond-your-means/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[쉬운 AI] iPhone ChatGPT에게 연락처 찾기·미리알림·집 기기 제어·알람을 시킬 수 있습니다 (Use Reminders, Contacts, Home and Alarms on iPhone)</h3>
+<p>“그 사람 연락처 찾아서 내일 전화하라고 미리알림 만들어 줘”, “거실 불 꺼 줘”처럼 말하면 됩니다. Plus·Pro 사용자용이고, ChatGPT로 만든 알람은 시계 앱에는 보이지 않습니다.</p>
+<span class="tags">ChatGPT 릴리스 노트 · 2026-12-17</span>
+</div>
+<a href="https://help.openai.com/en/articles/6825453-chatgpt-release-notes">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[쉬운 AI] 바이브코딩: 내 맥·PC에서 도는 Meta의 오픈 모델 Muse Glimmer 1.5 (Muse Glimmer 1.5)</h3>
+<p>30B 크기 모델로 코딩·에이전트 성능을 내세우고, 소비자용 GPU 한 장이나 호환되는 Mac에서 돌아갑니다. 가중치는 Apache 2.0으로 공개돼 인터넷 없이 코딩 도우미를 돌려 볼 수 있습니다. Hacker News 739점.</p>
+<span class="tags">바이브코딩·노코드 · Meta · Hacker News · 2026-12-18</span>
+</div>
+<a href="https://dev.meta.ai/models/muse-glimmer">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[쉬운 AI] 활용 사례: 오픈소스 운전 보조 openpilot 1.0 정식 출시 (comma releases openpilot 1.0 out of beta)</h3>
+<p>주행 모델 하나가 핸들·가속·브레이크를 모두 제어하고 신호등·정지 표지에서 멈춥니다. 335개 차종을 지원하며 운전자는 계속 앞을 봐야 한다고 안내합니다.</p>
+<span class="tags">활용 사례 · GPT AI Academy 번역 · 2026-12-18</span>
+</div>
+<a href="https://github.com/commaai/openpilot/releases/tag/v1.0">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">IT/AI/스타트업 <small>KOREA IT · 3건</small>
+</div>
+<article class="item">
+<div>
+<h3>[벤처스퀘어] [리포트+] AI를 배우는 시대에서 AI로 일하는 시대로…2027년 기업교육은 무엇을 가르쳐야 할까</h3>
+<p>휴넷 리포트에 따르면 AI 과정 수강 건수가 약 6배, 직무 적용 과정은 26.4배 늘었고 기업 교육예산도 AI 직무교육에 몰렸습니다. 동시에 인문교양·리더십 학습 수요도 커졌습니다.</p>
+<span class="tags">벤처스퀘어 · 2026-12-19</span>
+</div>
+<a href="https://www.venturesquare.net/1138650/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[벤처스퀘어] 스페이스뱅크, 카메라 없이 생체신호 감지…장애인 직업훈련시설에 AI 안전관제 구축</h3>
+<p>레이더로 호흡·심박·움직임을 비접촉 감지해 낙상이나 장시간 무동작을 알려 주는 시스템을 대전직업능력개발원에 구축했습니다.</p>
+<span class="tags">벤처스퀘어 · 2026-12-19</span>
+</div>
+<a href="https://www.venturesquare.net/1138641/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[벤처스퀘어] [리포트+] 정부가 단 하나의 제도만 바꾼다면?…스타트업 경영진과 재직자 500명에게 물었다</h3>
+<p>코리아스타트업포럼 조사에서 경영진 26.5%는 근로시간 유연화 제도를 알고도 요건 때문에 못 쓴다고 답했고, 재직자 54.7%는 보상 수준에 따라 집중 근무를 정하겠다고 했습니다.</p>
+<span class="tags">벤처스퀘어 · 2026-12-19</span>
+</div>
+<a href="https://www.venturesquare.net/1138631/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">공식 발표·릴리스 <small>VERIFIED RELEASES · 3건</small>
+</div>
+<article class="item">
+<div>
+<h3>[Anthropic] Claude의 AI 연구 지원에 대한 안전장치 확대 (Expanding our safeguards on AI research)</h3>
+<p>다음 Opus 모델부터 LLM 사전학습 연구를 막고, Fable 5.2 이후에는 학습 단계에서 LLM 연구 개발 능력의 향상 속도를 늦추는 조정을 했다고 밝혔습니다. 금융·추천 등 LLM이 아닌 ML 작업은 대상이 아니며, 작업이 차단되면 사용자에게 보입니다. Hacker News 748점.</p>
+<span class="tags">Anthropic · Hacker News · 2026-12-18</span>
+</div>
+<a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[OpenAI] 에이전트가 하는 AI 연구에서 사람의 감독을 재는 방법 (Staying in the loop: Measuring human oversight of agent-mediated AI research)</h3>
+<p>AI 개발의 핵심 결정을 AI에게 넘기지 않으려면 사람의 통제가 실제로 얼마나 유지되는지 측정해야 한다는 연구 글입니다.</p>
+<span class="tags">OpenAI · 2026-12-18</span>
+</div>
+<a href="https://openai.com/index/human-oversight-of-ai-research/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[OpenAI] ChatGPT의 Intelligent UI를 어떻게 만들었나 (How we built Intelligent UI in ChatGPT)</h3>
+<p>답변에 따라 화면 구성이 그때그때 만들어지는 Intelligent UI의 구현 과정을 소개한 엔지니어링 글입니다.</p>
+<span class="tags">OpenAI · 2026-12-18</span>
+</div>
+<a href="https://openai.com/index/how-we-built-intelligent-ui/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">커뮤니티 레이더 <small>OBSERVED · 2건</small>
+</div>
+<p class="note">커뮤니티에서 주목받은 글을 관찰한 것으로, 주장은 원문에서 확인해 주세요.</p>
+<article class="item">
+<div>
+<h3>[Hacker News 관찰] Opus 5.5가 “생물학 관련” 코드 작업을 모두 거부한다는 사용자 불만 (Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code)</h3>
+<p>Anthropic의 안전장치 확대 발표와 같은 날 올라온 사용자 제보 글이 935점을 받았습니다. 개인 경험담이므로 사실 여부는 직접 확인하세요.</p>
+<span class="tags">Hacker News · 2026-12-19</span>
+</div>
+<a href="https://news.ycombinator.com/item?id=50968353">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[Hacker News 관찰] “Claude를 해지하고 AI 연구를 열어 두자” (Cancel Claude and Keep AI Research Open)</h3>
+<p>안전장치 확대에 반발하는 캠페인 사이트가 186점을 받았습니다. 주장은 원문에서 확인하세요.</p>
+<span class="tags">Hacker News · 2026-12-19</span>
+</div>
+<a href="https://dumpclaude.com/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">UX·디자인·트렌드 <small>UX & TREND · 1건</small>
+</div>
+<article class="item">
+<div>
+<h3>[디지털인사이트] 그놈의 컨펌이 뭐길래 [UX의 민낯 ①]</h3>
+<p>20년 경력 UX 기획자가 카드사·병원 프로젝트 사례로 상급자·고객사 컨펌 단계에서 고객 성향별로 대응하는 법을 소개합니다. 새 글이 적어 최근 며칠 내 주목할 글로 골랐습니다.</p>
+<span class="tags">디지털인사이트 · 2026-12-16</span>
+</div>
+<a href="https://ditoday.com/%ea%b7%b8%eb%86%88%ec%9d%98-%ec%bb%a8%ed%8e%8c%ec%9d%b4-%eb%ad%90%ea%b8%b8%eb%9e%98-ux%ec%9d%98-%eb%af%bc%eb%82%af-%e2%91%a0/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">수집 제한 사이트</div>
+<div class="limits">
+<a href="https://techcrunch.com/category/artificial-intelligence/">TechCrunch·VentureBeat는 읽기 도구가 접속 확인 화면에 막혀 읽지 못해 해외 AI 소식 섹션을 이번 호에서 뺐습니다. The Verge·플래텀도 읽지 못했습니다.</a>
+<a href="https://www.gptaiacademy.com/ai-news">GPT AI Academy는 최신 호가 12월 18일 자라 이미 실린 소식 외에 새로 고를 글이 없었습니다.</a>
+<a href="https://outstanding.kr">아웃스탠딩·어피티·스타트업레시피·beSUCCESS·뉴닉 등 경제·스타트업 사이트는 일요일이라 새 글을 확인하지 못했거나 글 목록이 읽히지 않아 경제·비즈니스 섹션을 이번 호에서 뺐습니다.</a>
+<a href="https://www.reddit.com/r/LocalLLaMA/">Reddit·note.com, GitHub Changelog·Figma·Google Workspace는 새 글이 없거나 읽지 못했고, SKN AI트렌드·브런치·앱스토리·NAVER D2·한빛 채널H·이오플래닛·GlobeNewswire·Adobe Firefly·Mistral·Zoom·서핏·트렌드라이트·뉴스젤리·canda·오픈애즈도 이번 호에서 읽지 못했습니다.</a>
+</div>
+</section>
+</div>
+<div class="tab-panel" id="local">
+<section class="hero">
+<div class="wrap">
+<small>YONGSAN · SEOUL</small>
+<h1>용산구육아종합지원센터가 2027년 1월 행사·프로그램을 안내했습니다.</h1>
+<p>12월 20일 일요일 호입니다. 용산구청 새소식·행사/교육 게시판에는 어제 호 이후 올라온 새 글이 없어, 최근 글 중 아이와 관련된 안내와 이번 주말 서울 행사를 골랐습니다. 이촌동 단독 새 소식은 찾지 못했습니다.</p>
+</div>
+</section>
+<section>
+<div class="head">용산 프로그램 <small>YONGSAN PROGRAMS · 2건</small>
+</div>
+<p class="note"><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/list.do?menuNo=200228">용산구청 새소식</a> · <a href="https://www.yongsan.go.kr/portal/bbs/B0000042/list.do?menuNo=200229">행사/교육</a>과 뉴스 검색 기준입니다.</p>
+<table class="local-table">
+<thead>
+<tr>
+<th>제목</th><th>한 줄 요약</th><th>날짜</th><th>링크</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>용산구육아종합지원센터 행사 및 프로그램 안내(2027년 1월)</td><td>용산구육아종합지원센터의 2027년 1월 행사·프로그램 안내입니다. 대상과 신청 방법은 게시글에서 확인하세요.</td><td>게시 2026-12-15</td><td><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/view.do?nttId=773323&amp;menuNo=200228">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>2026 겨울 한강페스티벌(여의도·반포·뚝섬·망원 한강공원)</td><td>12/19~27 한강공원 일대에서 열리며 어린이 대상 프로그램과 크리스마스 마켓이 포함됩니다. 서울시 소개 기사 기준이며 프로그램별 일정은 공식 안내에서 확인하세요.</td><td>12-19 ~ 12-27</td><td><a href="https://mediahub.seoul.go.kr/archives/2020324">원문 보기 →</a></td>
+</tr>
+</tbody>
+</table>
+</section>
+</div>
+<div class="tab-panel" id="youtube">
+<section class="hero">
+<div class="wrap">
+<small>YOUTUBE PICKS</small>
+<h1>직장인·1인 생활 결에서, 5채널.</h1>
+<p>구독 482개와 나중에 볼 동영상 90개를 오늘 다시 읽었습니다(계정 일치, 구독 목록은 직전 스냅샷과 100% 겹침). 어제 추천한 채널 중 구독한 곳은 오늘 집계에서 새로 확인되지 않았고(최근 2개 배치는 판단 보류), 전환이 있었던 직장인·커리어, 1인 생활·기록, AI 시대 일하는 법 결에서 골랐습니다. 구독·이전 추천 채널은 제외하고 구독자 수와 최근 영상 날짜를 YouTube에서 확인했습니다.</p>
+</div>
+</section>
+<section>
+<div class="head black">이번 추천 <small>5 CHANNEL</small>
+</div>
+<table class="local-table">
+<thead>
+<tr>
+<th>채널명</th><th>어떤 채널인지</th><th>닮은 구독 채널 또는 범주</th><th>링크</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>조은fine</td><td>직장인의 일상과 이직 후기를 담는 브이로그 채널입니다(구독 약 23.2만). 최근 영상 6일 전 확인.</td><td>직장인·커리어 · 원희 wonxee, mina in york 결</td><td><a href="https://www.youtube.com/@fine_yh">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>Bubbly버블리</td><td>직장인 브이로그로 근황과 본업 일상을 전하는 채널입니다(구독 약 3.33만). 최근 영상 6일 전 확인.</td><td>직장인·커리어 · 직장인 일상 결</td><td><a href="https://www.youtube.com/@bubbly7030">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>아리 AREE</td><td>서울에서 혼자 사는 집순이 직장인의 집밥과 웰니스, 소박한 일상을 담는 채널입니다(구독 약 1.31만). 최근 영상 6일 전 확인.</td><td>1인 생활·기록 · 마흔일지, 보통의 혼자 결</td><td><a href="https://www.youtube.com/@areekkim">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>녹디</td><td>집에서 혼자 보내는 하루와 밤 시간을 담는 조용한 일상 브이로그 채널입니다(구독 약 4.75만). 최근 영상 2일 전 확인.</td><td>1인 생활·기록 · 혼자 사는 집 일상 결</td><td><a href="https://www.youtube.com/@nokdees">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>빌더 조쉬 Builder Josh</td><td>AI로 업무와 서비스를 만드는 방법을 사례 중심으로 풀어 주는 채널입니다(구독 약 8.65만). 최근 영상 2일 전 확인.</td><td>AI 시대 일하는 법 · 허드 AI, 퇴근길 AI 결</td><td><a href="https://www.youtube.com/@builderjoshkim">원문 보기 →</a></td>
+</tr>
+</tbody>
+</table>
+<p class="note">클러스터: 직장인·커리어 2, 1인 생활·기록 2, AI 시대 일하는 법 1. 내 집·공간 결은 구독자 1만 이상이면서 최근 석 달 안에 영상이 있는 새 후보를 찾지 못해 오늘은 넣지 않았습니다. 구독자 1만 미만, 석 달 넘게 새 영상이 없는 채널, 이전 추천·구독 채널, 귀촌·여행·해외 현지 중심 채널은 제외했습니다.</p>
+</section>
+</div>
+</main>
+<dialog class="favorites-dialog" id="favorites-dialog">
+<div class="favorites-head">
+<h2>모아보기</h2>
+<div class="favorites-actions">
+<button class="favorites-export" type="button" id="favorites-export">MD로 내보내기</button>
+<button class="favorites-close" type="button" id="favorites-close">닫기</button>
+</div>
+</div>
+<ul class="favorites-list" id="favorites-list">
+</ul>
+<p class="favorites-empty" id="favorites-empty">별표를 누른 항목이 여기에 모입니다.</p>
+</dialog>
+<script>(()=>{const key='ai-daily-favorites-v1',dialog=document.querySelector('#favorites-dialog'),list=document.querySelector('#favorites-list'),empty=document.querySelector('#favorites-empty'),count=document.querySelector('#favorites-count'),exportButton=document.querySelector('#favorites-export');const read=()=>{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return[]}},write=items=>localStorage.setItem(key,JSON.stringify(items));const reportDate=()=>document.title.match(/\d{4}\.\d{2}\.\d{2}/)?.[0].replaceAll('.','-')||new Date().toISOString().slice(0,10);const exportMarkdown=()=>{const date=reportDate(),items=read(),md=['# 모아보기 — '+date,''];if(items.length)items.forEach(item=>md.push('- ['+item.title.replaceAll('[','\\[').replaceAll(']','\\]')+']('+item.href+')\\n  - '+item.section));else md.push('_저장한 항목이 없습니다._');const url=URL.createObjectURL(new Blob([md.join('\\n')],{type:'text/markdown;charset=utf-8'})),link=document.createElement('a');link.href=url;link.download=date+'.md';link.click();URL.revokeObjectURL(url)};const render=()=>{const items=read();count.textContent=items.length;list.replaceChildren();empty.hidden=items.length>0;items.forEach(item=>{const row=document.createElement('li'),copy=document.createElement('div'),link=document.createElement('a'),meta=document.createElement('span'),remove=document.createElement('button');link.href=item.href;link.textContent=item.title;link.target='_blank';meta.className='favorites-meta';meta.textContent=item.section;remove.className='favorite-remove';remove.type='button';remove.textContent='삭제';remove.addEventListener('click',()=>{write(read().filter(saved=>saved.id!==item.id));render();sync()});copy.append(link,meta);row.append(copy,remove);list.append(row)})};const sync=()=>{const ids=new Set(read().map(item=>item.id));document.querySelectorAll('[data-favorite-id]').forEach(button=>{const saved=ids.has(button.dataset.favoriteId);button.setAttribute('aria-pressed',saved);button.textContent=saved?'★':'☆';button.setAttribute('aria-label',saved?'즐겨찾기 삭제':'즐겨찾기 추가')})};const add=(node,title,href,section,klass)=>{const id=section+'|'+title,button=document.createElement('button');button.type='button';button.className=klass;button.dataset.favoriteId=id;button.addEventListener('click',()=>{const items=read(),saved=items.some(item=>item.id===id);write(saved?items.filter(item=>item.id!==id):[...items,{id,title,href,section}]);render();sync()});if(klass==='table-star')node.querySelector('td').prepend(button);else node.insertBefore(button,node.querySelector('a'));};document.querySelectorAll('#ai .item').forEach(node=>add(node,node.querySelector('h3').textContent,node.querySelector('a').href,'AI DAILY','fav-toggle'));document.querySelectorAll('#local tbody tr').forEach(node=>add(node,node.querySelector('td').textContent,node.querySelector('a').href,'용산, 서울 소식','table-star'));document.querySelectorAll('#youtube tbody tr').forEach(node=>add(node,node.querySelector('td').textContent,node.querySelector('a').href,'유튜브추천','table-star'));document.querySelector('#favorites-open').addEventListener('click',()=>dialog.showModal());exportButton.addEventListener('click',exportMarkdown);document.querySelector('#favorites-close').addEventListener('click',()=>dialog.close());render();sync()})();</script>
+</body>
+</html>

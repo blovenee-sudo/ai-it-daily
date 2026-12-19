@@ -322,3 +322,8 @@
 - 2026-12-19 · https://www.youtube.com/@julianajuliee · 직장인·커리어
 - 2026-12-19 · https://www.youtube.com/@Mojave · 직장인 일상
 - 2026-12-19 · https://www.youtube.com/@bad_lab · AI 시대 일하는 법
+- 2026-12-20 · https://www.youtube.com/@fine_yh · 직장인·커리어
+- 2026-12-20 · https://www.youtube.com/@bubbly7030 · 직장인·커리어
+- 2026-12-20 · https://www.youtube.com/@areekkim · 1인 생활·기록
+- 2026-12-20 · https://www.youtube.com/@nokdees · 1인 생활·기록
+- 2026-12-20 · https://www.youtube.com/@builderjoshkim · AI 시대 일하는 법
