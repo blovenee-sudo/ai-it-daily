@@ -332,3 +332,7 @@
 - 2026-12-21 · https://www.youtube.com/@soheemansion · 내 집·공간
 - 2026-12-21 · https://www.youtube.com/@jhyun_u · 1인 생활·기록
 - 2026-12-21 · https://www.youtube.com/@jangpm · AI 시대 일하는 법
+- 2026-12-22 · https://www.youtube.com/@domintwo · 직장인·커리어
+- 2026-12-22 · https://www.youtube.com/@KyungA · 1인 생활·기록
+- 2026-12-22 · https://www.youtube.com/@jdnself · 디자인·일
+- 2026-12-22 · https://www.youtube.com/@imleeso · 집밥·일상
