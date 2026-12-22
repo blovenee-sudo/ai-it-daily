@@ -336,3 +336,9 @@
 - 2026-12-22 · https://www.youtube.com/@KyungA · 1인 생활·기록
 - 2026-12-22 · https://www.youtube.com/@jdnself · 디자인·일
 - 2026-12-22 · https://www.youtube.com/@imleeso · 집밥·일상
+- 2026-12-23 · https://www.youtube.com/@taedeee · 직장인·커리어
+- 2026-12-23 · https://www.youtube.com/@yewonlog · 1인 생활·기록
+- 2026-12-23 · https://www.youtube.com/@odamfilm · 기록·취미
+- 2026-12-23 · https://www.youtube.com/@Haena_yt · 내 집·공간
+- 2026-12-23 · https://www.youtube.com/@0uceo · 내 집·공간
+- 2026-12-23 · https://www.youtube.com/@byjihyun · 일상·독서
