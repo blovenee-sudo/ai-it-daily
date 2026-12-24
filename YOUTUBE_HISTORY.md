@@ -346,3 +346,8 @@
 - 2026-12-24 · https://www.youtube.com/@jibbabboy · 1인 생활·기록
 - 2026-12-24 · https://www.youtube.com/@덕희네문방구 · 기록·취미
 - 2026-12-24 · https://www.youtube.com/@jayychoii · AI 시대 일하는 법
+- 2026-12-25 · https://www.youtube.com/@evalet · 1인 생활·기록
+- 2026-12-25 · https://www.youtube.com/@laviolette_life · 직장인·커리어
+- 2026-12-25 · https://www.youtube.com/@yeonsidesign · 내 집·공간
+- 2026-12-25 · https://www.youtube.com/@zzlnl · 기록·취미
+- 2026-12-25 · https://www.youtube.com/@heyrun_mood_ · 1인 사업·작업실
