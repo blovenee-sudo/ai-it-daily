@@ -351,3 +351,7 @@
 - 2026-12-25 · https://www.youtube.com/@yeonsidesign · 내 집·공간
 - 2026-12-25 · https://www.youtube.com/@zzlnl · 기록·취미
 - 2026-12-25 · https://www.youtube.com/@heyrun_mood_ · 1인 사업·작업실
+- 2026-12-26 · https://www.youtube.com/@shinsogeum · 직장인·커리어
+- 2026-12-26 · https://www.youtube.com/@woouimi · 기록·취미
+- 2026-12-26 · https://www.youtube.com/@story_of_fail · 40대 생활·사색
+- 2026-12-26 · https://www.youtube.com/@채은안나home · 내 집·공간
