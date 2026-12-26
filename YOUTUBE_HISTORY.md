@@ -355,3 +355,8 @@
 - 2026-12-26 · https://www.youtube.com/@woouimi · 기록·취미
 - 2026-12-26 · https://www.youtube.com/@story_of_fail · 40대 생활·사색
 - 2026-12-26 · https://www.youtube.com/@채은안나home · 내 집·공간
+- 2026-12-27 · https://www.youtube.com/@코지구 · 1인 생활·기록
+- 2026-12-27 · https://www.youtube.com/@anji346 · 직장인·커리어
+- 2026-12-27 · https://www.youtube.com/@banggideok · 기록·취미
+- 2026-12-27 · https://www.youtube.com/@소정아리 · 일상
+- 2026-12-27 · https://www.youtube.com/@ai.dingco · AI 시대 일하는 법
