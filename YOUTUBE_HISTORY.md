@@ -360,3 +360,7 @@
 - 2026-12-27 · https://www.youtube.com/@banggideok · 기록·취미
 - 2026-12-27 · https://www.youtube.com/@소정아리 · 일상
 - 2026-12-27 · https://www.youtube.com/@ai.dingco · AI 시대 일하는 법
+- 2026-12-28 · https://www.youtube.com/@saltsvideoresume · 직장인·커리어
+- 2026-12-28 · https://www.youtube.com/@simplelife16 · 내 집·공간
+- 2026-12-28 · https://www.youtube.com/@bum_g · 기록·취미
+- 2026-12-28 · https://www.youtube.com/@또띠의취미정복 · 일상
