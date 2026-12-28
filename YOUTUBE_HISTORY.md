@@ -364,3 +364,7 @@
 - 2026-12-28 · https://www.youtube.com/@simplelife16 · 내 집·공간
 - 2026-12-28 · https://www.youtube.com/@bum_g · 기록·취미
 - 2026-12-28 · https://www.youtube.com/@또띠의취미정복 · 일상
+- 2026-12-29 · https://www.youtube.com/@chari-chari · 직장인·커리어
+- 2026-12-29 · https://www.youtube.com/@binharu · 내 집·공간
+- 2026-12-29 · https://www.youtube.com/@kosil_knits · 기록·취미
+- 2026-12-29 · https://www.youtube.com/@minidailylife · 일상
