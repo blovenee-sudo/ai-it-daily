@@ -368,3 +368,8 @@
 - 2026-12-29 · https://www.youtube.com/@binharu · 내 집·공간
 - 2026-12-29 · https://www.youtube.com/@kosil_knits · 기록·취미
 - 2026-12-29 · https://www.youtube.com/@minidailylife · 일상
+- 2026-12-30 · https://www.youtube.com/@kindsong81 · 40대 생활·사색
+- 2026-12-30 · https://www.youtube.com/@grat_ti · 직장인·커리어
+- 2026-12-30 · https://www.youtube.com/@ofjuhen · 내 집·공간
+- 2026-12-30 · https://www.youtube.com/@sichee_now · 기록·취미
+- 2026-12-30 · https://www.youtube.com/@roamingmono · 1인 생활·기록
