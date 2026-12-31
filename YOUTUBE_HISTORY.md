@@ -377,3 +377,7 @@
 - 2026-12-31 · https://www.youtube.com/@yiini · 일상
 - 2026-12-31 · https://www.youtube.com/@melwondiary · 기록·취미
 - 2026-12-31 · https://www.youtube.com/@노마드윤 · AI 시대 일하는 법
+- 2027-01-01 · https://www.youtube.com/@haecho_ · 직장인 일상
+- 2027-01-01 · https://www.youtube.com/@잰느미온느 · 기록·취미
+- 2027-01-01 · https://www.youtube.com/@sexydongkim · 내 집·공간
+- 2027-01-01 · https://www.youtube.com/@ttovazo · 1인 일·작업
