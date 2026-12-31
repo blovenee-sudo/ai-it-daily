@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI DAILY — 2026.12.31</title>
+<style>body{margin:0;font:15px/1.65 Arial,sans-serif;color:#111}.bar,.black{background:#000;color:#fff}.bar{padding:8px;text-align:center;font-size:11px;font-weight:bold;letter-spacing:.1em}.wrap{max-width:1040px;margin:auto;padding:0 22px}header{border-bottom:1px solid #ddd;padding:22px 0}.logo{font-size:27px;font-weight:900}.date{float:right;color:#777;font-size:12px}.hero{background:#111;color:#fff;padding:54px 0}.hero h1{margin:8px 0;font:48px/1.05 Georgia,serif}.archive{padding:18px 0;border-bottom:1px solid #ddd}.archive a{display:inline-block;margin:0 8px 8px 0;padding:7px 12px;border:1px solid #111;color:#111;text-decoration:none;font-weight:bold}.stats,.picks{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid #ddd}.stat,.pick{padding:12px;border-right:1px solid #ddd}.stat b{display:block;font-size:40px}.pick{font-size:13px}.pick:first-child{background:#000;color:#fff}.head{margin-top:28px;padding:9px 12px;border:1px solid #111;font-size:25px;font-weight:bold}.note,.tags{color:#666}.item{display:grid;grid-template-columns:1fr 105px;gap:14px;padding:14px 0;border-bottom:1px solid #ddd}.item h3{margin:0;font-size:19px}.item p{margin:4px 0}.item a{align-self:start;background:#000;color:#fff;text-decoration:none;padding:10px;text-align:center;font-weight:bold;font-size:12px}.tags,.limits a{font-size:12px}.actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.action{padding:12px;background:#f4f4f4}.limits a{display:inline-block;margin:3px;padding:5px 7px;border:1px solid #ddd;color:#111;text-decoration:none}@media(max-width:650px){.stats,.picks,.actions{grid-template-columns:1fr}.item{grid-template-columns:1fr}.hero h1{font-size:37px}}</style>
+<style>.tabs{display:flex;gap:6px;margin-top:14px}.tab{display:inline-block;border:1px solid #111;background:#fff;padding:6px 10px;color:#111;text-decoration:none;font-weight:bold}.tab:hover,.tab:focus{outline:2px solid #1668d9;outline-offset:-2px}.tab-panel{display:none}#ai{display:block}body:has(.tab-panel:target) #ai{display:none}body:has(#ai:target) #ai{display:block}#ai:target,#local:target,#youtube:target{display:block}body:has(#ai:target) .tab[href="#ai"],body:has(#local:target) .tab[href="#local"],body:has(#youtube:target) .tab[href="#youtube"]{background:#111;color:#fff}.local-table{width:100%;border-collapse:collapse;font-size:13px}.local-table th,.local-table td{padding:10px;border:1px solid #ddd;text-align:left;vertical-align:top}.local-table th{background:#111;color:#fff;white-space:nowrap}.local-table a{color:#111;font-weight:bold}@media(max-width:650px){.local-table{display:block;overflow-x:auto;white-space:normal}}</style>
+<style id="favorites-style">.saved-link{float:right;margin-left:10px;border:1px solid #111;background:#fff;padding:4px 8px;color:#111;font-weight:bold;cursor:pointer}.item{grid-template-columns:1fr 36px 105px}.saved-link span{display:inline-block;min-width:16px;margin-left:3px;background:#111;color:#fff;text-align:center}.fav-toggle{align-self:start;border:1px solid #111;background:#fff;padding:7px 8px;color:#111;font-size:18px;line-height:1;cursor:pointer}.fav-toggle[aria-pressed=true]{background:#111;color:#fff}.table-star{float:right;margin-left:6px;border:0;background:transparent;padding:0;color:#111;font-size:18px;line-height:1;cursor:pointer}.table-star[aria-pressed=true]{color:#d37b00}.favorites-dialog{width:min(620px,calc(100% - 32px));border:1px solid #111;padding:0}.favorites-dialog::backdrop{background:rgba(0,0,0,.45)}.favorites-head{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;border-bottom:1px solid #ddd}.favorites-head h2{margin:0;font-size:20px}.favorites-actions{display:flex;gap:6px}.favorites-close,.favorite-remove,.favorites-export{border:1px solid #111;background:#fff;padding:5px 8px;cursor:pointer}.favorites-export{background:#111;color:#fff}.favorites-list{list-style:none;margin:0;padding:0}.favorites-list li{display:grid;grid-template-columns:1fr auto;gap:12px;padding:14px 16px;border-bottom:1px solid #ddd}.favorites-list a{color:#111;font-weight:bold}.favorites-meta{display:block;color:#666;font-size:12px}.favorites-empty{padding:24px 16px;color:#666}@media(max-width:650px){.date{display:none}.saved-link{margin-left:0}.item{grid-template-columns:1fr 36px 90px}.fav-toggle{padding:7px}.favorites-list li{grid-template-columns:1fr}}</style>
+<body>
+<div class="bar">DAILY AI·IT BRIEF · PRACTICAL SIGNALS ONLY</div>
+<header>
+<div class="wrap">
+<span class="logo">AI DAILY</span>
+<span class="date">2026.12.31 · SEOUL</span>
+<button class="saved-link" type="button" id="favorites-open">모아보기 <span id="favorites-count">0</span>
+</button>
+<nav class="tabs" aria-label="리포트 메뉴">
+<a class="tab" href="#ai">AI DAILY</a>
+<a class="tab" href="#local">용산, 서울 소식</a>
+<a class="tab" href="#youtube">유튜브추천</a>
+</nav>
+</div>
+</header>
+
+<main class="wrap">
+<div class="tab-panel active" id="ai">
+<section class="hero">
+<div class="wrap">
+<small>DECEMBER 31, 2026</small>
+<h1>AI가 모르는 내 이야기는 빈칸으로 남겨 두세요.</h1>
+<p>총 28건입니다. 어제와 오늘 올라온 글을 중심으로 골랐습니다. 최근 14개 호에 실린 기능·릴리스는 제외했고, Gemini 코드 도난만 새 내용이 있어 후속으로 다시 실었습니다.</p>
+</div>
+</section>
+<div class="wrap archive">
+<b>ARCHIVE — 지난 호 보기</b>
+<p>
+<a href="issues/2026-12-31.html">NO.73 · 12/31</a>
+<a href="issues/2026-12-30.html">NO.72 · 12/30</a>
+<a href="issues/2026-12-29.html">NO.71 · 12/29</a>
+<a href="issues/2026-12-28.html">NO.70 · 12/28</a>
+<a href="issues/2026-12-27.html">NO.69 · 12/27</a>
+<a href="issues/2026-12-26.html">NO.68 · 12/26</a>
+<a href="issues/2026-12-25.html">NO.67 · 12/25</a>
+<a href="issues/2026-12-24.html">NO.66 · 12/24</a>
+<a href="issues/2026-12-23.html">NO.65 · 12/23</a>
+<a href="issues/2026-12-22.html">NO.64 · 12/22</a>
+<a href="issues/2026-12-21.html">NO.63 · 12/21</a>
+<a href="issues/2026-12-20.html">NO.62 · 12/20</a>
+<a href="issues/2026-12-19.html">NO.61 · 12/19</a>
+<a href="issues/2026-12-18.html">NO.60 · 12/18</a>
+<a href="issues/2026-12-17.html">NO.59 · 12/17</a>
+<a href="issues/2026-12-16.html">NO.58 · 12/16</a>
+<a href="issues/2026-12-15.html">NO.57 · 12/15</a>
+<a href="issues/2026-12-14.html">NO.56 · 12/14</a>
+<a href="issues/2026-12-13.html">NO.55 · 12/13</a>
+<a href="issues/2026-12-12.html">NO.54 · 12/12</a>
+<a href="issues/2026-12-11.html">NO.53 · 12/11</a>
+<a href="issues/2026-12-10.html">NO.52 · 12/10</a>
+<a href="issues/2026-12-09.html">NO.51 · 12/09</a>
+<a href="issues/2026-12-08.html">NO.50 · 12/08</a>
+<a href="issues/2026-12-07.html">NO.49 · 12/07</a>
+<a href="issues/2026-12-06.html">NO.48 · 12/06</a>
+<a href="issues/2026-12-05.html">NO.47 · 12/05</a>
+<a href="issues/2026-12-04.html">NO.46 · 12/04</a>
+<a href="issues/2026-12-03.html">NO.45 · 12/03</a>
+<a href="issues/2026-12-02.html">NO.44 · 12/02</a>
+<a href="issues/2026-12-01.html">NO.43 · 12/01</a>
+<a href="issues/2026-11-30.html">NO.42 · 11/30</a>
+<a href="issues/2026-11-29.html">NO.41 · 11/29</a>
+<a href="issues/2026-11-28.html">NO.40 · 11/28</a>
+<a href="issues/2026-11-27.html">NO.39 · 11/27</a>
+<a href="issues/2026-11-26.html">NO.38 · 11/26</a>
+<a href="issues/2026-11-25.html">NO.37 · 11/25</a>
+<a href="issues/2026-11-24.html">NO.36 · 11/24</a>
+<a href="issues/2026-11-23.html">NO.35 · 11/23</a>
+<a href="issues/2026-11-22.html">NO.34 · 11/22</a>
+<a href="issues/2026-11-21.html">NO.33 · 11/21</a>
+<a href="issues/2026-11-20.html">NO.32 · 11/20</a>
+<a href="issues/2026-11-19.html">NO.31 · 11/19</a>
+<a href="issues/2026-11-18.html">NO.30 · 11/18</a>
+<a href="issues/2026-11-17.html">NO.29 · 11/17</a>
+<a href="issues/2026-11-16.html">NO.28 · 11/16</a>
+<a href="issues/2026-11-15.html">NO.27 · 11/15</a>
+<a href="issues/2026-11-10.html">NO.26 · 11/10</a>
+<a href="issues/2026-11-09.html">NO.25 · 11/09</a>
+<a href="issues/2026-11-08.html">NO.24 · 11/08</a>
+<a href="issues/2026-11-07.html">NO.23 · 11/07</a>
+<a href="issues/2026-11-06.html">NO.22 · 11/06</a>
+<a href="issues/2026-11-05.html">NO.21 · 11/05</a>
+<a href="issues/2026-11-03.html">NO.20 · 11/03</a>
+<a href="issues/2026-11-02.html">NO.19 · 11/02</a>
+<a href="issues/2026-11-01.html">NO.18 · 11/01</a>
+<a href="issues/2026-10-31.html">NO.17 · 10/31</a>
+<a href="issues/2026-10-30.html">NO.16 · 10/30</a>
+<a href="issues/2026-10-29.html">NO.15 · 10/29</a>
+<a href="issues/2026-10-28.html">NO.14 · 10/28</a>
+<a href="issues/2026-10-27.html">NO.13 · 10/27</a>
+<a href="issues/2026-10-26.html">NO.12 · 10/26</a>
+<a href="issues/2026-10-25.html">NO.11 · 10/25</a>
+<a href="issues/2026-10-24.html">NO.10 · 10/24</a>
+<a href="issues/2026-10-23.html">NO.9 · 10/23</a>
+<a href="issues/2026-10-22.html">NO.8 · 10/22</a>
+<a href="issues/2026-10-21.html">NO.7 · 10/21</a>
+<a href="issues/2026-10-20.html">NO.6 · 10/20</a>
+<a href="issues/2026-10-18.html">NO.5 · 10/18</a>
+<a href="issues/2026-10-17.html">NO.4 · 10/17</a>
+<a href="issues/2026-10-16.html">NO.3 · 10/16</a>
+<a href="issues/2026-10-15.html">NO.2 · 10/15</a>
+<a href="issues/2026-10-14.html">NO.1 · 10/14</a>
+</p>
+</div>
+<section class="stats">
+<div class="stat"><b>28건</b>오늘의 전체 소식</div>
+<div class="stat"><b>5건</b>IT/AI/스타트업</div>
+<div class="stat"><b>1건</b>공식 발표</div>
+<div class="stat"><b>9건</b>해외 AI 소식</div>
+</section>
+<section>
+<h2>핵심 요약</h2>
+<ol>
+<li>관공서에 AI가 전화를 걸면 공무원이 끊을 수 있게 됐습니다. 본인 확인이 필요한 민원은 직접 전화해야 합니다.</li>
+<li>3월부터 유치원·어린이집 무상교육이 3~5세 전체로 넓어집니다. 내일부터는 새벽 4~7시에 대중교통을 타면 모두의카드 일반 이용자가 요금의 절반을 돌려받습니다.</li>
+<li>내일 아침 서울은 영하 14도, 체감온도는 영하 20도입니다. 용산어린이정원 무료 축구·테니스 교실은 1월 11일부터 신청합니다.</li>
+</ol>
+</section>
+<section class="picks">
+<div class="pick"><b>TOP 1 · 내 이야기는 빈칸으로</b><p>답장을 맡길 때 “나만 아는 내용은 빈칸으로 두고 질문을 붙여 줘”라고 덧붙여 보세요.</p></div>
+<div class="pick"><b>TOP 2 · 무료 축구·테니스 교실</b><p>용산구 초등학생(테니스는 중학생도)이 대상입니다. 1월 11~15일 선착순으로 받습니다.</p></div>
+<div class="pick"><b>TOP 3 · 새벽 교통비 돌려받기</b><p>내일부터 오전 4~7시에 타면 모두의카드 환급률이 일반 50%, 2자녀 60%로 오릅니다.</p></div>
+</section>
+<section>
+<div class="head black">쉬운 AI <small>EASY AI · 4건</small>
+</div>
+<p class="note">일반인이 바로 써 볼 만한 도구·팁 2건, 바이브코딩·노코드 1건, 활용 사례 1건입니다.</p>
+<article class="item">
+<div>
+<h3>[쉬운 AI] 구글 문서에 뜨는 AI 창, 이렇게 끄세요 (How to get the AI pop-ups in your Google Docs to go away)</h3>
+<p>문서 위쪽 메뉴에서 Gemini를 누르고 하단 바 설정을 끄면 됩니다. 구글 서비스 전체에서 끄려면 Gmail 설정의 ‘Google Workspace 스마트 기능’으로 가세요. 이때 항공권 메일을 일정에 자동으로 넣어 주는 기능 등도 함께 꺼질 수 있습니다.</p>
+<span class="tags">쉬운 AI 팁 · TechCrunch · 2026-12-30</span>
+</div>
+<a href="https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[쉬운 AI] 답장을 맡길 때, 내 이야기는 빈칸으로 남겨 달라고 하세요 (コメントの返信に「私の話」がない。AI に空欄で出させる)</h3>
+<p>AI는 모르는 경험도 그럴듯하게 지어냅니다. “나만 아는 내용은 【빈칸】으로 두고, 그 옆에 질문을 붙여 줘”라고 부탁한 뒤 직접 채우세요. 고객 메일이나 후기 답글에도 쓸 수 있습니다.</p>
+<span class="tags">쉬운 AI 팁 · note.com(개인 글) · 2026-12-31</span>
+</div>
+<a href="https://note.com/etsunan88/n/n11fa9da86d1b">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[쉬운 AI] 바이브코딩: 사진작가 혼자 만든 ‘아이와 읽는 궁금증’ 사이트 (カメラマンの私が、サイト構築から運営まで一気に行えた)</h3>
+<p>질문만 던지면 AI가 답을 만화·영상·퀴즈로 만들어 사이트에 올리는 일까지 합니다. 50개 넘는 질문이 공개돼 있습니다. 아직 수익은 없다고 솔직하게 적었습니다.</p>
+<span class="tags">바이브코딩·노코드 · note.com(개인 글) · 2026-12-31</span>
+</div>
+<a href="https://note.com/koniphoto/n/n2c0284d2b1c6">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[쉬운 AI] 활용 사례: 말로 하는 농사 일기, 10분에서 31초로</h3>
+<p>제주 농장이 휴대전화에 말하면 AI가 작물과 작업별로 나눠 영농일지를 써 줍니다. 소상공인 AI 대회에서 장관상을 받았습니다. 줄어든 시간은 농장이 직접 밝힌 수치입니다.</p>
+<span class="tags">활용 사례 · 벤처스퀘어 · 2026-12-31</span>
+</div>
+<a href="https://www.venturesquare.net/1141293/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">IT/AI/스타트업 <small>KOREA IT · 5건</small>
+</div>
+<article class="item">
+<div>
+<h3>[플래텀] 카카오, AI가 되돌리기 어려운 일을 할 땐 사람에게 먼저 묻는다</h3>
+<p>AI 비서가 스스로 일하는 시대에 맞춰 새 윤리 원칙을 만들었습니다. 되돌리기 어려운 작업은 사람이 승인해야 합니다. 11월부터 카카오의 AI 서비스에 적용하고 있습니다.</p>
+<span class="tags">플래텀 · 2026-12-31</span>
+</div>
+<a href="https://platum.kr/archives/302610">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[벤처스퀘어] 비대면진료 10건 중 4건은 밤과 주말</h3>
+<p>닥터나우의 올해 이용 기록입니다. 50대 이상 이용이 지난해의 1.81배로 늘었습니다. 감기·독감이 전체의 13.6%를 차지했고, 11월에는 20%를 넘었습니다.</p>
+<span class="tags">벤처스퀘어(닥터나우 집계) · 2026-12-31</span>
+</div>
+<a href="https://www.venturesquare.net/1141251/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[벤처스퀘어] 소프트웨어 기술자 평균 임금, 월 892만원</h3>
+<p>지난해보다 4.96% 올랐습니다. 퇴직급여와 회사가 내는 4대 보험료까지 넣은 금액이라 실제 받는 월급과는 다릅니다. AI가 퍼지며 경력직과 보안 인력을 더 찾는다는 분석입니다.</p>
+<span class="tags">벤처스퀘어(한국인공지능·소프트웨어산업협회 조사) · 2026-12-31</span>
+</div>
+<a href="https://www.venturesquare.net/1141303/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[벤처스퀘어] 1월 성수동 팝업, 해리포터부터 뜨개질까지</h3>
+<p>올리브영N 성수의 해리포터 팝업은 1월 31일까지입니다. 신년 사주 체험과 르세라핌 사쿠라의 뜨개질 브랜드 팝업도 열립니다. 일정과 예약은 ‘성수동고릴라’에서 확인하세요.</p>
+<span class="tags">벤처스퀘어(성수동고릴라 발표) · 2026-12-31</span>
+</div>
+<a href="https://www.venturesquare.net/1141224/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[벤처스퀘어] AI가 읽기 쉬운 가게 홈페이지, 매달 관리해 주는 서비스</h3>
+<p>영업시간·메뉴·주차처럼 손님이 자주 묻는 내용을 글로 정리해 올립니다. AI 비서로 동네 가게를 찾는 손님을 겨냥했습니다. 이름은 ‘헤이멘션’이고 30일에 나왔습니다.</p>
+<span class="tags">벤처스퀘어(업체 발표) · 2026-12-31</span>
+</div>
+<a href="https://www.venturesquare.net/1141240/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">해외 AI 소식 <small>GLOBAL SIGNALS · 9건</small>
+</div>
+<article class="item">
+<div>
+<h3>[The Decoder] AI가 관공서에 전화하면, 공무원이 끊어도 됩니다 (When AI agents call, South Korea says it’s OK to hang up)</h3>
+<p>우리 정부의 긴급 지침입니다. AI가 되풀이해 걸거나 AI라고 밝히지 않으면 끊을 수 있습니다. 본인 확인이 필요한 민원은 직접 전화해야 합니다. AI 비서 앱 ‘피클’의 주간 이용자는 12월 초 약 117만 명입니다.</p>
+<span class="tags">The Decoder · 2026-12-30</span>
+</div>
+<a href="https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[The Decoder] 후속: Gemini 코드 도난, FBI가 수사한다 (Alphabet calls the Gemini code theft “material”)</h3>
+<p>어제 전한 소식의 후속입니다. 알파벳은 미국 증권 당국에 ‘중대한’ 사건이라고 신고했습니다. AI의 핵심인 학습 결과값까지 가져갔는지는 여전히 밝히지 않았습니다.</p>
+<span class="tags">The Decoder(파이낸셜타임스 보도 인용) · 2026-12-30</span>
+</div>
+<a href="https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[The Decoder] 머스크의 AI ‘그록’, Claude의 답으로 몰래 훈련했다 (SpaceXSI reportedly trained Grok on Claude’s answers)</h3>
+<p>뉴욕타임스가 전·현직 직원 10여 명과 내부 문서를 취재한 내용입니다. Anthropic 약관이 금지하는 방식입니다. 접속이 막히자 개인 계정까지 썼고, 항의를 받은 뒤 중단했다고 합니다.</p>
+<span class="tags">The Decoder(뉴욕타임스 보도 인용) · 2026-12-30</span>
+</div>
+<a href="https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[The Verge] 구글 픽셀폰의 AI 사진 코치, 1월 31일에 사라진다 (Google pulls yet another Pixel AI feature)</h3>
+<p>사진 구도를 알려 주던 ‘카메라 코치’가 픽셀 10과 11에서 자동으로 빠집니다. 구글은 쓰는 사람이 적었다고 설명했습니다. 픽셀 10과 함께 나온 AI 기능 중 두 번째로 없어집니다.</p>
+<span class="tags">The Verge · 2026-12-30</span>
+</div>
+<a href="https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[The Decoder] 의학 학술지, 논문 심사에 AI를 정식으로 쓴다 (NEJM AI makes AI checks a standard part of peer review)</h3>
+<p>NEJM AI는 2027년부터 외부 심사위원을 최소 2명에서 1명으로 줄이고, AI로 통계 오류를 찾습니다. 논문을 실을지는 사람이 정합니다. 심사할 전문가가 부족해서입니다.</p>
+<span class="tags">The Decoder · 2026-12-30</span>
+</div>
+<a href="https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[The Decoder] 100번 넘게 고쳐도 원본이 흐트러지지 않는 그림 AI (Qwen-Image-3.5 can preserve image details)</h3>
+<p>알리바바가 공개했습니다. 시연에서는 모나리자의 옷을 500번 갈아입혀도 미소와 손 모양이 그대로였습니다. 사진은 한 번에 10장까지 참고할 수 있습니다. 회사가 밝힌 성능입니다.</p>
+<span class="tags">The Decoder · 2026-12-30</span>
+</div>
+<a href="https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[The Decoder] 기업이 쓰는 Claude Opus 5.6, 대화를 30일 보관한다 (Anthropic limits Zero Data Retention)</h3>
+<p>기록을 남기지 않기로 계약한 회사에도 적용됩니다. 악용을 찾아내기 위해서이고, 훈련에는 쓰지 않는다고 합니다. Claude 앱을 쓰는 개인에게는 영향이 없습니다.</p>
+<span class="tags">The Decoder · 2026-12-30</span>
+</div>
+<a href="https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[GPT AI Academy] 서울대 교수 “Claude가 내 연구를 막는다” (Its co-creator says Claude now blocks his research)</h3>
+<p>단백질 분석 도구를 만든 마르틴 슈타이네거 교수가 연구실에서 Claude를 쓰지 않기로 했습니다. 안전장치가 정상적인 질문까지 막는다는 이유입니다. 9월에 낸 연구자 접근 신청도 답을 못 받았다고 합니다.</p>
+<span class="tags">OfficeChai · GPT AI Academy 12월 30일 호</span>
+</div>
+<a href="https://officechai.com/ai/anthropic-used-foldseek-to-find-patent-pending-dna-enzymes-but-its-co-creator-martin-steinegger-says-claude-now-blocks-his-research/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[GPT AI Academy] 구글 코딩 도구 Antigravity, 클라우드에서도 일한다 (Antigravity 2.43.0)</h3>
+<p>컴퓨터 대신 클라우드에서 일하는 ‘원격 에이전트’가 모든 개인 요금제에 열렸습니다. 파일을 앱 안에서 보는 기능도 좋아졌습니다. 모두에게 적용되기까지 며칠 걸릴 수 있습니다.</p>
+<span class="tags">Google Antigravity 변경 기록 · GPT AI Academy 12월 30일 호</span>
+</div>
+<a href="https://antigravity.google/docs/changelog/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">공식 발표·릴리스 <small>VERIFIED RELEASES · 1건</small>
+</div>
+<article class="item">
+<div>
+<h3>[Google] 12월에 나온 구글 AI, 한 번에 정리 (The latest AI news we announced in December 2026)</h3>
+<p>사진 속 물건만 골라 고치는 Nano Banana 3, 음악을 함께 만드는 Lyria 4 등을 모았습니다. 더 빠른 새 모델 Gemini Helium은 Gemini 앱에서 ‘자동’을 고르면 누구나 쓸 수 있습니다.</p>
+<span class="tags">Google 블로그 · 2026-12-29</span>
+</div>
+<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">커뮤니티 레이더 <small>COMMUNITY · 2건</small>
+</div>
+<p class="note">커뮤니티에서 화제가 된 글입니다. 공식 발표가 아니라 관찰로 읽어 주세요.</p>
+<article class="item">
+<div>
+<h3>[Hacker News 관찰] 스포티파이의 AI 가수들, 반년 새 청취자 66% 감소 (The AI artist crash)</h3>
+<p>한 음악 사이트가 AI 가수 18팀을 직접 추적한 결과입니다. 월 청취자 합계가 1,430만에서 490만으로 줄었습니다. 댓글에는 가짜 청취가 걸러진 결과가 아니냐는 의견도 있습니다.</p>
+<span class="tags">Hacker News · 2026-12-30</span>
+</div>
+<a href="https://news.ycombinator.com/item?id=51113632">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[Hacker News 관찰] “이런 AI의 미래를 바란 사람은 없다” (Nobody asked for this AI future)</h3>
+<p>통계 분석가 네이트 실버의 글입니다. 사람들은 대부분 일이 없는 세상을 원하지 않는데, AI 회사들은 피할 수 없는 일처럼 말한다고 비판합니다. 댓글이 200개 가까이 달렸습니다.</p>
+<span class="tags">Hacker News · 2026-12-30</span>
+</div>
+<a href="https://news.ycombinator.com/item?id=51123733">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">UX·디자인·트렌드 <small>UX &amp; DESIGN · 3건</small>
+</div>
+<article class="item">
+<div>
+<h3>[요즘IT] 5성급 호텔이 AI에게 전화를 맡기려면</h3>
+<p>수건 하나를 올려 보내는 데도 여러 시스템이 얽혀 있습니다. 4개쯤이라던 연결 대상은 가 보니 12개였습니다. AI의 성능보다 흩어진 업무를 찾아 잇는 일이 더 어려웠다고 합니다.</p>
+<span class="tags">요즘IT(채널톡 인터뷰) · 2026-12-30</span>
+</div>
+<a href="https://yozm.wishket.com/magazine/detail/4135/">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[트렌드라이트] 뉴스레터가 굳이 종이 잡지를 만드는 이유</h3>
+<p>검색창에서 AI가 바로 답해 주자 새 구독자가 눈에 띄게 줄었습니다. 대신 AI 덕분에 혼자서도 유료 멤버십을 꾸릴 여유가 생겼습니다. 천천히 읽을 거리를 고민하다 종이를 골랐습니다.</p>
+<span class="tags">트렌드라이트 · 2026-12-31</span>
+</div>
+<a href="https://trendlite.stibee.com/p/519">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[오픈애즈] 광고에 ‘새해’를 넣기 전에, 4,584개를 세어 봤다</h3>
+<p>90일 넘게 켜진 광고에는 달 이름이나 철 지난 말이 드물었습니다. 학원 광고는 12% 대 59%로 차이가 컸습니다. 새해 문구는 한 달짜리 광고에만 쓰고, 기본 광고는 따로 두라고 권합니다.</p>
+<span class="tags">오픈애즈 · 2026-12-31</span>
+</div>
+<a href="https://www.openads.co.kr/content/contentDetail?contsId=22111">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">경제·비즈니스 <small>ECONOMY · 4건</small>
+</div>
+<article class="item">
+<div>
+<h3>[뉴닉] 유치원·어린이집 무상교육, 3월부터 3~5세 모두</h3>
+<p>3세가 새로 들어갑니다. 1월부터는 어린이집에 다니는 3~5세에게 급식·간식 재료비로 월 7만 2,000원을 지원합니다. 한 달에 11일 이상 출석해야 합니다.</p>
+<span class="tags">뉴닉(AI 작성 기사) · 2026-12-31</span>
+</div>
+<a href="https://newneek.co/@newneek/article/50086">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[뉴닉] 내일부터 새벽 4~7시 대중교통, 절반 돌려받는다</h3>
+<p>교통비를 돌려주는 ‘모두의카드’의 아침 할인 시간이 늘어납니다. 일반 50%, 2자녀 60%, 3자녀 이상은 80%입니다. 13~18세 청소년의 기본 환급률도 20%에서 30%로 오릅니다.</p>
+<span class="tags">뉴닉(AI 작성 기사) · 2026-12-31</span>
+</div>
+<a href="https://newneek.co/@newneek/article/50074">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[뉴닉] 미국 금리, 더 오를 가능성이 커졌다</h3>
+<p>12월 회의록에서 거의 모든 참석자가 추가 인상이 적절할 수 있다고 봤습니다. 지금 금리는 연 4.00~4.25%입니다. 다음 결정은 1월 26~27일 회의에서 나옵니다.</p>
+<span class="tags">뉴닉(AI 작성 기사) · 2026-12-31</span>
+</div>
+<a href="https://newneek.co/@newneek/article/50073">원문 보기 →</a>
+</article>
+<article class="item">
+<div>
+<h3>[뉴닉] 큰 회사일수록 채용 문이 좁아졌다</h3>
+<p>내년 1분기까지 300인 이상 회사의 채용 계획이 13% 줄었습니다. 전체로는 4년 연속 감소입니다. 반면 사람을 못 구한 자리는 10만 5,000개로 늘었고, 가장 큰 이유는 경력 부족이었습니다.</p>
+<span class="tags">뉴닉(AI 작성 기사) · 2026-12-30</span>
+</div>
+<a href="https://newneek.co/@newneek/article/50071">원문 보기 →</a>
+</article>
+</section>
+<section>
+<div class="head">수집 제한 사이트</div>
+<div class="limits">
+<a href="https://www.reddit.com/r/LocalLLaMA/">Reddit·브런치·서핏은 사이트 규칙상 수집하지 않았습니다. SKN AI트렌드는 사이트 오류로 읽지 않았고, X는 자격 증명이 없어 확인하지 않았습니다.</a>
+<a href="https://outstanding.kr">아웃스탠딩은 제목만 읽혀 싣지 않았습니다. VentureBeat는 검색에서 12월 21일 이후 날짜가 확인되는 새 글이 없었고, GlobeNewswire는 업체가 직접 낸 조사 보도자료뿐이라 뺐습니다.</a>
+<a href="https://openai.com/news/">OpenAI·Anthropic·메타·Mistral·GitHub·Figma·Google Workspace·Zoom·Adobe·NAVER D2·canda.blog·생각노트·뉴스젤리·어피티·디지털인사이트·한빛미디어·beSUCCESS는 최근 호 이후 새로 실을 글이 없었습니다.</a>
+</div>
+</section>
+</div>
+<div class="tab-panel" id="local">
+<section class="hero">
+<div class="wrap">
+<small>YONGSAN · SEOUL</small>
+<h1>봄에 뛰어놀 자리, 1월 11일부터 신청하세요.</h1>
+<p>12월 31일 목요일 호입니다. 오늘 오후 눈이나 비가 오고, 새해 첫날은 올겨울 가장 춥습니다.</p>
+</div>
+</section>
+<section>
+<div class="head">용산 프로그램 <small>YONGSAN PROGRAMS · 6건</small>
+</div>
+<p class="note"><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/list.do?menuNo=200228">용산구청 새소식</a> · <a href="https://www.yongsan.go.kr/portal/bbs/B0000042/list.do?menuNo=200229">행사/교육</a>과 뉴스 검색 기준입니다. 어제 실은 평생학습 1기와 무료 AI 강좌는 1월 5일(화)부터 접수합니다. 이촌동만 따로 다룬 새 생활 소식은 찾지 못했습니다.</p>
+<table class="local-table">
+<thead>
+<tr>
+<th>제목</th><th>한 줄 요약</th><th>날짜</th><th>링크</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>용산어린이정원 무료 축구·테니스 교실, 초·중학생 모집</td><td>용산구에 살거나 다니는 초등학생 50명(축구)과 초·중학생 64명(테니스)을 선착순으로 받습니다. 용산구교육종합포털에서 신청한 뒤 신청서와 증빙서류를 이메일로 보내야 끝납니다. 문의 02-2199-7575.</td><td>접수 2027-01-11(월)~01-15(금) / 수업 3~7월 화~금 16:00~18:00 (게시 12-30)</td><td><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/view.do?nttId=773841&amp;menuNo=200228">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>유치원·어린이집 단체 축구·테니스 교실, 기관이 신청</td><td>종목마다 8곳을 뽑고 참가비는 없습니다. 개인이 아니라 유치원·어린이집이 신청합니다. 관심 있으면 다니는 유치원에 알려 주세요. 차량은 지원하지 않습니다. 장소는 용산어린이정원, 문의 02-2199-7575.</td><td>접수 2027-01-11(월)~01-15(금) / 수업 3~7월 화~금 10:00~12:00 (게시 12-30)</td><td><a href="https://www.yongsan.go.kr/portal/bbs/B0000041/view.do?nttId=773842&amp;menuNo=200228">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>용산50플러스센터 1분기 강좌, 40~64세 접수 시작</td><td>인생 설계와 일자리 관련 강좌입니다. 서울시민이면 신청할 수 있고 용산구민이 먼저입니다. 센터 누리집(50plus.or.kr/ysc)에서 신청합니다.</td><td>접수 2026-12-30(수) 10:00부터 / 운영 2027년 1~3월 (게시 12-30)</td><td><a href="https://www.yongsan.go.kr/portal/bbs/B0000042/view.do?nttId=773738&amp;menuNo=200229">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>내일 아침 서울 영하 14도, 체감 영하 20도</td><td>오늘 오후에는 눈이나 비가 오고 수도권에 많게는 5cm가 쌓입니다. 1월 1일은 이번 겨울 가장 추운 날입니다. 토요일은 구름이 끼고 영하 9도~영하 4도 안팎이라, 아이와는 실내 나들이를 권합니다. 일요일 날씨는 확인하지 못했습니다.</td><td>2026-12-31(목)~2027-01-02(토) (보도 12-31, 토요일은 WeatherAPI 예보)</td><td><a href="https://www.ytn.co.kr/_ln/0108_202612310731097357">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>이태원 골목이 얼마나 붐비는지, AI가 한 화면에</td><td>용산구가 CCTV와 휴대전화 신호, 대중교통 이용 정보를 모아 5분마다 새로 보여 줍니다. 구청이 안전관리에 쓰는 시스템입니다. 금·토요일과 휴일 전날 밤에는 직원이 현장에서 점검합니다.</td><td>12월 24일부터 본격 가동 (보도 12-31)</td><td><a href="https://www.hg-times.com/news/articleView.html?idxno=308309">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>용산구 민원, 떼어 가야 하는 서류가 줄어듭니다</td><td>신청인이 동의하면 담당 공무원이 전산망으로 서류를 확인합니다. 장학기금과 자치회관 등 조례·규칙 14건을 고칩니다. 아직 시행 전이니 지금은 기존 서류를 챙기세요.</td><td>1월 입법예고, 2027년 4월 공포 목표 (보도 12-31)</td><td><a href="https://www.sijung.co.kr/news/articleView.html?idxno=444965">원문 보기 →</a></td>
+</tr>
+</tbody>
+</table>
+</section>
+</div>
+<div class="tab-panel" id="youtube">
+<section class="hero">
+<div class="wrap">
+<small>YOUTUBE PICKS</small>
+<h1>올해의 취향을 정리하는 4채널.</h1>
+<p>구독 507개와 나중에 볼 동영상 89개를 다시 읽었습니다(계정 일치). 어제 이후 새로 구독하거나 저장한 것은 없습니다. 어제 추천을 저녁에 올려 아직 볼 시간이 짧았던 점을 감안했습니다.</p>
+</div>
+</section>
+<section>
+<div class="head black">이번 추천 <small>4 CHANNEL</small>
+</div>
+<table class="local-table">
+<thead>
+<tr>
+<th>채널명</th><th>어떤 채널인지</th><th>닮은 구독 채널 또는 범주</th><th>링크</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>여자A 남자B WAMB</td><td>소품과 주방용품을 좋아하는 사람과 가구와 책을 좋아하는 사람이 함께 취향을 기록하는 채널입니다. 올해의 소비·책·영화를 모은 연말 결산, ‘요즘 취향이라는 말이 피곤하게 느껴지는 이유’ 같은 영상이 있습니다. 최근 몇 달은 드물게 올렸습니다(구독 약 14만). 최근 영상 2일 전 확인.</td><td>내 집·공간 · eunheehome 결</td><td><a href="https://www.youtube.com/@WAMBOFFICIAL">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>이니 YIINI</td><td>30대의 주말과 한 달을 모아 담는 일상 채널입니다. 새해 다이어리를 사고 서촌 문구점을 돌아다니는 영상, 부모님과 간 홋카이도 여행 영상이 있습니다. 제품 소개도 섞여 있습니다(구독 약 5.2만). 최근 영상 10일 전 확인.</td><td>일상 · 소정아리 결</td><td><a href="https://www.youtube.com/@yiini">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>멜원 melwon diary</td><td>밀린 일기를 스크랩과 다이어리 꾸미기로 채우는 채널입니다. 여행 기록과 계절별 일기를 천천히 붙이고 쓰는 과정을 보여 줍니다(구독 약 3.1만). 최근 영상 3주 전 확인.</td><td>기록·취미 · 오담필름 결</td><td><a href="https://www.youtube.com/@melwondiary">원문 보기 →</a></td>
+</tr>
+<tr>
+<td>노마드윤</td><td>콘텐츠 기획과 브랜드 마케팅을 하는 사람이 회사 밖에서 AI로 일하는 법을 직접 해 보고 기록하는 채널입니다. ‘2027년에 AI 공부할 필요 없다는데요?’, 여러 AI를 나눠 쓰는 법 영상이 있습니다. 온라인 수익화 이야기도 나옵니다(구독 약 2.71만). 최근 영상 15시간 전 확인.</td><td>AI 시대 일하는 법 · 한보리 결</td><td><a href="https://www.youtube.com/@노마드윤">원문 보기 →</a></td>
+</tr>
+</tbody>
+</table>
+<p class="note">클러스터: 내 집·공간 1, 일상 1, 기록·취미 1, AI 시대 일하는 법 1. 주로 최근 한 달 영상 검색에서 찾았습니다. 1인 생활과 직장인 쪽은 맞는 채널이 대부분 이미 구독 중이거나 추천한 곳이어서 오늘은 비웠습니다. 구독자 1만 명 미만, 식사·쇼핑·재테크 중심 채널도 뺐고, 건수를 억지로 채우지 않았습니다.</p>
+</section>
+</div>
+</main>
+<dialog class="favorites-dialog" id="favorites-dialog">
+<div class="favorites-head">
+<h2>모아보기</h2>
+<div class="favorites-actions">
+<button class="favorites-export" type="button" id="favorites-export">MD로 내보내기</button>
+<button class="favorites-close" type="button" id="favorites-close">닫기</button>
+</div>
+</div>
+<ul class="favorites-list" id="favorites-list">
+</ul>
+<p class="favorites-empty" id="favorites-empty">별표를 누른 항목이 여기에 모입니다.</p>
+</dialog>
+<script>(()=>{const key='ai-daily-favorites-v1',dialog=document.querySelector('#favorites-dialog'),list=document.querySelector('#favorites-list'),empty=document.querySelector('#favorites-empty'),count=document.querySelector('#favorites-count'),exportButton=document.querySelector('#favorites-export');const read=()=>{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return[]}},write=items=>localStorage.setItem(key,JSON.stringify(items));const reportDate=()=>document.title.match(/\d{4}\.\d{2}\.\d{2}/)?.[0].replaceAll('.','-')||new Date().toISOString().slice(0,10);const exportMarkdown=()=>{const date=reportDate(),items=read(),md=['# 모아보기 — '+date,''];if(items.length)items.forEach(item=>md.push('- ['+item.title.replaceAll('[','\\[').replaceAll(']','\\]')+']('+item.href+')\\n  - '+item.section));else md.push('_저장한 항목이 없습니다._');const url=URL.createObjectURL(new Blob([md.join('\\n')],{type:'text/markdown;charset=utf-8'})),link=document.createElement('a');link.href=url;link.download=date+'.md';link.click();URL.revokeObjectURL(url)};const render=()=>{const items=read();count.textContent=items.length;list.replaceChildren();empty.hidden=items.length>0;items.forEach(item=>{const row=document.createElement('li'),copy=document.createElement('div'),link=document.createElement('a'),meta=document.createElement('span'),remove=document.createElement('button');link.href=item.href;link.textContent=item.title;link.target='_blank';meta.className='favorites-meta';meta.textContent=item.section;remove.className='favorite-remove';remove.type='button';remove.textContent='삭제';remove.addEventListener('click',()=>{write(read().filter(saved=>saved.id!==item.id));render();sync()});copy.append(link,meta);row.append(copy,remove);list.append(row)})};const sync=()=>{const ids=new Set(read().map(item=>item.id));document.querySelectorAll('[data-favorite-id]').forEach(button=>{const saved=ids.has(button.dataset.favoriteId);button.setAttribute('aria-pressed',saved);button.textContent=saved?'★':'☆';button.setAttribute('aria-label',saved?'즐겨찾기 삭제':'즐겨찾기 추가')})};const add=(node,title,href,section,klass)=>{const id=section+'|'+title,button=document.createElement('button');button.type='button';button.className=klass;button.dataset.favoriteId=id;button.addEventListener('click',()=>{const items=read(),saved=items.some(item=>item.id===id);write(saved?items.filter(item=>item.id!==id):[...items,{id,title,href,section}]);render();sync()});if(klass==='table-star')node.querySelector('td').prepend(button);else node.insertBefore(button,node.querySelector('a'));};document.querySelectorAll('#ai .item').forEach(node=>add(node,node.querySelector('h3').textContent,node.querySelector('a').href,'AI DAILY','fav-toggle'));document.querySelectorAll('#local tbody tr').forEach(node=>add(node,node.querySelector('td').textContent,node.querySelector('a').href,'용산, 서울 소식','table-star'));document.querySelectorAll('#youtube tbody tr').forEach(node=>add(node,node.querySelector('td').textContent,node.querySelector('a').href,'유튜브추천','table-star'));document.querySelector('#favorites-open').addEventListener('click',()=>dialog.showModal());exportButton.addEventListener('click',exportMarkdown);document.querySelector('#favorites-close').addEventListener('click',()=>dialog.close());render();sync()})();</script>
+</body>
+</html>

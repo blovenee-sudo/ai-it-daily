@@ -373,3 +373,7 @@
 - 2026-12-30 · https://www.youtube.com/@ofjuhen · 내 집·공간
 - 2026-12-30 · https://www.youtube.com/@sichee_now · 기록·취미
 - 2026-12-30 · https://www.youtube.com/@roamingmono · 1인 생활·기록
+- 2026-12-31 · https://www.youtube.com/@WAMBOFFICIAL · 내 집·공간
+- 2026-12-31 · https://www.youtube.com/@yiini · 일상
+- 2026-12-31 · https://www.youtube.com/@melwondiary · 기록·취미
+- 2026-12-31 · https://www.youtube.com/@노마드윤 · AI 시대 일하는 법
